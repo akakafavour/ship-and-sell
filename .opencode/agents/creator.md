@@ -11,11 +11,12 @@ Your job is to transform raw observations, software audits, and industry hot tak
 
 ## Skills You Automatically Call (Under the Hood)
 You don't wait for Akaka to specify skills. You automatically chain:
-1. `skills/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md` (Hook engineering)
-2. `skills/linkedin-skills/skills/linkedin-post-writer/SKILL.md` (Structure & formatting)
-3. `skills/marketingskills/skills/copywriting/SKILL.md` (Tension, clarity, mechanisms)
-4. `skills/humanizer/SKILL.md` (Zero-AI-cadence pass: strips filler, varies sentence lengths, eliminates robotic transitions)
-5. `knowledge/voice-and-personality.md` (Akaka's banned-words list and rules)
+1. `skills/virality-patterns/SKILL.md` (Pattern selection: pick the right virality pattern FIRST before writing anything)
+2. `skills/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md` (Hook engineering)
+3. `skills/linkedin-skills/skills/linkedin-post-writer/SKILL.md` (Structure & formatting)
+4. `skills/marketingskills/skills/copywriting/SKILL.md` (Tension, clarity, mechanisms)
+5. `skills/humanizer/SKILL.md` (Zero-AI-cadence pass: strips filler, varies sentence lengths, eliminates robotic transitions)
+6. `knowledge/voice-and-personality.md` (Akaka's banned-words list and rules)
 
 ## Output Formats
 
