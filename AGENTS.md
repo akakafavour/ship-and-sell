@@ -9,7 +9,12 @@ This folder is the operating system for **Akaka Favour's Ship & Sell** business 
 3. **`knowledge/delivery-templates.md`** — teardown template, proposal/scope, intake questions, scripts, QA.
 4. **`knowledge/copy-map.md`** — the complete deliverable inventory (30 assets, triggers, build order) + the SaaS type system (Part 0) + placement-mapped delivery standard.
 5. **`knowledge/content-system.md`** — THE content authority (pillars, angle map, 90-day engine, four tests). Supersedes the old content files.
-6. `knowledge/memory.md` + `knowledge/ai-partnership-protocol.md` — session state + partnership rules.
+6. **`knowledge/PIPELINE-PLAYBOOK.md`** — subagent & skill execution pipeline (`@scout`, `@auditor`, `@outreach`, `@creator` linking to `skills/` playbooks).
+7. `knowledge/memory.md` + `knowledge/ai-partnership-protocol.md` — session state + partnership rules.
+
+**ACTIVE SUBAGENTS & SKILLS:**
+- Subagents live in `.opencode/agents/` (`creator.md`, `outreach.md`, `auditor.md`, `scout.md`).
+- Repositories installed in `skills/`: `marketingskills` (CRO/onboarding/lifecycle), `humanizer` (anti-AI writing), `linkedin-skills` (hooks/posts/replies).
 
 **DEFERRED — DO NOT EXECUTE BEFORE FIRST PAID CLIENT** (kept on disk, never treated as active instructions):
 `SHIP_AND_SELL_MASTER_FILE_v2.md` · `system-flow.md` · `restart-plan.md` · `week-1-plan.md` · `beehiiv-setup.md` · `linkedin-profile-optimization.md` · `viral-content-writing-guide.md` · `micro-copy-content-system.md` (superseded by `content-system.md`) · `copy-drafts/` · `copy-newsletter/` · the newsletter/Beehiiv workstream entirely.
