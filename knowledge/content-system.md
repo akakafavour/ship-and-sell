@@ -1,52 +1,195 @@
-# CONTENT SYSTEM — the 90-Day Engine
+# CONTENT SYSTEM — The 90-Day Engine
 
-> **STATUS: ACTIVE** — THE content authority: pillars, angle map, cadence, quality tests, skill building. Supersedes `viral-content-writing-guide.md` and `micro-copy-content-system.md` (newsletter-era).
-> Context: publicly a **lifecycle marketer** (MASTER-PLAN §1). Content is the base of acquisition — it pre-sells the audit and the fix before any DM lands. Every framework taught must come from a real signup watched (lab feeds content; content builds authority; authority sells the service).
+> **STATUS: ACTIVE — THE content authority.** Covers pillars, full angle map, cadence, quality tests, and skill building.
+> Supersedes `viral-content-writing-guide.md`, `micro-copy-content-system.md`, and the angles section that used to live in `content-post-bank.md`.
+> Content is the base of acquisition — it pre-sells the audit and the fix before any DM lands.
+> Every framework taught must come from a real signup watched (lab feeds content; content builds authority; authority sells the service).
 
-## 1. The three pillars (weights)
+---
+
+## 1. The Three Pillars (Weights)
 
 1. **Teaching the connected journey (~45%)** — 5 Leaks mechanics · TTV per SaaS type · the type system · the email taxonomy · behavioral-beats-calendar · attention→conversion→holding→delivery · placement-mapped copy · objection handling. Rule: **claim → mechanism, every time.**
-2. **Lab findings & data (~35%)** — signup studies ("I signed up for N, X sent nothing after day 2") · welcome-email autopsies · silence-is-data · dunning · the cancellation flow · public metric reactions.
-3. **Neglected truths (~20%)** — the leak isn't always copy · no way for users to tell you what's wrong · retention → valuation ("5 things to fix before you sell your SaaS").
+2. **Lab findings & data (~35%)** — signup studies · welcome-email autopsies · silence-is-data · dunning · the cancellation flow · public metric reactions.
+3. **Neglected truths (~20%)** — the leak isn't always copy · no way for users to tell you what's wrong · retention → valuation.
 
-**Opinions = flavor across all three, minimum one per week:** opinions about the CRAFT, never about the journey. Builder's-diary / personal-struggle content is PRIVATE (client zero) — learned and used, never posted.
+**Opinions = flavor across all three, minimum one per week.** Opinions about the CRAFT, never about the personal journey. Personal-struggle content is private.
 
-## 2. The angle map (the 90-day topic bank)
+---
 
-**Teaching:** 1. 5 Leaks — why each stage breaks the next · 2. TTV isn't one number — it's defined by SaaS type · 3. "Your onboarding is wrong FOR YOUR TYPE" (one carousel per type, 5-week rotation) · 4. The ~26 emails a SaaS might need — and which your type needs first · 5. Triggered vs calendar emails, with why · 6. Attention → conversion → holding → delivery (the mechanics series, learned in public) · 7. "Your copywriter hands you a doc and wishes you luck" — placement-mapped copy · 8. Objection-handling posts (answer the silent "is it worth it / can I trust you / why not just use AI")
+## 2. The Full Angle Map (90-Day Topic Bank)
 
-**Lab:** 9. Signup studies with counts · 10. Welcome-email autopsies (first 10 seconds) · 11. The day-2-to-5 dead zone · 12. Dunning — "the fastest money in your business is a failed payment nobody chased" · 13. The cancellation flow — highest-leverage sequence nobody writes · 14. Public metric reactions — what the number hides (revenue up, churn up too)
+Every post you write comes from one of these angles. This is the master list — updated as new angles are discovered.
 
-**Neglected truths:** 15. Sometimes the leak is the product — nothing shipped in 3 months · 16. No feedback widget, no cancel survey, no changelog — no way for users to tell you · 17. Retention → exit value — "5 things to fix before you sell your SaaS"
+---
 
-## 3. Cadence (the 90-day engine)
+### A. THE 5 LEAKS & LIFECYCLE MECHANICS
+- Why each leak breaks the next (Acquisition → Conversion → Onboarding → Retention → Referral — the chain reaction)
+- Leak Math: how to calculate the monthly cost of a specific leak
+- The 5 Leaks explained one per week (a 5-post series, repeatable quarterly)
+- TTV is not one number — it's defined by SaaS type (Usage-based / Seat-based / Dev tool / Service-replacement / Prosumer)
+- "Your onboarding is wrong for your product type" — one version per SaaS type
+- What "first win" actually means for each SaaS type — and how to engineer the moment it happens
+- The difference between a metrics model (AARRR) and a diagnostic model (the 5 Leaks)
 
-- **LinkedIn:** 1 main post/day, 9:00 AM, planned every Sunday (hooks attempted FIRST — coach mode).
-- **X:** each LinkedIn post → 2–3 smaller posts through the day (hook alone / mechanism alone / opinion alone). Replies = the discovery engine.
-- **Instagram:** joins day 30–45 — weekly-batched carousels repurposed from proven posts only. Design is a later skill; the writing engine runs first.
-- **Comments:** 5–10/day on founders 2–10x your size. Formula: specific reference + observed pattern + one question.
-- **Sunday batch:** next week's posts drafted in one sitting → scheduled.
-- **Reviews:** day 30 / 60 / 90 — performance-log data (not taste) decides what gets doubled and what gets killed.
-- **Outbound never stops:** content compounds while DMs convert. 30–40 evidence DMs/week alongside, always.
+### B. EMAIL TAXONOMY & SEQUENCES
+- The ~26 emails a SaaS might need — and which ones your type needs first
+- Triggered emails vs. calendar emails: why the difference changes everything
+- The day-2-to-day-5 dead zone: where most onboarding sequences go silent
+- Welcome email autopsies: the first 10 seconds decide the next 10 days
+- The dunning gap: "the fastest money in SaaS is a failed payment nobody chased"
+- The cancellation flow: the highest-leverage sequence almost nobody writes
+- Silence as data: what it means when a product stops emailing after day 3
 
-## 4. The four tests (every post must pass before shipping)
+### C. SaaS METRICS (Dashboard Post pattern — triggers action)
+- Net MRR Churn: (Cancelled MRR - Expansion MRR) ÷ Starting MRR — most founders never run this
+- Activation rate: the benchmark by SaaS type (40–60% self-serve; below 25% is critical)
+- CAC Payback Period: the calculation to run before touching the ad budget
+- Rule of 40: Revenue growth rate % + Profit margin % — what acquirers look at before MRR
+- LTV:CAC ratio: what 3:1 means and why it's the floor, not the goal
+- Gross Revenue Retention vs. Net Revenue Retention: why the difference matters
+- Quick Ratio: (New MRR + Expansion MRR) ÷ (Churned MRR + Contraction MRR)
+- Burn Multiple: how much cash burned per dollar of new ARR
+- Magic Number: how efficient your sales and marketing spend really is
+- Cohort analysis: what it actually tells you and how to read one
+- Leading vs. lagging indicators: which ones to act on and which ones to observe
+- How to calculate LTV properly (most founders use the wrong formula)
+- What a profitable SaaS looks like beyond MRR (the 6-metric health stack)
 
-1. **Scroll** — line 1 earns line 2; a dead hook means nothing after it exists.
-2. **Only-me** — one detail/experience only Akaka could have written. Kills generic.
-3. **Mechanism** — every claim backed by HOW. No naked claims.
-4. **Out-loud** — you'd say it to a founder across a table. Kills AI cadence.
+### D. MARKETING EDUCATION
+- What marketing actually is — stripped down to one mechanism
+- Performance marketing vs. growth marketing: the real distinction, and when to use each
+- When to spend on ads vs. cut down vs. pivot (the 3-gate test)
+- What scaling a SaaS actually looks like vs. grinding (the 4 levers)
+- Content-led growth vs. product-led growth: how to know which your product supports
+- When SEO is worth investing in vs. when it is a distraction from direct outreach
+- How referral programs actually work (and why most SaaS referral programs fail)
+- Integration marketplace strategy: when to be in someone else's app store
+- Community-led growth vs. just having a Slack group: the real distinction
+- How to position your SaaS when a competitor just added AI to their product
 
-## 5. Skill building (the daily ~35 min)
+### E. PRICING & MONETIZATION
+- When to raise prices: the 4 right triggers vs. the 3 wrong ones
+- How to add a new pricing tier without confusing your existing users
+- Annual vs. monthly billing: the psychology and the cash flow difference
+- Usage-based vs. seat-based vs. flat fee: how to pick your value metric
+- Price anchoring on pricing pages: why the middle tier always wins
+- The freemium trap: when free users cost more than they return
+- When discounting is a positioning signal (and it's never a good one)
+- How to grandfather existing users when you raise prices
 
-- **The rep (25 min):** write one post attempt solo → AI critique (✔ worked / ✘ fix / 📌 principle) → revise → AI's version for comparison → steal the gap, keep the voice. Logged in learning-log.
-- **Deconstruction (10 min):** one high-performing post in the niche, reverse-engineered — hook mechanic, why you stopped, the one idea, the trust trigger. Pattern → insight-bank §3. 90 days ≈ 90 deconstructions = a private swipe file.
-- **Formats:** LinkedIn = document/carousel posts, 150–300 words, hook → tension → mechanism → one-line takeaway, NO links in body. X = short cuts + reply game.
+### F. PRODUCT DECISIONS
+- When to build vs. buy: the real decision framework
+- Why feature requests are the wrong input for your roadmap (the JTBD alternative)
+- Technical debt as a business metric: how to quantify the velocity cost
+- When to kill a feature that users are not adopting
+- How to decide if a new integration is worth the maintenance cost
+- The difference between a must-have product and a nice-to-have product
+- The feature request trap: build for the job, not the request
 
-## 6. Scheduling tools
+### G. USER RESEARCH & FEEDBACK
+- How to run a user interview without leading the witness (the 4-question structure)
+- NPS vs. CSAT vs. CES: what each one actually measures
+- How to read survey results: look at distribution, not averages
+- Exit survey design: the 5 questions that actually matter
+- The difference between feedback that builds product and feedback that builds ego
+- How many user interviews before a pattern becomes a decision
+- In-app surveys: when to show them and what behavioral trigger to use
 
-- **Now:** Buffer free plan — 3 channels (LinkedIn, X, Instagram), 10 queued posts each. Enough for week one.
-- **Later (VPS):** Postiz, open-source, self-hosted on the AWS box — unlimited posts/channels. Same server as the agent and the folder.
+### H. COMMUNITY & EVENTS
+- When to start a user community — and when it's too early
+- How to run a webinar that converts, not just educates (the timing prerequisites)
+- Office hours as a retention tool: why talking to users weekly reduces churn
+- How to turn a support thread into a public knowledge base (reduces ticket volume)
+- Changelog posts as a distribution channel: why shipping updates publicly is acquisition
 
-## 7. Honest probability notes (why the reps matter)
+### I. AI IN SAAS (Urgent — founders are confused and under-informed)
+- AI as a feature vs. AI as the core product: two completely different businesses
+- When AI reduces your support load vs. when it creates more tickets
+- The commoditization risk: what happens when every tool has the same AI feature
+- AI pricing models: why usage-based billing is winning in AI-native products
+- How to honestly communicate what your AI does vs. what it doesn't
 
-Evidence-based teardown DMs pull 5–15% replies vs 0.5–2% generic. At real execution: ~90% odds of ≥1 free-audit client inside 30 days; 60–80% odds of a paid client inside 90 days. The failure mode is execution collapse (skipped days, generic DMs) — not the market. The conversion chain in performance-log.md shows which stage leaks, week by week.
+### J. TEAM & HIRING
+- When to hire your first marketing person (wrong: before you know your ICP)
+- The danger of hiring a Head of Marketing before finding product-market fit
+- Customer success vs. sales: where the line sits in early-stage SaaS
+- When a founder should stop doing sales themselves
+- How to structure a small team when everyone is doing 3 jobs
+
+### K. PSYCHOLOGY & HOT TAKES (Neglected Truths)
+- Why raising prices is less risky than founders think
+- Why the feature your users scream for loudest is rarely the highest-leverage fix
+- Survivorship bias in SaaS advice: the failures are quiet; the wins are loud
+- Why your happiest customers are the worst source of product feedback (they've adapted around the friction)
+- The sunk cost trap: when to kill a product line founders love but users don't
+- Why 3 deeply happy customers tell you more than 100 lukewarm ones
+- Sometimes the leak is the product — nothing shipped in 3 months
+- No feedback widget, no exit survey, no changelog = no way for users to tell you what's broken
+- Retention → exit valuation: "5 things to fix before you sell your SaaS"
+
+### L. PERSONAL BRAND / CRAFT OPINIONS (Min 1/week)
+- Opinions about the craft of lifecycle marketing — never about the personal journey
+- On studying content like a craftsman (the deconstruction habit)
+- On applying the same diagnostic to your own work that you use for clients
+- On why compounding beats virality in B2B
+- On what lifecycle marketing actually means in practice vs. what people think it means
+
+---
+
+## 3. Cadence (The 90-Day Engine)
+
+- **LinkedIn:** 1 main post/day at 9:00 AM WAT. Planned every Sunday in one batch.
+- **X:** Each LinkedIn post → 2–3 shorter cuts the same day (hook alone / mechanism alone / opinion alone). Replies are the discovery engine. 5–10 targeted replies/day on founders 2–10× your size.
+- **Rotation suggestion:** Mon = Teaching/Metrics · Tue = Lab Observation · Wed = Contrarian/Reframe · Thu = Personal Brand/Craft · Fri = Hot Take or Named Framework
+- **Sunday batch:** next week's posts drafted in one sitting, hooks attempted first (coach mode).
+- **Reviews:** Day 30 / 60 / 90 — performance-log.md data decides what gets doubled and what gets killed. Not taste. Data.
+- **Outbound never stops:** content compounds while DMs convert. 30–40 evidence DMs/week run in parallel.
+
+---
+
+## 4. The Four Tests (Every Post Before Shipping)
+
+1. **Scroll** — Line 1 earns line 2. A dead hook means nothing after it exists.
+2. **Only-me** — One detail or observation only Akaka could have written. Kills generic.
+3. **Mechanism** — Every claim backed by HOW. No naked claims.
+4. **Out-loud** — You'd say it to a founder across a table. Kills AI cadence.
+
+---
+
+## 5. The 7 Virality Patterns (Pick Before Writing)
+
+See `skills/virality-patterns/SKILL.md` for the full mechanics and structures.
+
+| Pattern | Best For | Algorithm Trigger |
+|---------|----------|------------------|
+| Dashboard Post | Metrics, calculations, health checks | Saves & bookmarks (highest) |
+| Contrarian Correct Take | Common mistakes, bad advice | Comments (drives distribution) |
+| Named Framework | Systems, decision tools, mental models | Shares (name travels with you) |
+| Calculation Post | Any SaaS metric with a formula | Saves (people run numbers later) |
+| "What Nobody Tells You" | Counterintuitive craft observations | Shares (validates their experience) |
+| Before / After Reframe | Misread metrics, wrong advice applied | Shares ("this changed how I see it") |
+| Honest Observation | Real lab findings, real product moments | Profile clicks + DMs |
+
+---
+
+## 6. Skill Building (Daily ~35 Minutes)
+
+- **The rep (25 min):** Write one post attempt solo → AI critique (✔ worked / ✘ fix / 📌 principle) → revise → AI's version for comparison → steal the gap, keep the voice. Log in `learning-log.md`.
+- **Deconstruction (10 min):** One high-performing post in the niche, reverse-engineered using the 5-question system in `skills/virality-patterns/SKILL.md`. Pattern → `insight-bank.md`. 90 days ≈ 90 deconstructions = a private swipe file nobody else has.
+
+---
+
+## 7. Scheduling Tools
+
+- **Now:** Buffer free plan — 3 channels (LinkedIn, X, Instagram), 10 queued posts each.
+- **Later (VPS):** Postiz, open-source, self-hosted on the AWS box — unlimited posts/channels. Same server as the agents.
+
+---
+
+## 8. Honest Probability
+
+Evidence-based DMs pull 5–15% reply rates vs. 0.5–2% generic.
+At real execution: ~90% odds of ≥1 free-audit client inside 30 days; 60–80% odds of a paid client inside 90 days.
+The failure mode is execution collapse (skipped days, generic DMs) — not the market.
+`performance-log.md` shows which stage leaks, week by week.
