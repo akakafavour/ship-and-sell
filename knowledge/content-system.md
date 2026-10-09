@@ -182,7 +182,15 @@ To know what style and format actually gets results, run an intentional test rot
 | **A. The Short Punch** | <120 words, 1-2 sentence paragraphs, heavy whitespace, single core question | LinkedIn & X (Conversation starter) | High Comments & Profile Views |
 | **B. The Deep Teardown** | 200–350 words, Problem → Real Mechanism → Step-by-Step Fix | LinkedIn (Industry authority) | High Saves & Reposts |
 | **C. The Dashboard Tool** | Specific formula or setting + "Open your dashboard now" challenge | LinkedIn & X Bookmarks | Maximum Saves/Bookmarks |
-| **D. The Slide / Carousel** | Multi-slide visual breakdown (exported PDF on LinkedIn or thread on X) | LinkedIn Document / X Thread | Viral Reach & Shares |
+| **D. The Viral Carousel (PDF Document)** | 6–10 slides, 1080x1350 (4:5 portrait), 1 idea/slide, <40 words/slide, visual retention loops | LinkedIn Document / X Thread | Massive Dwell Time, Saves & Reposts |
+
+### The Viral Carousel Architecture (LinkedIn Document Post)
+Viral LinkedIn carousels are not just summaries; they are visual slide decks uploaded as PDFs:
+- **Slide 1 (The Hook Slide):** 4:5 portrait ratio. Bold, massive headline + subhead that promises one specific diagnostic or transformation. Must stop the thumb instantly.
+- **Slide 2 (The Stakes / Pain):** The uncomfortable reality (e.g. "80% of SaaS signups drop off in 72 hours. Here is why:").
+- **Slides 3–6 (One Idea Per Slide):** <35 words per slide. High contrast. Numbered or sequential. Explaining the mechanism (e.g. Step 1: The Activation Wall, Step 2: The Silence, Step 3: The Amnesia).
+- **Slide 7 (The Diagnostic / Framework):** The single-page summary or visual framework they will want to screenshot or save.
+- **Slide 8 (The Takeaway & CTA):** The clear action: "Check your Day-1 drop-off today. Repost if this helped. DM me your link if you want the leak audited."
 
 **The 30-Day Testing Rule:**
 1. Post 1 format per day according to the weekday rotation.
