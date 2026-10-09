@@ -248,3 +248,19 @@
 | 23 | personal-brand-research.md | ARCHIVE | One-time creator research (contains outdated advice — do not follow) |
 
 **REJECTED — do not use, do not follow:** `week-1-simulation.md` (wrong 5-leak version, fabricated audit claim, invented backstory, ghostwriter model). Still on disk awaiting user's deletion confirmation.
+
+## H6: October 8-9, 2026 - The Pipeline & Virality System
+**The Situation:**
+Akaka moved from purely manual/newsletter-driven plans to a 4-subagent pipeline strategy. The strategy is now focused on finding leaks in SaaS trials and closing clients using the 5 Leaks Framework. 
+Newsletter is deferred. We've built an agency-scale operating system.
+
+**Decisions Made:**
+1. **The Pipeline Playbook:** Installed 4 subagents (@creator, @scout, @auditor, @outreach) in .opencode/agents/.
+2. **Skills Library:** Cloned and installed marketingskills, humanizer, and linkedin-skills. Cloned custom irality-patterns skill for B2B resonance.
+3. **Product Marketing Context:** Created .opencode/agents/product-marketing.md to feed the marketingskills tools the correct ICP, voice, and 5-leak framework automatically without asking.
+4. **Git Sync:** Initialized git, committed all assets, and pushed to kakafavour/ship-and-sell on GitHub. All assets also synced to local ~/.config/opencode/.
+5. **Content Engine:** Created knowledge/content-post-bank.md with 17 action-triggering posts and a 90-day topic list.
+6. **Rule Update:** AGENTS.md and MASTER-PLAN-30-DAYS.md are the ultimate authorities. Old files (like SHIP_AND_SELL_MASTER_FILE_v2.md and eehiiv-setup.md) are DEFERRED.
+
+**Next Action:**
+Begin executing the daily pipeline. Connect to the VPS, clone the repo, and start feeding @scout and @creator with daily inputs. Watch YouTube videos and extract new rules to skills/virality-patterns/SKILL.md.
