@@ -173,6 +173,44 @@ See `skills/virality-patterns/SKILL.md` for the full mechanics and structures.
 
 ---
 
+## 5.1 Weekly Format & Angle Testing Matrix (A/B Testing for Your Brand)
+
+To know what style and format actually gets results, run an intentional test rotation each week:
+
+| Format Type | Structure | Best Platform & Goal | Target Metric |
+| :--- | :--- | :--- | :--- |
+| **A. The Short Punch** | <120 words, 1-2 sentence paragraphs, heavy whitespace, single core question | LinkedIn & X (Conversation starter) | High Comments & Profile Views |
+| **B. The Deep Teardown** | 200–350 words, Problem → Real Mechanism → Step-by-Step Fix | LinkedIn (Industry authority) | High Saves & Reposts |
+| **C. The Dashboard Tool** | Specific formula or setting + "Open your dashboard now" challenge | LinkedIn & X Bookmarks | Maximum Saves/Bookmarks |
+| **D. The Slide / Carousel** | Multi-slide visual breakdown (exported PDF on LinkedIn or thread on X) | LinkedIn Document / X Thread | Viral Reach & Shares |
+
+**The 30-Day Testing Rule:**
+1. Post 1 format per day according to the weekday rotation.
+2. At the end of each week, record impressions, **saves**, and **DMs** in `knowledge/performance-log.md`.
+3. After 4 weeks, compare Format A, B, C, and D. Double down on the 2 formats that generate the highest **saves** and **direct founder DMs**.
+
+---
+
+## 5.2 YouTube & Social Transcript-to-Skill Protocol
+
+Whenever you watch a YouTube video, training, or breakdown that teaches:
+- LinkedIn / X virality and audience building
+- Cold outreach, DMs, or pitching
+- High-ticket offer design or client acquisition
+- Copywriting, storytelling, or hooks
+
+**The Workflow:**
+1. **Paste the transcript or raw notes** into the chat and say: *"Extract the rules from this video."*
+2. **The Extraction Engine will:**
+   - Filter out all storytelling, fluff, and generic advice.
+   - Extract the actionable formulas, hook templates, tactical steps, and negative rules (what NOT to do).
+   - Evaluate whether it creates a new standalone skill in `skills/<skill-name>/SKILL.md` or upgrades an existing agent (`@creator`, `@outreach`) or playbook (`virality-patterns`).
+3. **Permanent Integration:**
+   - The verified rules are committed to the repository and synced to your machine.
+   - Your subagents automatically inherit the new rules without you needing to remember them.
+
+---
+
 ## 6. Skill Building (Daily ~35 Minutes)
 
 - **The rep (25 min):** Write one post attempt solo → AI critique (✔ worked / ✘ fix / 📌 principle) → revise → AI's version for comparison → steal the gap, keep the voice. Log in `learning-log.md`.

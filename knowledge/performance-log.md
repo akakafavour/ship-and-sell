@@ -7,9 +7,9 @@
 
 ## 1. POST LEDGER (every post: verdict = double it or kill it)
 
-| # | Date | Platform | Pillar (journey / lab / neglected / diary) | Post (one-line gist) | Impressions | Comments | DMs/visits driven | Verdict |
-|---|------|----------|--------------------------------------------|----------------------|-------------|----------|-------------------|---------|
-| 1 | | | | | | | | |
+| # | Date | Platform | Format (A: Punch / B: Teardown / C: Tool / D: Carousel) | Pattern (Dashboard / Contrarian / Framework / etc.) | Post (one-line gist) | Impressions | Saves / Bookmarks | Comments | DMs Driven | Verdict (Double / Kill) |
+|---|------|----------|---------------------------------------------------------|-----------------------------------------------------|----------------------|-------------|-------------------|----------|------------|-------------------------|
+| 1 |      |          |                                                         |                                                     |                      |             |                   |          |            |                         |
 
 **Pattern note (update every 5 posts):** what the best performers share:
 
