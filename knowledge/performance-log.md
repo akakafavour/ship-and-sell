@@ -1,45 +1,68 @@
-# PERFORMANCE LOG — What Worked, What Leaked
+# Performance Log & Weekly Scoreboard
 
-> **STATUS: ACTIVE** — The feedback loop that makes you proactive: the funnel tells you where to push next, not vibes. Filled continuously; reviewed in the 10-minute weekly ritual.
-> Pair with: `leads-tracker.md` (every lead MUST carry its source) · `insight-bank.md` (lessons land there).
+> **STATUS: ACTIVE** — Continuous measurement feedback loop. Track post performance, lead source attribution, pipeline conversion, and weekly process commitments. Reviewed every Friday in the 10-minute audit ritual.
 
 ---
 
-## 1. POST LEDGER (every post: verdict = double it or kill it)
+## 1. POST PERFORMANCE LEDGER
 
-| # | Date | Platform | Format (A: Punch / B: Teardown / C: Tool / D: Carousel) | Pattern (Dashboard / Contrarian / Framework / etc.) | Post (one-line gist) | Impressions | Saves / Bookmarks | Comments | DMs Driven | Verdict (Double / Kill) |
-|---|------|----------|---------------------------------------------------------|-----------------------------------------------------|----------------------|-------------|-------------------|----------|------------|-------------------------|
-| 1 |      |          |                                                         |                                                     |                      |             |                   |          |            |                         |
+Log every published post to evaluate which formats and virality patterns produce actual pipeline results.
 
-**Pattern note (update every 5 posts):** what the best performers share:
+| # | Date | Platform | Format Type (Waterfall / Listicle / Tool / Carousel / Photo) | Virality Pattern Used | Post Gist / Angle | Impressions | Saves / Bookmarks | Comments | DMs Driven | Verdict (Double / Kill) |
+|---|------|----------|-------------------------------------------------------------|-----------------------|-------------------|-------------|-------------------|----------|------------|-------------------------|
+| 1 |      |          |                                                             |                       |                   |             |                   |          |            |                         |
+| 2 |      |          |                                                             |                       |                   |             |                   |          |            |                         |
 
-## 2. LEAD SOURCE ATTRIBUTION (every lead's origin — the proactive muscle)
+*Rule:* Evaluate every 5 posts. Double down on patterns generating saves/bookmarks and DMs; discontinue patterns generating empty impressions without engagement.
 
-| Source | Leads | Replies | Calls | Paid | Notes |
-|--------|-------|---------|-------|------|-------|
-| X search | | | | | |
-| Product Hunt | | | | | |
-| Community (r/SaaS, IH) | | | | | |
-| Inbound (content) | | | | | |
-| Referral (client/contact) | | | | | |
+---
 
-**Rule:** after ~30 leads, shift hours toward the top producer(s). A channel with 0 paid clients after 40+ touches gets demoted before it wastes another month.
+## 2. WEEKLY PROCESS SCOREBOARD
 
-## 3. CONVERSION CHAIN (count weekly — the weakest stage picks next week's project)
+Set commitments on Sunday; verify completion on Friday. Focus on inputs (100% within control), not just outcome metrics.
 
-| Week ending | Found | DM'd | Replied | Call | Proposal | Paid | Weakest stage |
-|-------------|-------|------|---------|------|----------|------|----------------|
-| | | | | | | | |
+### Process Commitments (Hit / Miss)
 
-**Diagnosis table:**
-- Zero replies → the DM (too long / finding not sharp) — rewrite message, not volume
-- Replies but no calls → the ask/CTA — make the next step smaller
-- Calls but no proposals → scope conversation — sharpen the one-leak sentence
-- Proposals but no closes → offer/price/objections — check delivery-templates §3
+| Commitment Goal | Target | Actual | Completed? |
+|-----------------|--------|--------|------------|
+| LinkedIn Posts Published (Rotated Formats) | 3–4 / week | | [ ] |
+| X Original Observations / Threads | 5 / week | | [ ] |
+| Meaningful Founder Comments (2–10x size) | 5–10 / day | | [ ] |
+| In-Depth SaaS Teardown Initiated in Product Lab | 1–2 / week | | [ ] |
+| Daily Raw Notes Recorded in `raw-notes.md` | $\ge$ 4 days | | [ ] |
+| Humanizer & 4-Test Review Completed Before Posting | 100% | | [ ] |
 
-## 4. THE WEEKLY RITUAL (10 minutes — answer four, change one)
+### Outcome Signals (Steering Feedback)
 
-1. Which source produced leads this week?
-2. Which post produced real action (comment/DM, not impressions)?
-3. Which chain stage leaked?
-4. The ONE change for next week: ______
+| Metric | Target | Actual | Learning Signal |
+|--------|--------|--------|-----------------|
+| Profile Visits / Follower Growth | Organic | | Content resonance |
+| Post Saves / Bookmarks | $\ge$ 3 / post | | Utility & actionable value |
+| Inbound DMs / Audit Inquiries | $\ge$ 1 / week | | Bio & CTA positioning |
+| Warm / Cold Outreach Replies | $\ge$ 20% | | Observation sharpness |
+
+---
+
+## 3. PIPELINE CONVERSION CHAIN
+
+Track the health of the entire sales funnel weekly. Identify the weakest link to prioritize the upcoming week's focus.
+
+| Week Ending | Prospects Found | Cold DMs Sent | Replies Received | Audit Calls / Teardowns | Proposals Presented | Paid Clients Closed | Weakest Funnel Stage |
+|-------------|-----------------|---------------|------------------|-------------------------|---------------------|---------------------|----------------------|
+|             |                 |               |                  |                         |                     |                     |                      |
+
+### Funnel Bottleneck Diagnostic Table:
+- **Zero replies to DMs:** Observation is too generic. Rewrite the initial finding; ensure the DM passes the "un-copy-pasteable" test.
+- **Replies but no interest in Teardown:** Next step is too intimidating. Shrink the ask (offer a 3-bullet summary note instead of a call).
+- **Teardowns delivered but no conversion to Paid Fix:** The Leak-Math section didn't clearly demonstrate monthly revenue bleed, or the founder doesn't feel the financial impact.
+- **Proposals stall on pricing:** Revisit objection responses in `delivery-templates.md` or offer split milestone terms.
+
+---
+
+## 4. THE FRIDAY 10-MINUTE RITUAL
+
+Answer these 4 questions at the conclusion of every week:
+1. Which acquisition channel produced the highest-quality leads this week?
+2. Which post format and angle generated the most saves and genuine comments?
+3. Where did the conversion chain experience the biggest drop-off?
+4. **The single operational change to implement next week:** _______________________

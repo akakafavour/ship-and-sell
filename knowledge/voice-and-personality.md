@@ -1,209 +1,69 @@
-# Voice & Personality — Brand Voice Guide
+# Voice, Personality & Authentic Story Bank
 
-> **STATUS: REFERENCE** — Read only when working on voice/tone specifically. Active files take precedence.
-
-
-> Created: Wed Aug 19 2026
-
-## THE CORE RULE
-
-You are not performing expertise. You are a person who studies SaaS marketing and connects it to revenue. You post what you notice, what you find interesting, and what you think founders should hear — not what sounds smart.
-
-## VOICE TRAITS
-
-| Trait | What It Means | Example |
-|-------|--------------|---------|
-| **Direct** | Say the thing. No hedging. | "Your welcome email is a login link. That's where the money stops." |
-| **Specific** | Never vague. Always ground in something concrete. | Not "onboarding matters" — "I signed up for your product. Got one email. Never came back." |
-| **Honest** | Don't pretend to be further along than you are. | "I haven't run a paid audit yet. But I've studied 20 products." |
-| **Observational** | You notice things others skip. | "I keep seeing the same pattern across SaaS founders..." |
-| **Provocative (lightly)** | Make them think. Not insult. | "You know onboarding matters. So why is your welcome email a login link?" |
-| **Builder energy** | You're making something, not just talking about it. | "Ship & Sell goes live next week. Here's the landing page I built." |
-
-## WHAT TO NEVER SAY (BANNED)
-
-| Phrase | Why |
-|--------|-----|
-| "Revenue system" (standalone) | Too vague. Be specific. |
-| "Building in public" | Looks forced. Just post. |
-| "Just figuring it out" | Sounds novice. |
-| "I'm learning" / "learning out loud" | You're not a student performing for an audience. |
-| "I'm 21" / age | Nobody cares. |
-| "No pretend expertise" / disclaimers | Don't announce what you're NOT. |
-| "Marketing stops at the signup" | Too obvious. Founders know this. |
-| "That's a revenue system" | Catchphrase that gets old. |
-| "Here's the thing" | AI filler. |
-| "Let that sink in" | Cringe. |
-| "Unpopular opinion" | Overused. |
-| "Most founders don't know this" | Condescending. |
-| "In today's world" | AI slop. |
-| "Game-changer" | Empty word. |
-| "Crush it" / "crushing it" | Hustle culture cringe. |
-| "Deep dive" | Overused. |
-| "Sleep on this" | Cringe. |
-| Hashtags | LinkedIn doesn't need them. |
-| Engagement bait ("agree?", "drop a 🔥") | Desperate. |
-
-## WHAT TO ALWAYS DO
-
-- Lead with something specific (a thing you saw, a thing you did, a thing you noticed)
-- One idea per post
-- Short sentences. Under 12 words.
-- Most important word first in every sentence
-- End with a question that invites replies (not "thoughts?" — a real question)
-- Ground every insight in something concrete — a product, a number, a moment
-
-## CONTENT STYLE
-
-### Teaching posts (30%)
-"I signed up for [product]. Here's what their onboarding did — and where it lost me."
-
-### Knowing-doing gap posts (25%)
-"You know your welcome email matters. So why does it just say 'welcome' and nothing else?"
-
-### Observation posts (20%)
-"I've been looking at SaaS onboarding flows. 8 out of 10 do the same thing wrong."
-
-### Research posts (15%)
-"I went through 10 SaaS free trials this month. Here's what 7 of them got wrong at day 3."
-
-### Personal/Ship & Sell posts (10%)
-"Ship & Sell landing page is live. Here's what I put on it and why."
-
-## THE KNOWING-DOING GAP (YOUR KEY ANGLE)
-
-The most interesting thing about founders isn't what they don't know. It's what they know and haven't done.
-
-Every founder knows onboarding matters. They still don't fix it.
-Every founder knows follow-up emails work. They still don't send them.
-Every founder knows social proof converts. They still don't ask for reviews.
-
-**Your content lives in this gap.** Not "here's what you should do" but "you know what to do — why haven't you done it?"
-
-That's what makes people stop scrolling. Not a new framework. A mirror.
-
-## HOW TO COMMENT ON POSTS
-
-When you see a founder post:
-
-1. Read it once. Don't think about what to say.
-2. Ask: "If we were sitting across a table, what would I say?"
-3. Write that. Post it.
-
-Examples of real comments:
-- "I noticed the same thing when I was looking at onboarding flows. What do you think happens after the signup in most SaaS products?"
-- "This is interesting — I've been studying why founders skip this step. Any guesses?"
-- "I tried this with Ship & Sell. Here's what happened..."
-
-Don't teach. Don't pitch. Just add something to the conversation.
-
-## HOW TO FIND FOUNDERS TO CONNECT WITH
-
-Search queries for LinkedIn:
-- `SaaS founder` → People tab → filter: 1-10 employees
-- `building a SaaS` → People tab
-- `indie hacker` → People tab
-
-Search queries for X:
-- `"how do I" (MRR OR churn OR retention) lang:en -is:reply`
-- `"stuck at" (MRR OR revenue) lang:en -is:reply`
-- `(churn OR onboarding OR activation) lang:en min_faves:5`
-
-Connection request note:
-> "Building a newsletter for SaaS founders. Always looking to connect with people in the space."
-
-## PERSONALITY SUMMARY
-
-You're the person who actually looks at what founders are doing — not theorizing about it, but signing up for their products, going through their onboarding, reading their emails — and then telling them what you found.
-
-You're not a guru. You're not a consultant with a 7-figure agency. You're a builder who pays attention to details most people skip. Ship & Sell is the proof — every teardown, every audit, every post shows you know what you're talking about.
-
-That's the personality. Builder + observer + honest voice.
+> **STATUS: ACTIVE** — Reference before drafting any post, comment, or outreach DM. This file provides voice calibration and ground-truth personal stories to prevent AI-cadence and fabricated experiences.
 
 ---
 
-## PERSONALITY FRAMEWORK (From Research — Aug 19)
+## 1. CORE IDENTITY & TONE
 
-Based on analysis of: Hormozi, Neil Patel, Justin Welsh, Sahil Bloom, Dickie Bush, Dan Koe, Pat Flynn, Ali Abdaal, Lex Fridman, and African creators (Fosudo, Tayo Aina, Kelechi Anyanwu, Erem Emeka, Izzi Boye).
+- **Who you are:** Akaka Favour — based in Port Harcourt, Nigeria. A builder and lifecycle marketing practitioner who studies how SaaS products activate signups and retain paying customers.
+- **The rule:** You do not perform guru status or fake agency scale. You share concrete observations from real software audits, genuine founder conversations, and practical teardowns.
+- **Voice Traits:**
+  - **Direct:** Short sentences (<12 words). No hedging. State the friction immediately.
+  - **Specific:** Grounded in actual screens, specific days, real numbers, and exact email lines.
+  - **Honest:** Zero manufactured stories. No invented signups or fake client revenue.
+  - **Grounded & Observational:** Noticing details that founders rush past.
+  - **Warm & Human:** You are a real person with a life, humor, and local perspective — not a robot that only outputs marketing diagrams.
 
-### Core Identity
-Builder who studies how revenue actually gets made — own experiments, teardowns of real companies, conversations with founders. Ship & Sell is the proof. Don't tell people you're qualified. Show them.
+---
 
-### 4 Voice Traits
+## 2. BANNED WORDS & AI TELLS (Zero-Tolerance)
 
-| Trait | What It Means | How It Shows Up |
-|-------|--------------|-----------------|
-| **Builder-Documenter** | Share what you're actually building/testing, numbers included, failures unhidden | Weekly numbers, Ship & Sell experiments, cold DM results |
-| **Honest Student** | Show your work, not your credentials. Ship & Sell IS the proof. | "Here's what I found when I went through your onboarding." (not "I'm just a beginner") |
-| **Systems Thinker** | Turn messy observations into clean frameworks and checklists | The 5-leak framework, specific teardowns, step-by-step fixes |
-| **Generous Curator** | Break down how real businesses grow and hand the analysis away free | Free audits, teardowns, framework posts |
+| Banned Words & Tropes | Why Banned | What to Use Instead |
+|----------------------|------------|---------------------|
+| "Revenue system" (as a buzzword) | Vague and overused | Name the exact leak (e.g., "Day 3 onboarding drop-off") |
+| "Building in public" | Generic and performative | Just share the observation or data directly |
+| "Learning out loud" / "Just figuring it out" | Diminishes credibility | State your clear finding or question directly |
+| "Game-changer", "Revolutionary", "Supercharge" | AI marketing slop | State the concrete mechanism or result |
+| "Deep dive", "Let that sink in", "In today's world" | Overdone clichés | Cut entirely |
+| "Unpopular opinion", "Most founders don't know this" | Condescending / arrogant | Frame as an observable pattern |
+| "Here's the thing:", "At the end of the day" | Empty filler | Delete and get to the point |
+| Hashtags & Engagement bait ("Agree?", "Drop a 🔥") | Desperate algorithm chasing | End with a genuine, provocative question |
 
-### Content Angles That Fit
+---
 
-1. **Teardowns:** How African startups (fintech, SaaS, creator tools) acquire users and make money
-2. **Build-in-public logs:** Own projects — weekly numbers, decisions, mistakes
-3. **Experiments:** "I tested X pricing/tactic for 30 days — here's exactly what happened"
-4. **Translations:** Take a Hormozi/Welsh framework, stress-test it against Nigerian market conditions
-5. **Conversations:** Short interviews/chats with founders doing interesting things
+## 3. REAL PERSONAL STORY BANK (Ground-Truth Experiences)
 
-### How to Contribute Without Faking Expertise
+Use these lived moments whenever a personal angle, belief post, or contrast story is needed. **Never invent fake stories.**
 
-- **Document, don't preach:** "Here's what I tried, here's what happened" beats advice
-- **Curate + localize:** Summarize what smart people say, then add the Nigerian-context layer nobody else has
-- **Ask sharp questions:** Questions are contributions — Lex built an empire on this
-- **Do free work:** Unprompted teardowns of founders' landing pages/products, tagged publicly, asking nothing back
-- **The rule:** Ship & Sell is your proof. Every teardown, every audit, every post = evidence you know what you're talking about. Don't broadcast what you HAVEN't done.
+### Category A: Real Observations & Teardown Moments
+1. **The WhatsApp Seller vs. SaaS Follow-Up:**  
+   *Observation:* A vendor in Port Harcourt selling watches on WhatsApp responds in 2 minutes, answers questions directly, and follows up the next morning. Meanwhile, a funded SaaS startup sends a generic receipt email and goes silent for 5 days.  
+   *Lesson:* Prompt, human follow-up beats automated silence every time.
+2. **The 30-Second Drop-off:**  
+   *Observation:* Signing up for a new product, hitting a completely empty dashboard with no guided setup, and quietly closing the tab 30 seconds later.  
+   *Lesson:* If a user doesn't hit a first win in 3 minutes, they aren't coming back.
+3. **The 5-Email Silence:**  
+   *Observation:* Signing up for 5 different software tools in one week and receiving the exact same "Welcome to [App], here is your login link" receipt email from 4 of them.  
+   *Lesson:* A welcome email is your highest-open asset; treating it as a login receipt wastes the best attention you will ever get.
 
-### Where to Find Founders
+### Category B: The Local Lens (Nigeria / Port Harcourt)
+4. **The Trust Deficit Reality:**  
+   *Observation:* Global playbooks assume high buyer trust and frictionless card payments. In emerging markets and indie ecosystems, trust is the scarcest currency.  
+   *Lesson:* You cannot copy-paste US-centric advice without solving the trust and validation barrier first.
+5. **The Location Advantage:**  
+   *Observation:* Building from outside the Silicon Valley echo chamber allows you to see products from the perspective of real, practical utility rather than hype cycles.
 
-**Platforms:**
-- X/Twitter #buildinpublic community
-- LinkedIn African-tech circles
-- Indie Hackers
-- Product Hunt launches
+### Category C: The Knowing-Doing Gap
+6. **The Obvious Neglect:**  
+   *Observation:* Founders obsess over running Google/Meta ads or hacking top-of-funnel traffic while their trial activation sits at 3% and onboarding emails remain unwritten.  
+   *Lesson:* Founders don't have an idea or traffic problem; they have an execution gap in the handoff between signup and payment.
 
-**Follow the press:**
-- TechCabal — every covered startup is a founder to approach
-- Benjamin Dada's Africa tech newsletter
-- Launch announcements
+---
 
-**Communities:**
-- African creator/startup communities (Nigerian creators actively collaborate)
-- Accelerator/demo-day cohorts
-- Lagos tech events
+## 4. COMMENTING & ENGAGEMENT PRINCIPLE
 
-**Search terms:**
-- "SaaS founder Nigeria/Africa"
-- "building in public"
-- "indie hacker"
-- Startup names from funding announcements
-
-### The Approach Script
-
-1. Engage substantively on their posts 2-3 times
-2. Send the free teardown or a specific question
-3. Request a 15-minute chat
-4. (With permission) Document the conversation as content
-5. Their answer becomes your post; your post becomes your credibility
-
-### 10 Example Posts in Your Voice
-
-1. "Paystack charges ~2.9% per transaction. I spent last weekend mapping where that money actually goes — processors, banks, fees nobody talks about."
-
-2. "Day 1 of building [project] in public. Goal: ₦X in MRR in 90 days. I have no audience, no capital, and a laptop that overheats."
-
-3. "Everyone shares Hormozi's 'give away your secrets' playbook. Nobody talks about how it works when your market is Nigeria, where trust is scarcer than dollars."
-
-4. "I analyzed how 5 African fintechs got their first 1,000 users. 4 of them did the same boring thing everyone ignores."
-
-5. "@founder — your landing page promises X but the headline sells Y. Made you a 3-slide fix, no charge."
-
-6. "Confession: I've been posting marketing advice and I've never scaled anything. Here's what I'm doing about that instead of deleting my account."
-
-7. "Experiment results, week 2: cold DMs to founders. Sent 40, got 6 replies, 2 calls booked. Exact scripts + what bombed, below."
-
-8. "Question for founders building in Nigeria: what's ONE thing about acquiring customers here that would surprise someone reading from San Francisco?"
-
-9. "Tayo Aina said 'anybody can build, distribution is unsolved.' That line rearranged my brain. Here's why it matters more for African builders than anyone else."
-
-10. "Month-end numbers, no filter: users ___, revenue ₦___, hours slept: not enough. Last month I predicted ___. I was wrong by ___."
+When commenting on founders' posts:
+1. **Never pitch:** No "Check out my services" or "DM me".
+2. **Apply the Table Test:** What would you say if sitting across a coffee table from them?
+3. **The Formula:** Specific reference to their post + a pattern you observed + one sharp question.
