@@ -3,7 +3,7 @@
 > **STATUS: ACTIVE — THE content authority.** Covers pillars, full angle map, cadence, quality tests, and skill building.
 > Supersedes `viral-content-writing-guide.md`, `micro-copy-content-system.md`, and the angles section that used to live in `content-post-bank.md`.
 > Content is the base of acquisition — it pre-sells the audit and the fix before any DM lands.
-> Every framework taught must come from a real signup watched (lab feeds content; content builds authority; authority sells the service).
+> Every framework taught must come from a real signup, verifiable public product evidence, a founder conversation, or another first-party observation. Lab feeds content; content builds authority; authority opens conversations.
 
 ---
 
@@ -139,12 +139,12 @@ Every post you write comes from one of these angles. This is the master list —
 
 ## 3. Cadence (The 90-Day Engine)
 
-- **LinkedIn:** 1 main post/day at 9:00 AM WAT. Planned every Sunday in one batch.
-- **X:** Each LinkedIn post → 2–3 shorter cuts the same day (hook alone / mechanism alone / opinion alone). Replies are the discovery engine. 5–10 targeted replies/day on founders 2–10× your size.
-- **Rotation suggestion:** Mon = Teaching/Metrics · Tue = Lab Observation · Wed = Contrarian/Reframe · Thu = Personal Brand/Craft · Fri = Hot Take or Named Framework
-- **Sunday batch:** next week's posts drafted in one sitting, hooks attempted first (coach mode).
+- **Publishing target:** 3–4 evidence-based posts per week, per `MASTER-PLAN-30-DAYS.md` §7. No post is owed on a calendar day without a usable observation.
+- **X:** Repurpose a LinkedIn idea only when the same evidence supports the shorter version. Do not force 2–3 cuts from every post. Replies remain a discovery activity; use the Master Plan/SOP daily target.
+- **Rotation:** choose the format from the evidence using §4A. Do not assign a format by weekday.
+- **Weekly batch:** Akaka attempts the hooks first; AI critiques and offers a comparison only after his attempt.
 - **Reviews:** Day 30 / 60 / 90 — performance-log.md data decides what gets doubled and what gets killed. Not taste. Data.
-- **Outbound never stops:** content compounds while DMs convert. 30–40 evidence DMs/week run in parallel.
+- **Outbound after ramp:** use the Master Plan/SOP target of 3–5 evidence-based DMs per weekday. This is not a pre-launch obligation.
 
 ---
 
@@ -157,9 +157,64 @@ Every post you write comes from one of these angles. This is the master list —
 
 ---
 
+## 4A. FORMAT ROUTING — Match the Observation, Not the Calendar
+
+> **Rule: the observation picks the format. Never start from "I need to post today."**
+> Every post must trace to real material in `raw-notes.md`, `product-lab.md`, or `insight-bank.md`. If there is no observation, there is no post.
+
+**Step 1 — Pick and verify the fuel:** a dated raw note · a lab/public-journey study · a sourced pattern. `content-post-bank.md` and story prompts may suggest a topic, but never count as evidence. Label direct observation, public-source observation, and inference separately. No source or permission where needed → no claim.
+
+**Step 2 — Pick the angle:** choose one content pillar and one angle from §2 that the evidence genuinely supports. The angle frames the evidence; it never supplies missing facts.
+
+**Step 3 — Match the shape of the observation to the format:**
+
+| The observation is… | Format | Length | Optimizes |
+|---|---|---|---|
+| One true sentence that names a thing | Micro-copy (X) | 1 line | Replies |
+| A number they can go compute | Dashboard Post | 150–300w | Saves |
+| A formula with two worked examples | Calculation Post | 150–300w | Saves |
+| 3–5 named parts of a system | Named Framework | 300–500w | Shares |
+| Everyone believes it, it's wrong | Contrarian Take | 200–350w | Comments |
+| Something happened → here's what it means | Honest Observation | 100–200w | Profile clicks → DMs |
+| 6–10 discrete steps or a checklist | Carousel | 8 slides | Dwell, saves |
+| A sweep across many companies | Data Post | 200–400w | Authority |
+| Tried it, it failed | Fail-forward story | 150–250w | Trust |
+| A moment that reframes something | Story (moment) | 100–200w | Trust, saves |
+
+**Step 4 — Coach-mode attempt:** Akaka writes a rough hook or opening first. AI critiques it with worked/fix/principle, then may provide a comparison draft. A hook may sharpen a true observation, but may not add a number, client, result, quote, or cause that the source does not support.
+
+**Step 5 — Edit and QA:** choose a suitable structure from §5; apply the Humanizer without changing supported meaning; then check source accuracy, privacy, identity, banned language, and the Four Tests (§4). Humanizing is an edit pass, not fact-checking.
+
+**Step 6 — Akaka decides and publishes.** The AI returns a draft for review, never a published post. Any CTA must match the current gate and offer cap; never promise an unavailable free slot or paid work before Gate 1. Record format and pattern in `performance-log.md` only after Akaka actually publishes; add metrics after they are available.
+
+### Reshape, don't chase new topics
+
+One strong observation may support more than one format. The following is a placeholder, not a claim to publish:
+
+> Observation: [enter a verified, logged pattern and its source]
+> **Micro-copy:** [one accurate sentence about that pattern]
+> **Contrarian:** [only if a real, evidenced belief is being corrected]
+> **Carousel:** [a checklist/mechanism supported by the same evidence]
+> **Data post:** [numbers only when the sample and source are recorded]
+
+### The rule that matters most
+
+**Rotate the format, not the topic.** Five different topics in one format teaches you nothing about the topic. One topic in five formats teaches you what your audience actually responds to.
+
+### Personal brand boundary
+
+Per `MASTER-PLAN §9` the builder's-diary lane is **private**. Allowed: opinions about the craft, and observations applied to your own product. Not allowed: your launch, follower counts, struggle posts, or build-in-public reflections of the journey. Story posts must be about an *observation*, not about Ship & Sell's progress.
+
+### Identity lock — never post these
+
+Banned in every format: "revenue system", "revenue strategist", "building in public", "unpopular opinion", "game-changer", "deep dive", "let that sink in", engagement bait. Full list in `voice-and-personality.md`.
+
+---
+
 ## 5. The 7 Virality Patterns (Pick Before Writing)
 
 See `skills/virality-patterns/SKILL.md` for the full mechanics and structures.
+Pattern/metric and platform-algorithm claims are hypotheses, not guarantees or scheduling rules. Use patterns for structure; publish no benchmark or performance claim without a verified source.
 
 | Pattern | Best For | Algorithm Trigger |
 |---------|----------|------------------|
@@ -175,7 +230,7 @@ See `skills/virality-patterns/SKILL.md` for the full mechanics and structures.
 
 ## 5.1 Weekly Format & Angle Testing Matrix (A/B Testing for Your Brand)
 
-To know what style and format actually gets results, run an intentional test rotation each week:
+This is a set of format examples, subordinate to §4A. Test only formats supported by real observations, within the 3–4 posts/week limit in §3:
 
 | Format Type | Structure | Best Platform & Goal | Target Metric |
 | :--- | :--- | :--- | :--- |
@@ -187,15 +242,12 @@ To know what style and format actually gets results, run an intentional test rot
 ### The Viral Carousel Architecture (LinkedIn Document Post)
 Viral LinkedIn carousels are not just summaries; they are visual slide decks uploaded as PDFs:
 - **Slide 1 (The Hook Slide):** 4:5 portrait ratio. Bold, massive headline + subhead that promises one specific diagnostic or transformation. Must stop the thumb instantly.
-- **Slide 2 (The Stakes / Pain):** The uncomfortable reality (e.g. "80% of SaaS signups drop off in 72 hours. Here is why:").
+- **Slide 2 (The Stakes / Pain):** State a documented consequence or observed friction. Use percentages only when a reliable source or Akaka's logged sample supports them.
 - **Slides 3–6 (One Idea Per Slide):** <35 words per slide. High contrast. Numbered or sequential. Explaining the mechanism (e.g. Step 1: The Activation Wall, Step 2: The Silence, Step 3: The Amnesia).
 - **Slide 7 (The Diagnostic / Framework):** The single-page summary or visual framework they will want to screenshot or save.
-- **Slide 8 (The Takeaway & CTA):** The clear action: "Check your Day-1 drop-off today. Repost if this helped. DM me your link if you want the leak audited."
+- **Slide 8 (The Takeaway & CTA):** Give one useful action and a gate-eligible CTA. Mention a free teardown only if one of the first three slots remains; otherwise use a non-promissory conversation CTA.
 
-**The 30-Day Testing Rule:**
-1. Post 1 format per day according to the weekday rotation.
-2. At the end of each week, record impressions, **saves**, and **DMs** in `knowledge/performance-log.md`.
-3. After 4 weeks, compare Format A, B, C, and D. Double down on the 2 formats that generate the highest **saves** and **direct founder DMs**.
+**The 30-Day Testing Rule:** publish 3–4 times weekly; log format/pattern only after publication, and record impressions, saves, and DMs when available. Compare results after enough posts exist; do not treat a small sample as proof.
 
 ---
 

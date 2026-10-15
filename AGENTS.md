@@ -23,8 +23,8 @@ Every AI session **MUST** execute these steps in order before generating new wor
 
 1. **Step 1: Read `knowledge/memory.md`**  
    Determine current state, pending action items, and context from previous sessions. `memory.md` is strictly **append-only** (never wipe historical session entries).
-2. **Step 2: Read `knowledge/MASTER-PLAN-30-DAYS.md` and `knowledge/SOP.md`**  
-   Understand active operational boundaries, gate milestones, and daily rhythms.
+2. **Step 2: Read `knowledge/OPERATING-LOOP.md`; consult `knowledge/MASTER-PLAN-30-DAYS.md` and `knowledge/SOP.md` whenever a decision affects strategy, scope, price, or procedure.**
+   The loop chooses the next task; the Master Plan and SOP settle decisions.
 3. **Step 3: Run the Forgetting-Killer Sweep across active trackers**  
    Check the live operational trackers and present a concise **"Due Today"** checklist to Akaka:
    - `knowledge/leads-tracker.md` — check follow-ups where Next Action Date ≤ today.
@@ -50,24 +50,35 @@ When two files conflict or give differing advice, follow this strict priority or
 
 ---
 
-## 4. COMPLETE DIRECTORY OF ACTIVE FILES (13 Files Only)
+## 4. ACTIVE FILE MAP (Open by Trigger)
 
-The `knowledge/` directory has been consolidated into 13 high-impact, active files. Redundant, historical, or superseded files are stored in `archive/`.
+The `knowledge/` directory has 22 current operating files and two superseded content guides retained for history. Open files **by trigger, not all at once**; the map below identifies which source is authoritative.
 
 | File Path | Core Purpose | When Any AI Must Read It |
 |-----------|--------------|--------------------------|
-| `knowledge/MASTER-PLAN-30-DAYS.md` | Core business model, gate ladder (Gates 0–5), pricing, ICP, and sprint rules. | Every session start (Priority 1). |
-| `knowledge/SOP.md` | Standard operating procedures: daily 90–120 min engine, qualification rubric, outreach protocol, and partnership rules. | Every session start (Priority 2). |
+| `knowledge/OPERATING-LOOP.md` | Daily decision tree, due-today sweep, and file triggers. | Every session start. |
+| `knowledge/MASTER-PLAN-30-DAYS.md` | Core business model, gate ladder (Gates 0–5), pricing, ICP, and sprint rules. | Strategy, scope, pricing, or gate decisions. |
+| `knowledge/SOP.md` | Standard operating procedures: daily 90–120 min engine, qualification rubric, outreach protocol, and partnership rules. | Executing a process. |
 | `knowledge/memory.md` | Append-only running history of sessions, decisions, and active pipeline state. | First file to inspect at start of session. |
 | `knowledge/content-system.md` | The master content system: 12 angle categories (A–L), weekly format testing matrix, carousel architecture, and YouTube extraction pipeline. | Whenever writing, planning, or reviewing content. |
-| `knowledge/voice-and-personality.md` | Akaka's authentic voice, tone traits, banned corporate/AI buzzwords, and personal story bank. | Before drafting any post, comment, or DM (Humanizer pass). |
+| `knowledge/voice-and-personality.md` | Voice traits, banned language, and personal-story prompts that must be verified. | Before drafting any post, comment, or DM (Humanizer pass). |
 | `knowledge/delivery-templates.md` | Teardown presentation templates, client intake scripts, 5-Leak audit framework, and leak-math calculator. | When conducting product audits or preparing deliverables. |
 | `knowledge/copy-map.md` | 30-asset lifecycle deliverable inventory, trigger maps, and SaaS type taxonomy. | When scoping fixes, onboarding sequences, or retention flows. |
 | `knowledge/PIPELINE-PLAYBOOK.md` | Orchestration map for subagents (`@scout`, `@auditor`, `@outreach`, `@creator`) and how they trigger skills. | When running automated multi-step workflows. |
 | `knowledge/leads-tracker.md` | CRM tracker: prospect names, handles, ICP score, pipeline stages, next action dates, and attribution. | Forgetting-killer sweep & after prospect interactions. |
 | `knowledge/product-lab.md` | Deep SaaS study laboratory: audit notes, email sequences received, onboarding teardowns, and DM angles. | Forgetting-killer sweep & when studying new software. |
-| `knowledge/performance-log.md` | Content performance ledger (format, pattern, bookmarks/saves), weekly scoreboard goals, and pipeline conversion chain. | Every Friday review & after posting content. |
+| `knowledge/performance-log.md` | Content performance ledger (format, pattern, bookmarks/saves) and pipeline conversion chain. | Every Friday review & after posting content. |
+| `knowledge/weekly-scoreboard.md` | Weekly commitments, season targets, SOP-drift check, and the "can a stranger run it" independence test. | Sunday goal-setting & Friday review. |
 | `knowledge/raw-notes.md` | Daily capture log: real observations, thoughts, software friction, lessons learned, and weekly concept drills. | During daily sweeps & when mining fresh post ideas. |
+| `knowledge/insight-bank.md` | Counted recurring patterns, winning lines, problems, fixes, and real numbers. | After a teardown, campaign, or repeated observation. |
+| `knowledge/learning-log.md` | Coach-mode attempts, recall questions, and mock drills. | Skill practice and monthly drills. |
+| `knowledge/outreach-playbook.md` | Founder discovery, engagement sequence, and outreach rules. | Finding or warming founders. |
+| `knowledge/micro-copy-content-system.md` | Superseded legacy guide; retained for reference only. | Do not use as an active workflow; `content-system.md` wins. |
+| `knowledge/viral-content-writing-guide.md` | Superseded legacy guide; retained for reference only. | Do not use as an active workflow; `content-system.md` wins. |
+| `knowledge/content-post-bank.md` | Unverified draft bank, not an approved publishing queue. | Use only after source-checking every claim and confirming each story with Akaka. |
+| `knowledge/positioning-and-offer.md` | Concise identity and offer reference; Master Plan wins in a conflict. | Profile or offer work. |
+| `knowledge/profile-optimization.md` | LinkedIn and X public-profile setup. | Profile review or update. |
+| `knowledge/lead-magnet-revenue-leak-checklist.md` | The 5 Lifecycle Leaks self-diagnostic — the free profile asset and DM opener. | Delivering the checklist or writing a CTA for it. |
 | `knowledge/vps-setup-runbook.md` | Infrastructure and server deployment reference. | Only when configuring server automation or VPS tools. |
 
 ---
@@ -90,10 +101,10 @@ Skills live in `skills/` and provide procedural execution guides for subagents:
 ## 6. SUBAGENTS (`.opencode/agents/`)
 
 These agent definitions are local to this workspace only:
-- **`@creator` (`.opencode/agents/creator.md`)**: Content & personal brand engine. Automatically chains virality patterns, hook engineering, copywriting, carousel writer, and humanizer passes. Enforces weekly format rotation.
+- **`@creator` (`.opencode/agents/creator.md`)**: Evidence-first content coach. After Akaka's hook attempt, critiques and returns an unapproved comparison with Humanizer and QA passes; never publishes.
 - **`@scout` (`.opencode/agents/scout.md`)**: SaaS discovery engine. Identifies bootstrapped SaaS products on X, Product Hunt, and Indie Hackers fitting the ICP.
-- **`@auditor` (`.opencode/agents/auditor.md`)**: 5-Leak lifecycle auditor. Executes product signups, inspects onboarding and email sequences, and drafts private teardowns.
-- **`@outreach` (`.opencode/agents/outreach.md`)**: DM and relationship builder. Crafts un-copy-pasteable observations and conversation bridges.
+- **`@auditor` (`.opencode/agents/auditor.md`)**: Organizes evidence and candidate 5-Leak hypotheses; Akaka chooses the primary diagnosis and approves the private deliverable.
+- **`@outreach` (`.opencode/agents/outreach.md`)**: Evidence-based DM coach. Critiques Akaka's first attempt and returns an unapproved, Humanizer-checked draft; never sends.
 - **`@product-marketing` (`.opencode/agents/product-marketing.md`)**: Positioning, messaging, and go-to-market architecture.
 
 ---
@@ -101,10 +112,14 @@ These agent definitions are local to this workspace only:
 ## 7. NON-NEGOTIABLE OPERATING RULES
 
 1. **Portable Paths Only:** Never use absolute machine-specific paths (e.g., `C:\Users\...`). All references must remain relative to the project root so this repo can be cloned and run anywhere.
-2. **Coach Mode by Default:** The AI suggests and drafts; Akaka reviews, personalizes, and posts. AI never publishes content or sends DMs autonomously.
+2. **Coach Mode by Default:** Akaka attempts the hook/message first; AI critiques with worked/fix/principle and offers a comparison draft. Akaka reviews, personalizes, and posts/sends. AI never publishes content or sends DMs autonomously.
 3. **Zero Fabrication:** Never manufacture fake client results, fictional software bugs, or invented personal anecdotes. All content must stem from real tests, observations, or Akaka's lived experience.
 4. **Soul & Personality:** Content must be warm, sharp, and human. Avoid clinical, robotic corporate jargon. Weave in real-world observations from daily life in Port Harcourt.
 5. **Mandatory Humanizer Pass:** Every piece of written copy must be passed through the humanizer rules and vetted against the banned words in `voice-and-personality.md`.
-6. **Format Testing Rotation:** Do not post the same content format repeatedly. Actively rotate across: Waterfall, Listicle, Photo+Text, PDF Carousel, Thread, Personal Belief, and Dashboard Tool.
+6. **Format Testing Rotation:** Route from real evidence using `content-system.md` §4A; rotate among formats that fit the evidence and platform. Do not treat the superseded guides' format lists or posting cadence as active rules.
 7. **Client Privacy:** Never publicly expose an identifiable SaaS teardown without explicit founder permission. Public content uses anonymized patterns only.
 8. **End-of-Session Scoreboard:** A session only counts as successful if it produced real action: a post published, a founder logged, a DM sent, or an audit advanced.
+9. **One Session at a Time:** Do not run concurrent sessions that update trackers or memory. Append to `memory.md`; never overwrite history.
+10. **Identity Lock — Never Corrupt:** Publicly, Akaka is a **lifecycle marketer**. Never publish "revenue system," "revenue strategist," or "building in public" in any file, post, DM, or profile. The 5 Leaks are always Acquisition → **Conversion** → Onboarding → Retention → Referral, in that order — Conversion is never dropped and no leak is ever invented. AARRR is internal study material only, never the public framework.
+11. **Private Lane — Never Posted:** Per `MASTER-PLAN §9`, the builder's-diary / personal-struggle lane is private. Never write content about Akaka's launch, follower count, struggle, or Ship & Sell's progress. Story posts must be about a real *observation*.
+12. **No Signal, No Post:** Every post must trace to a real observation in `raw-notes.md`, `product-lab.md`, or `insight-bank.md`. The observation picks the format (`content-system.md` §4A). Never generate a post from a topic with no evidence behind it.

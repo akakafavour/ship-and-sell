@@ -17,7 +17,7 @@
 | Question | Result | What we did |
 |----------|--------|-------------|
 | Name the 5 leaks in your own words | Blank (recall failure) | Taught the journey-chain version; next session = match 3 scenarios to leaks (recognition before recall) |
-| Pick a lab product | Blank | Defaulted to Beehiiv — required by restart-plan Day 1 anyway; signup chore becomes lab specimen #1 |
+| Pick a lab product | Blank | Next practice: select one qualified self-serve SaaS or public product journey using the current SOP rubric. |
 | 3 bullets for today | Blank | Fill-in-the-blank starters written into raw-notes.md — 3 one-line sentences |
 
 **Lesson for the AI:** blanks on day 1 are a teaching signal, not a failure signal. Shrink the ask, never drop it.

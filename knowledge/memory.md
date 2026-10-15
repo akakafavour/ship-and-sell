@@ -2,8 +2,10 @@
 
 > **STATUS: ACTIVE** — Read every session.
 
+> ⚠️ **HOW TO READ THIS FILE:** everything below is an append-only history. Entries dated before Sep 24 2026 describe the **old "Revenue System Strategist" positioning, the old offer ladder, the Beehiiv newsletter era, and the old file names**. All of that is superseded. The only current identity is in `positioning-and-offer.md`, the only current pricing in `MASTER-PLAN-30-DAYS.md` §4, and the only current file map in `AGENTS.md` §4. **Never quote a pre-H5 entry as a current fact.** If a statement here contradicts those three files, those three files win.
 
-**Last updated:** Wed Sep 24 2026 (session H5 — identity locked, ladder rebuilt, content system created, git initialized)
+
+**Last updated:** Sun Oct 11 2026 (session H8 — launch-readiness workflow alignment)
 
 ## What happened Sep 24 — session H5 (identity + pricing + content system + git)
 - **Identity LOCKED (final, never reopens):** Akaka is publicly a **lifecycle marketer**. "Revenue strategist" dead — nobody searches it. One-liner everywhere: "I help SaaS and startup founders turn signups into retained, paying users — through lifecycle marketing." The 5 Leaks = private diagnostic engine only.
@@ -264,3 +266,18 @@ Newsletter is deferred. We've built an agency-scale operating system.
 
 **Next Action:**
 Begin executing the daily pipeline. Connect to the VPS, clone the repo, and start feeding @scout and @creator with daily inputs. Watch YouTube videos and extract new rules to skills/virality-patterns/SKILL.md.
+
+## H7: October 11, 2026 — Pre-launch clarification and offer/gate reconciliation
+- Akaka confirmed Ship & Sell has **not launched yet**. Empty leads, product-lab, and performance trackers are expected pre-launch; do not report them as missed activity or infer any follow-up is overdue from blank rows.
+- The active price ladder is the one in `MASTER-PLAN-30-DAYS.md` §4: first 3 free private teardowns, then $500 Audit, $1,500 Fix, $2,500 Implementation on request, and retainer/larger builds scoped per client. No $300 founding offer.
+- Updated the Master Plan and SOP to make the gates match that ladder and to state that the first-client sprint begins when Gate 0 is verified and outreach starts. Older entries above remain historical and are not current instructions.
+
+## H8: October 11, 2026 — Launch-readiness content and outreach alignment
+- Akaka asked whether the workspace was free of stale instructions and whether the content-to-DM workflow would work without errors. The accurate answer: previously it was not aligned; known conflicts below were corrected. Do not promise an error-free launch.
+- Marked the old micro-copy and viral-writing guides as superseded; the active workflow is `content-system.md` §4A. Content now routes evidence → supported angle → format → Akaka's rough hook → critique/comparison → Humanizer plus independent fact/privacy/identity QA → Akaka's publish decision. Log only after publication.
+- Aligned outreach around firsthand trial, public-source, and warm-referral evidence paths. Akaka attempts the DM first; AI critiques and humanizes without changing facts; Akaka sends. Public evidence is not a full teardown. Akaka owns the primary leak diagnosis.
+- Reconciled posting, study, and DM targets with the Master Plan and marked production quotas as not due before Gate 0/launch. Updated `product-lab.md` to clean UTF-8 and preserve an explicit empty pre-launch state.
+- Added guards for unsupported skill examples, draft-bank stories, gate-ineligible CTAs, testimonial/publication-permission separation, and unsupported revenue guarantees. No content or outreach was sent or published in this session.
+- Gate 0 has not been verified, and the workflow has not yet been smoke-tested with a real observation plus Akaka's first hook/DM attempt. Before treating it as launch-ready, complete Gate 0 and test the sequence on real inputs; the blank pre-launch trackers remain expected.
+
+- Final consistency pass aligned the public-signal path across SOP, outreach playbook, agent, and pipeline: comment first; DM only after a conversation starts or the founder explicitly requests it. The firsthand trial path remains separate. Old content guides remain physically present but marked superseded; story prompts and draft-bank claims require source verification.

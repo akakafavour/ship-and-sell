@@ -1,8 +1,9 @@
-# CONTENT POST BANK — Ready-to-Post & Reference
+# CONTENT BANK — Lifecycle Drafts & Story Prompts
 
-> **STATUS: ACTIVE** — All posts from the Ship & Sell build sessions. Copy, edit your voice in, post.
-> Rule: Never post unedited. Read it out loud first. If it sounds like you'd say it to a founder across a table, ship it.
-> Target metric: SAVES and BOOKMARKS over likes. Teaching posts with dashboard actions win those.
+> **STATUS: ACTIVE REFERENCE** — Candidate topics and draft prompts only, not evidence or approved copy. Do not copy a claim or hook as fact; first match it to a real observation, source, or client-safe evidence, then rewrite it in Akaka's voice.
+> **Not a publishing queue:** numerical benchmarks and example scenarios below are placeholders until verified and sourced. POST 16 (Akaka's own launch/build journey) is prohibited by the private-lane rule. POST 17's founder conversation is not verified in the trackers; do not use it unless Akaka confirms and logs the real conversation. The content system and current evidence rules override every draft here.
+> **Lifecycle filter:** Every draft must connect to Acquisition, Conversion, Onboarding, Retention, or Referral. If it is broad SaaS advice, add the lifecycle mechanism or do not publish it.
+> Possible learning signal: saves/bookmarks may indicate utility. This is not a guarantee or a required outcome; use the current performance log to assess actual results.
 
 ---
 
@@ -402,5 +403,19 @@ Fix the message before you pay to amplify it.
 
 ---
 
-> **Content angles have moved.** The full 90-day topic bank now lives in `knowledge/content-system.md` (Section 2: The Full Angle Map). This file contains ready-to-post examples only.
+> **Content angles have moved.** The full 90-day topic bank lives in `knowledge/content-system.md`. This file contains adaptable drafts and prompts only.
 
+---
+
+## PERSONAL STORY PROMPTS — USE ONLY IF TRUE
+
+These prompts replace old “ready-made stories.” They are not claims for Akaka to copy. Use one only when the event actually happened and add the concrete detail from `raw-notes.md`.
+
+1. A product's empty dashboard made you leave before reaching first value.
+2. A welcome email acted like a login receipt instead of guiding the next step.
+3. A Port Harcourt seller followed up faster and more clearly than a software product.
+4. You changed a profile line, banner, or CTA after noticing real friction in your own journey.
+5. A founder's public post revealed a lifecycle problem better than a generic market report could.
+6. You saw a product make a smart handoff from landing-page promise to first action.
+
+**Story rule:** one real moment → one lifecycle observation → one question or conclusion. Never invent a client, result, subscriber count, reply, or product test.

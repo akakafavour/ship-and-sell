@@ -1,34 +1,31 @@
-# Ship & Sell � The Operating System
+# Ship & Sell — Operating System
 
-> **Welcome. This is not a software application.** 
-> This is a documented business operating workspace and lifecycle marketing engine for Akaka Favour.
+> This repository is Akaka Favour's working system for a lifecycle-marketing service to self-serve SaaS founders.
 
-## START HERE: The Operating Rules
+## Start here
 
-If you are an AI agent, script, or collaborator reading this repo for the first time, you must read **AGENTS.md**. It is the absolute authority on how this repository works, which files override which, and what the business rules are. 
+Every session follows `AGENTS.md` §2. In brief: read `knowledge/memory.md`, read `knowledge/OPERATING-LOOP.md`, then consult the Master Plan and SOP for strategy or execution. Sweep the active trackers and respect the pre-launch status recorded in memory.
 
-### The Core Architecture
+## Authority
 
-This repository runs a zero-memory automated pipeline driven by 4 subagents. 
+- `AGENTS.md` — workspace operating rules and file map.
+- `knowledge/MASTER-PLAN-30-DAYS.md` — strategy, offer ladder, gates, and ICP.
+- `knowledge/SOP.md` — qualification, outreach, and delivery procedures.
+- `knowledge/OPERATING-LOOP.md` — session router and due-today sweep.
+- `knowledge/content-system.md` — sole active content workflow.
 
-- **AGENTS.md** � The Operating System & Authority Order.
-- **knowledge/MASTER-PLAN-30-DAYS.md** � The Strategy Authority (Who we target, what we sell).
-- **knowledge/PIPELINE-PLAYBOOK.md** � How to operate the 4 automated subagents.
+Two older content guides are retained as **superseded legacy references**; the current file map identifies them. The draft bank and voice story prompts are not proof or permission to publish.
 
-### The Pipeline
+## Local agents
 
-The business operates via 4 subagents located in .opencode/agents/ (and synced to the global config). These subagents automatically load strict rule files ("skills") from the skills/ directory:
+- `@scout` — source-based prospect research and qualification support.
+- `@auditor` — evidence organization and candidate leak hypotheses; Akaka makes the final diagnosis.
+- `@outreach` — coach-mode critique and unapproved DM drafts; never sends.
+- `@creator` — coach-mode content critique and unapproved drafts; never publishes.
+- `@product-marketing` — advisory role; does not override the Master Plan.
 
-1. **@scout** (Lead Qualification)
-2. **@auditor** (SaaS Lifecycle Diagnostics)
-3. **@outreach** (Cold Pitching & DM Drafting)
-4. **@creator** (Personal Brand Content Engine)
+## Coach Mode and evidence
 
-### Stale / Deferred Files
+Akaka attempts the hook or message first. AI critiques with worked/fix/principle and may offer a comparison draft. Each factual claim must be traceable to a logged observation or source. The Humanizer improves prose; it does not verify facts. Akaka chooses the diagnosis, personalizes client-facing copy, and personally sends or publishes. No agent acts externally.
 
-As noted in AGENTS.md, any file that contradicts the Master Plan is **stale and deferred**. This includes anything related to launching a newsletter, selling to non-SaaS founders, or building portfolio sites. The focus is entirely on finding SaaS trial leaks and closing clients via private audits.
-
-## ?? Hard Rules for Agents
-- **No hallucination:** Do not invent client results, fake backstory, or theoretical teardown details.
-- **Coach mode:** AI drafts and critiques. The human (Akaka) reviews, edits, and sends. AI never publishes autonomously.
-- **Privacy:** Never publish identifiable teardown details without explicit permission.
+Public identity: **lifecycle marketer**. The diagnostic framework is Acquisition → Conversion → Onboarding → Retention → Referral. Protect founder privacy; do not invent client results, product behavior, personal stories, or benchmarks.

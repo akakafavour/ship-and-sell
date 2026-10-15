@@ -2,6 +2,7 @@
 
 > **STATUS: ACTIVE** — Companion to `MASTER-PLAN-30-DAYS.md`. This file is written so that a future hire (or AI agent) could run steps of the pipeline by reading it. Build your SOP habit here: every time you do a step manually, improve this file instead of keeping it in your head.
 > Pairs with: `product-lab.md` (study format) · `leads-tracker.md` (pipeline) · `learning-log.md` (skill building).
+> **Launch gate:** Until Gate 0 is verified in `MASTER-PLAN-30-DAYS.md` §7, complete setup only. Daily prospecting, outreach, content, and production quotas are not due; empty trackers are not misses.
 
 ---
 
@@ -31,14 +32,14 @@
 
 ### Daily rhythm (phone-realistic)
 - **Research 10–15 prospects/day** → **score** → **deep-study only 1–3/day** → **DM on day 3–4 of observation.**
-- Volume ruling: **30–40 personalized DMs/week** (5–8 per weekday). NOT 50–60 — a DM built on a real observation cannot be produced 10×/day on a phone, and a swapped-name DM is worse than no DM. The un-copy-pasteable test: if changing only the product name makes the DM true for another SaaS, rewrite it or don't send it.
+- Volume ruling: **3–5 evidence-based DMs per weekday after ramp**, matching the Master Plan. This is a post-launch target, not a pre-launch obligation. A DM built on a real observation cannot be produced 10×/day on a phone, and a swapped-name DM is worse than no DM. The un-copy-pasteable test: if changing only the product name makes the DM true for another SaaS, rewrite it or don't send it.
 
 ### Folder per prospect (create in Google Drive or this workspace, one folder each)
 ```
 /ProductName - FounderHandle
   01-finding.md      ← landing promise (pre-signup line), signup friction, onboarding notes
   02-email-log.md    ← every email + in-app prompt: day, subject, trigger, ask (silence = data, check spam first)
-  03-day7-analysis.md ← the ONE leak verdict + 2 supporting observations
+  03-day7-analysis.md ← evidence + Akaka's confirmed leak verdict (if decided) + 2 supporting observations
   04-outreach.md     ← DM text sent, date, follow-up date, reply log
 ```
 
@@ -55,6 +56,16 @@
 - **7–10 → study now** (start the folder, sign up)
 - **5–6 → watchlist** (re-check in 2 weeks)
 - **<5 → drop, log nothing further**
+
+### Three paths to a client — signup is optional
+
+Product signups produce the deepest evidence, but they are not the only way Ship & Sell earns conversations. Use the least-invasive path that gives a real, specific observation.
+
+1. **Public-signal path:** A founder posts about a launch, churn, trial conversion, activation, pricing, or a growth problem. Read the post, website, pricing page, and public product materials. Leave a useful public comment first; DM or offer a private note only after a conversation starts or the founder explicitly requests it. Base the note only on public information; never imply you used the product.
+2. **Content-to-conversation path:** Publish a lifecycle mechanism drawn from a real past study, verified public example, or founder question. The profile points to a small teardown invitation. When a founder responds, ask three baseline questions, then decide whether a private review needs account access.
+3. **Referral/partner path:** Ask trusted designers, developers, email specialists, communities, and past contacts one precise question: “Do you know a self-serve SaaS founder losing users between signup and payment?” A warm introduction can begin with a discovery conversation, not a trial account.
+
+**Rule:** A public-page observation is enough for a comment or a three-bullet note. A full lifecycle teardown requires evidence from the founder, permissioned access, or a genuine trial experience.
 
 ### Email capture workflow (the Gmail question, ruled)
 There is no Gmail MCP in this environment — no AI auto-watches your inbox. Workable options, pick one:
@@ -95,7 +106,7 @@ There is no Gmail MCP in this environment — no AI auto-watches your inbox. Wor
 ## 7. Lead magnet & email list (FUTURE — not now)
 
 - Trigger: **after the first 2–3 paid clients**, not before.
-- The Revenue Leak Checklist (draft already in `lead-magnet-revenue-leak-checklist.md`) becomes the lead magnet → Beehiiv relaunches as the build-in-public log of real client results ("here's exactly what I did for X, week by week") — advice from proof, not theory.
+- The 5 Lifecycle Leaks Checklist (`lead-magnet-revenue-leak-checklist.md`) becomes the lead magnet → Beehiiv relaunches as the build-in-public log of real client results ("here's exactly what I did for X, week by week") — advice from proof, not theory.
 - Role then: newsletter converts your content audience into future buyers (courses/cohort) — Layer 3 of the long-term architecture. Until then: paused, no guilt.
 
 ## 8. What success looks like
@@ -107,22 +118,24 @@ There is no Gmail MCP in this environment — no AI auto-watches your inbox. Wor
 - The honesty line, said on every paid engagement: "I can't guarantee a revenue number — traffic quality and pricing also move it. Here's the range, and I'll check your numbers in 30 days."
 
 **For the business (milestones, not dates):**
-- [ ] 3 free teardowns delivered → 3 testimonials
-- [ ] First $300 Trial Activation Fix paid
-- [ ] First $500 engagement
-- [ ] 10 documented case files (leak → shipped → baseline → 30-day number)
+- [ ] Gate 1: 3 free private teardowns delivered; request honest feedback/testimonials if earned, without making them a condition of free work; at least one founder shows genuine interest in paid work
+- [ ] Gate 2: first paid engagement delivered at the applicable §4 price ($500 Audit, $1,500 Fix, or $2,500 Implementation only when requested); baseline recorded and 30-day check scheduled
+- [ ] Gate 3: 3 paid engagements have case files with baseline and 30-day measurements; publication permission is separate and optional
+- [ ] Gate 4: first client-requested $2,500 Implementation delivered
 - [ ] First retainer
 - [ ] First $5K month
 - [ ] First hire (research/VA running steps 1–4)
 - Then the long ladder: productized agency → education layer → portfolio stage.
+
+The business is currently pre-launch, as confirmed by Akaka. These are future milestones, not overdue tasks. Use `MASTER-PLAN-30-DAYS.md` §7 as the gate authority; there is no $300 founding offer or later switch to a $500 standard rate.
 
 **The session gate (unchanged, from the master plan):** a session failed unless it produced at least one of — a post published · a founder logged · a DM/email sent · an audit advanced · a sales conversation moved.
 
 ## 9. Lead temperature model
 
 - **COLD** — never interacted. Sources: X latest-tab searches, Product Hunt last-14-day launches, r/SaaS + Indie Hackers feedback threads. Worth touching ONLY when you can state one specific product observation; otherwise skip.
-- **WARM** — some connection: past freelance clients, dev contacts, LinkedIn connections, people who commented on your posts. ~20 messages in week 1 with the intro ask (script in `delivery-templates.md`). Highest close rate.
-- **HOT** — buying intent: asks for onboarding feedback, mentions churn/flat growth, replies positively to a teardown, asks about pricing. **Follower count never makes a lead hot — intent does.** Hot leads skip the rungs and go straight to the Trial Activation Fix scope.
+- **WARM** — some connection: past freelance clients, dev contacts, LinkedIn connections, people who commented on your posts. At launch, use a first-week batch of about 20 personalized introduction requests only if suitable contacts exist (script in `delivery-templates.md`). Highest close rate.
+- **HOT** — buying intent: asks for onboarding feedback, mentions churn/flat growth, replies positively to a teardown, asks about pricing. **Follower count never makes a lead hot — intent does.** After Gate 1, scope hot leads directly to the appropriate current offer in §4; do not force them through an unnecessary rung or invent a Trial Activation Fix price.
 - Every lead: Next Action + date in the tracker, ONE follow-up after 4–5 days, then `dead`. Two touches, no chasing.
 
 ## 10. The email taxonomy — the audit checklist (what makes a teardown sharp)
@@ -178,3 +191,4 @@ Same diagnosis skill, six deliverable shapes. The founder's situation picks the 
 - **Conversion chain:** count found → DM'd → replied → call → proposal → paid weekly. **The weakest stage is automatically next week's project.** Zero replies = fix the DM; replies but no calls = fix the CTA; calls but no closes = fix the offer/objections. You never "try harder" — you fix the measured leak.
 
 **Weekly ritual (10 min):** which source produced · which post produced · which chain stage leaked · one change for next week.
+- Volume ruling: **3–5 evidence-based DMs per weekday after ramp**, matching the Master Plan. This is a post-launch target, not a pre-launch obligation. A DM built on a real observation cannot be produced 10×/day on a phone, and a swapped-name DM is worse than no DM. The un-copy-pasteable test: if changing only the product name makes the DM true for another SaaS, rewrite it or don't send it.

@@ -1,76 +1,37 @@
-# THE AUTOMATED PIPELINE PLAYBOOK (Phone-Ready)
+# Ship & Sell Pipeline Playbook
 
-> **STATUS: ACTIVE**
-> This file defines the **Zero-Memory Pipeline**. You do NOT need to memorize or manually invoke 40+ skills. 
-> You trigger **one subagent or master command**, and the system automatically orchestrates the underlying GitHub skills.
+> **STATUS: ACTIVE.** This file explains how the local agents support the workflow. `MASTER-PLAN-30-DAYS.md` owns strategy, gates, and prices; `SOP.md` owns operating procedure. Agents prepare evidence and drafts. Akaka makes the primary diagnosis and personally sends or publishes.
 
----
+## The operating sequence
 
-## 1. Skill vs. Subagent: The Clear Distinction
+1. **Scout:** evaluate a prospect from information Akaka supplies or public sources. Show each score with its source and uncertainty. Akaka decides whether to study it and logs the lead.
+2. **Study:** Akaka signs up and observes the product, or provides a public source. Record what was actually seen in `product-lab.md`. Public-page evidence supports a public-journey note only, not a full product teardown.
+3. **Auditor:** organize evidence by SaaS type and the five leak names. Return candidate findings, supporting evidence, unknowns, and questions. Akaka chooses the primary leak. The auditor must not present its hypothesis as Akaka's final diagnosis or send the teardown.
+4. **Outreach:** follow the path rules in the SOP and outreach playbook: public evidence gets a useful comment first and a DM only after conversation starts or the founder requests it; a firsthand trial may use the day 3–4 observation path; warm leads use an introduction. Akaka writes the first rough message. The agent critiques, Humanizes, and returns an unapproved comparison; Akaka reviews and sends it himself.
+5. **Creator:** Akaka supplies a logged observation and rough hook. The agent helps select a supported angle and format, critiques the hook, runs the Humanizer and QA, and returns an unapproved comparison. Akaka edits and publishes if he chooses.
+6. **Log:** update trackers only for work that actually happened. Do not record a draft as a published post, an unsent message as outreach, or an unverified inference as an observation.
 
-| Concept | What It Is | Real-Life Analogy | Location in Workspace |
-| :--- | :--- | :--- | :--- |
-| **SKILL (`SKILL.md`)** | A specialized **tool or textbook**. A set of strict formulas, banned words, heuristics, and benchmarks for ONE specific task (e.g. humanizing AI copy, calculating churn, engineering LinkedIn hooks). | The wrench or surgical instrument. | `skills/marketingskills/`, `skills/humanizer/`, `skills/linkedin-skills/` |
-| **SUBAGENT (`.md`)** | An autonomous **worker / specialist**. It has a specific role, knows when to use tools, and chains multiple skills together to deliver a finished business asset. | The trained mechanic or surgical specialist. | `.opencode/agents/` (`@scout`, `@auditor`, `@outreach`, `@creator`) |
+## Agent roles
 
----
+- `@scout` — source-based lead scoring and qualification; no guessed facts.
+- `@auditor` — evidence organizer and diagnostic coach; Akaka owns the final leak judgment.
+- `@outreach` — evidence-based message critique and drafting; never sends.
+- `@creator` — evidence-based content coaching and drafting; never publishes.
+- `@product-marketing` — advisory only when Akaka asks for strategic review; it does not override the Master Plan.
 
-## 2. The 4 Subagents in Your Business
+## Command inputs
 
-```
-   ┌────────────────────────────────────────────────────────┐
-   │                    AKAKA (ON PHONE)                    │
-   │               Uses 4 Simple Pipeline Commands          │
-   └────────────────────────────────────────────────────────┘
-         │                   │                 │
-         ▼                   ▼                 ▼
-   [@scout]             [@auditor]        [@outreach]
-   Qualifies Leads      Finds The Leak    Drafts Cold DM
-         │                   │                 │
-         └─────────┬─────────┴─────────────────┘
-                   │
-                   ▼
-              [@creator]
-    Turns Observations into LinkedIn/X Posts
-```
+- `pipeline:qualify <source/product + public evidence>`
+- `pipeline:audit <product + source path + observed events/email log>`
+- `pipeline:outreach <founder + evidence path + observation + Akaka's rough DM>`
+- `pipeline:content <mode: choose / review / new / hook / short-form + goal/platform + evidence or tracker location + Akaka's rough hook when drafting>`
 
-### 1. `@scout` (Lead Finder & Qualification)
-* **What it does:** Scores SaaS candidates (0–10) using your ICP checklist.
-* **Skills it calls automatically:** `marketingskills/prospecting`, `SOP` scoring rubric.
-* **Your Phone Trigger:** `pipeline:qualify <Product URL or Founder Twitter>`
+If the content request is ambiguous, ask whether Akaka wants a recommendation only, a review/adaptation, or a new draft. For recommendation-only, inspect the relevant trackers and return source, angle, and format without drafting. For draft requests, ask for Akaka's attempt first. Never treat a content-bank draft or story prompt as evidence.
 
-### 2. `@auditor` (Diagnostic & Teardown Specialist)
-* **What it does:** Classifies the SaaS Type (Usage, Seat, Dev, etc.), spots the primary leak, and calculates the monthly Leak Math bleed.
-* **Skills it calls automatically:** `marketingskills/cro`, `marketingskills/onboarding`, `marketingskills/churn-prevention`, `copy-map` SaaS types.
-* **Your Phone Trigger:** `pipeline:audit <Product Name> <Notes on what happened>`
+## Launch and price gates
 
-### 3. `@outreach` (Cold DM & Pitch Drafter)
-* **What it does:** Takes audit findings and writes an un-copy-pasteable, non-salesy 4-line evidence DM + follow-up.
-* **Skills it calls automatically:** `marketingskills/cold-email`, `humanizer` (strips robotic AI tells).
-* **Your Phone Trigger:** `pipeline:outreach <Founder Name> <Product> <Leak observed>`
+Before Gate 1, only the first three free private teardowns may be offered; do not quote paid work. After Gate 1, use only the Master Plan menu: $500 Audit, $1,500 Fix, $2,500 Implementation on request, and separately scoped retainer/larger builds. No $300 founding offer. Respect client privacy and seek publication permission separately.
 
-### 4. `@creator` (Content & Personal Brand Engine)
-* **What it does:** Takes any thought, lesson, or audit observation and turns it into a humanized LinkedIn or X post.
-* **Skills it calls automatically:** `linkedin-skills/hook-extractor`, `linkedin-skills/post-writer`, `marketingskills/copywriting`, `humanizer`.
-* **Your Phone Trigger:** `pipeline:content <Raw thought, opinion, or observation>`
+## Non-negotiable boundary
 
----
-
-## 3. How to Run This from Your Phone (Step-by-Step)
-
-When connected to OpenCode via OpenChamber or SSH on your phone, you just use the shortcuts:
-
-### Scenario A: You see an interesting SaaS founder on X
-1. You type: `pipeline:qualify https://exampleapp.com`
-2. `@scout` returns: Score (8/10), qualified, explains why.
-3. You sign up on your phone with your burner Gmail.
-
-### Scenario B: Day 3 after testing the app
-1. You type: `pipeline:audit ExampleApp Onboarding asked for team invite before I even saw a dashboard`
-2. `@auditor` returns: The complete 1-page Teardown + Leak Math.
-3. You type: `pipeline:outreach Marc ExampleApp Activation gap at step 2`
-4. `@outreach` returns: The exact 4-line LinkedIn/X DM ready to paste.
-
-### Scenario C: You want to post on LinkedIn/X today
-1. You type: `pipeline:content Why asking for a team invite on Day 1 kills seat-based SaaS`
-2. `@creator` runs the hook formulas $\rightarrow$ formats the body with whitespace $\rightarrow$ strips AI buzzwords with `humanizer` $\rightarrow$ outputs the final post ready to paste into LinkedIn or Buffer.
+No agent signs up for products, contacts founders, sends DMs/emails, posts, schedules, or claims work was completed unless Akaka actually did it. Every client-facing claim must trace to recorded evidence. Humanizer improves prose; it does not verify facts.

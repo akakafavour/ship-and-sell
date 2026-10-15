@@ -1,6 +1,6 @@
 # Micro-Copy Content System — X & Meta Threads
 
-> **STATUS: ACTIVE** — Read every session when writing X short-form content.
+> **STATUS: SUPERSEDED — LEGACY REFERENCE ONLY.** `content-system.md` is the sole active content workflow. Do not follow this file's daily cadence, canned claims, or line bank as approved copy. Keep it only for historical reference; verify every claim against current evidence.
 
 ## Reference for Ship & Sell Short-Form Content
 
@@ -128,21 +128,21 @@ No claim, no teaching — just a genuine, specific question.
 
 ---
 
-### 8. Reflective Build-in-Public Observation
-A personal, in-progress reflection — not a lesson, not a claim of expertise.
+### 8. Reflective Observation — CRAFT ONLY
+An honest reflection on **the discipline itself** — not on your journey, your numbers, or your launch.
 
 **Ship & Sell example:**
 ```
-One thing I'm learning about cold outreach:
+One thing about lifecycle marketing I keep having to relearn:
 
-A "no reply" isn't a rejection. It's just not their week.
+The leak is almost never copy.
 
-I used to take silence personally. Now I just follow up once and move on.
+It's the thing nobody built.
 
-Anyone else had to unlearn that?
+Anyone else keep finding the fix isn't a sentence?
 ```
 
-**Critical guardrail:** reflect on *building the business* — not on audit results or client outcomes you don't have yet. This is build-in-public lane.
+**Critical guardrail:** reflect on **the craft** — how the work is done, what you keep getting wrong about the discipline. **NEVER** reflect on building Ship & Sell, your launch, follower counts, or client outcomes. That lane is private per `MASTER-PLAN §9`.
 
 **When to use:** 1x/week max.
 
@@ -214,7 +214,7 @@ These lines attack the gap AFTER the norm (email sequence, onboarding) is done. 
   - Quick-Hit List: 1x/week
   - Question-Hook: 1x/week
   - Direct Question to Audience: 1x/week
-  - Reflective Build-in-Public: 1x/week max
+  - Reflective Observation (craft only, never build-in-public): 1x/week max
 
 ---
 
@@ -228,4 +228,4 @@ These lines attack the gap AFTER the norm (email sequence, onboarding) is done. 
 - [ ] Could you cut a word and lose nothing? If yes, cut it.
 
 ---
-*Reference guide for Ship & Sell micro-copy. Pairs with viral-content-writing-guide.md and SHIP_AND_SELL_MASTER_FILE_v2.md.*
+*Reference guide for Ship & Sell micro-copy. Pairs with `content-system.md` and `viral-content-writing-guide.md`.*

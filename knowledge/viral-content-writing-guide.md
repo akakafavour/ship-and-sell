@@ -1,6 +1,6 @@
 # Viral Content Writing Guide — LinkedIn & X
 
-> **STATUS: ACTIVE** — Read every session when writing LinkedIn/X content.
+> **STATUS: SUPERSEDED — LEGACY REFERENCE ONLY.** `content-system.md` is the sole active content workflow. Do not follow this guide's algorithm claims, posting cadence, or templates as current facts. Verify any reusable claim or example against a reliable source and the current evidence rules.
 
 ## Reference for Ship & Sell Content Creation
 
@@ -32,7 +32,7 @@ Use this alongside the Master File and positioning-and-offer.md whenever draftin
 ### Personal/Story Posts
 - Viral personal stories work through **relatability or contrast**, not drama. A story about an ordinary moment people recognize themselves in outperforms a dramatic "big reveal."
 - Structure: hook (specific moment) → what happened → the lesson/reframe → question.
-- **For Akaka specifically (no clients yet):** the story lane is build-in-public — a real moment from learning the 5-Leak framework, a mistake made building Ship & Sell, a doubt, a small win. Same structure applies. Never imply client work that hasn't happened.
+- **For Akaka specifically (no clients yet):** the story lane draws on **observations and craft**, not on the Ship & Sell journey itself. Per `MASTER-PLAN §9` the builder's-diary / personal-struggle lane is **private** — you learn it, you don't post it. Never imply client work that hasn't happened.
 
 ---
 
@@ -72,4 +72,4 @@ Use this alongside the Master File and positioning-and-offer.md whenever draftin
 - [ ] One explicit CTA at the end
 
 ---
-*Reference guide for Ship & Sell content. Pairs with SHIP_AND_SELL_MASTER_FILE_v2.md and positioning-and-offer.md.*
+*Reference guide for Ship & Sell content. Pairs with `content-system.md` and `positioning-and-offer.md`.*

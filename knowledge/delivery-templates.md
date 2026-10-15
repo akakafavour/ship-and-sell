@@ -100,9 +100,9 @@ Send privately to founders via DM or private link:
 ## 4. OBJECTION HANDLING BANK
 
 - *"No case studies?"*  
-  $\rightarrow$ *"Correct — which is why you receive the full diagnostic audit upfront to evaluate my analysis directly. Half of the fix fee is due only upon your approval of the drafts, in exchange for an honest testimonial and permission to share an anonymized case study."*
+  $\rightarrow$ *"Correct. You can evaluate the diagnostic directly before deciding whether to proceed. Payment is tied to the agreed deliverables, not to a testimonial or permission to publish. I can ask separately for honest feedback after delivery."*
 - *"It's a lot of money right now."*  
-  $\rightarrow$ Point directly to the Leak-Math page: *"Based on current signups, an estimated $[X]/month is leaking out of trial activation. The fix is a one-time $[1,500] engagement to permanently close that gap."*
+  $\rightarrow$ If verified baseline inputs and a source-backed benchmark exist, explain the estimated opportunity and assumptions. Do not call it a guaranteed loss or promise the work will permanently close the gap. If inputs are missing, say the math is unavailable.
 - *"Let me think about it."*  
   $\rightarrow$ *"Understood. Let's schedule a quick check-in for Thursday to see if the roadmap fits your dev cycle."* Follow up once after 4 days. If no reply, mark dead.
 - *"Can you discount this?"*  
@@ -112,14 +112,18 @@ Send privately to founders via DM or private link:
 
 ## 5. OUTREACH & CONVERSATION SCRIPTS
 
-**Warm Outreach (Past contacts/network — Week 1):**  
-> *"Hey [Name] — I'm doing free onboarding teardowns for bootstrapped SaaS founders this month. I sign up, test the full first-week experience, and map where users drop off before paying. Know any founders wrestling with trial-to-paid conversion who'd appreciate that?"*
+**Warm Outreach (past contacts/network; offer only while a free slot remains):**  
+> *"Hey [Name] — I'm offering my first three private lifecycle teardowns for self-serve SaaS founders. I review the signup-to-value journey and send a written diagnostic. Do you know a founder with paying customers who might find that useful?"*
 
 **Cold Evidence-First DM (Requires concrete observation):**  
-> *"Signed up for [Product] Tuesday. The landing page promises [X], but after signup I hit [Y] with no clear pointer to first value, and no email arrived until Day 4. Put together a short private teardown on that handoff — open to taking a look?"*
+> *"I signed up on [date]. At [specific observed step], [what actually happened]. I wrote a short note about that handoff. Would it be useful if I sent it?"*
+
+Use only what Akaka personally observed. For a public-page observation, identify the public source and never imply signup or a full teardown. Akaka writes the first version, reviews any AI critique, and sends it himself.
 
 **Inbound / Hot Intent:**  
 > *"Two options depending on what you need: The $500 Audit provides the full diagnostic report and leak-math roadmap. If you want the copy and trigger journey built directly, the $1,500 Lifecycle Fix covers the full email sequence and placement specs. Which fits your current priority?"*
+
+Use paid-price options only after Gate 1; before then, only the first three free private teardowns may be offered. Use current scope/prices from `MASTER-PLAN-30-DAYS.md` §4.
 
 ---
 

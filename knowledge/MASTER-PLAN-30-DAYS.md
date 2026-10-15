@@ -1,4 +1,4 @@
-# MASTER PLAN — Ship & Sell, First 30 Days (Sep 24 → Oct 23, 2026)
+# MASTER PLAN — Ship & Sell First-Client Sprint
 
 > **STATUS: ACTIVE — THE ONLY PLAN.** This file merges the workspace knowledge base, the Manus briefs (Sep 23-24), the Claude conversation (Sep 24), and the Downloads battle plan. Where they disagreed, the ruling is written here and the debate is CLOSED. External AI chats are input; this workspace is the court of record. Do not re-litigate anything in this file — execute it.
 >
@@ -19,7 +19,7 @@
 
 **YES — all of these:** self-serve or freemium SaaS · existing paying customers (≈$5K–$50K MRR, flexible) · team ≤ 5 · founder still handles growth personally · no dedicated lifecycle marketer · visible signup/activation/churn/trial problem · founder active on X, LinkedIn, Product Hunt, or Indie Hackers.
 
-**NO — walk away from:** idea-stage · no users · no paying customers (that's a product problem, not yours) · no self-serve signup · big growth team · can't afford $300–$500.
+**NO — walk away from:** idea-stage · no users · no paying customers (that's a product problem, not yours) · no self-serve signup · big growth team · cannot afford or justify any correctly scoped paid offer on the current ladder (starting with the $500 Audit).
 
 ## 3. The framework — 5 Leaks (public IP) and how AARRR maps to it
 
@@ -92,19 +92,21 @@ When an external AI teaches you AARRR vocabulary, translate it back through this
 
 ## 7. The gate ladder — milestones, not dates
 
-The sprint window is Sep 24 → Oct 23, but **time never advances a stage — milestones do.** You advance when the gate opens, whether that takes two weeks or two months. When stuck, the gate tells you what's broken. (Long-term stages 6–10 live in §11.)
+**This sprint is milestone-driven, not calendar-driven.** It begins when Gate 0 is verified and Akaka starts outreach; dates never advance a stage. Akaka has confirmed this business has not launched yet, so treat it as **pre-launch** and do not count blank trackers as missed activity. Do not mark Gate 0 complete until its setup criteria are verified. When stuck after launch, the gate tells you what's broken. (Long-term stages 6–10 live in §11.)
 
 **GATE 0 → Setup complete.** Profiles live with the §1 public line · payment route works · tracker exists. Until then, nothing else — including "improving" the profiles again.
 
-**GATE 1 → The proof exists.** 3 free private teardowns delivered · 3 testimonials · at least one founder asked "what would fixing it cost?" Until this gate: no charging, no newsletter, no products, no website — the teardowns ARE the portfolio.
+**GATE 1 → The proof exists.** 3 free private teardowns delivered · request honest feedback and a testimonial only if earned · at least one founder shows genuine interest in what a paid fix would cost. Until this gate: no paid work, no newsletter, no products, no website — the teardowns ARE the portfolio. A testimonial or publication permission is never owed or required in exchange for free work.
 
-**GATE 2 → First money is real.** 2 paid $300 Trial Activation Fixes delivered · day-30 numbers recorded · anonymized-publishing permission in hand. Until this gate: prices don't move.
+**GATE 2 → First money is real.** The first paid engagement is delivered at the applicable price in §4: $500 Audit, $1,500 Fix, or (only when requested) $2,500 Implementation. Capture the client's baseline before work and schedule the 30-day check. There is no $300 founding offer; the listed prices apply from the first paid client.
 
-**GATE 3 → The founding rate dies.** 3 case files with before/after numbers. $500 becomes standard; the $500 Review becomes sellable because diagnosis is now proven, not claimed.
+**GATE 3 → The evidence base is real.** 3 paid engagements have case files with baseline and 30-day measurements. Permission to publish is requested separately and is not required to count a case file. Keep the §4 prices; consider a change only under the evidence-based conversion rule in §4, not because a calendar date or gate changed.
 
-**GATE 4 → The build tier opens.** A client asks for the whole journey built (client-pull, never push). First $1,500–3,000 Lifecycle Fix/Copy Build delivered cleanly.
+**GATE 4 → Implementation is proven.** Deliver the first client-requested Implementation at the listed $2,500 price. It remains client-pull only; a larger, separately scoped build is negotiated per §4.
 
 **GATE 5 → Recurring floor exists.** 2 retainer clients. This is where scaling math starts working.
+
+The offer ladder in §4 is the price authority at every gate. There is no separate founding-rate ladder.
 
 Default weekly rhythm until Gate 2 (the engine, not a schedule): research 10–15 founders/day · deep-study 1–3 products/day · 3–5 evidence DMs/day on weekdays · 5–10 comments/day · 3–4 posts/week from real observations · nightly tracker log · one insight-bank entry minimum.
 
@@ -128,12 +130,12 @@ Full angle map, formats, cadence, and the 90-day engine live in `content-system.
 
 ## 10. First 3 proof clients — mechanics
 
-1. Week 1: 20 warm messages + fill tracker with 30+ qualified cold founders.
+1. At launch, build the first outreach batch: about 20 warm introduction requests and 30+ qualified cold founders in the tracker. These are launch-stage inputs, not deadlines that accrue before launch.
 2. Only founders passing the §2 checklist.
 3. Teardown as a real user: landing-page promise before signup → log every email/in-app prompt 5–7 days → one primary leak + two supporting observations → 1-page private write-up (template in `delivery-templates.md`).
 4. Deliver privately: "Here's what I found. If you want the fixes written, that's the paid piece."
-5. Convert with the honest close: first-paid-engagement framing, $300 founding, second half after draft approval, testimonial + anonymized before/after permission in exchange.
-6. After delivery: testimonial same day + ask for two intros. Each proof client generates the next lead.
+5. After Gate 1, offer only the correctly scoped §4 price: $500 Audit, $1,500 Fix, or $2,500 Implementation when requested. No $300 founding price. For the Fix, use the payment terms in §4; do not promise results.
+6. Ask for honest feedback or a testimonial if the work earned it, and request any anonymized-publication permission separately. Neither is a condition of service. Ask for introductions when appropriate.
 
 ## 11. The long ladder (the $10M+ path)
 

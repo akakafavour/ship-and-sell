@@ -20,15 +20,15 @@ Log every published post to evaluate which formats and virality patterns produce
 ## 2. WEEKLY PROCESS SCOREBOARD
 
 Set commitments on Sunday; verify completion on Friday. Focus on inputs (100% within control), not just outcome metrics.
+Before Gate 0 and launch, production quotas are not due; blank cells are not misses.
 
 ### Process Commitments (Hit / Miss)
 
 | Commitment Goal | Target | Actual | Completed? |
 |-----------------|--------|--------|------------|
-| LinkedIn Posts Published (Rotated Formats) | 3–4 / week | | [ ] |
-| X Original Observations / Threads | 5 / week | | [ ] |
+| Evidence-Based Posts Published (selected platform/format) | 3–4 total / week | | [ ] |
 | Meaningful Founder Comments (2–10x size) | 5–10 / day | | [ ] |
-| In-Depth SaaS Teardown Initiated in Product Lab | 1–2 / week | | [ ] |
+| Deep product studies initiated in Product Lab (after launch) | 1–3 / weekday, per Master Plan | | [ ] |
 | Daily Raw Notes Recorded in `raw-notes.md` | $\ge$ 4 days | | [ ] |
 | Humanizer & 4-Test Review Completed Before Posting | 100% | | [ ] |
 
@@ -40,6 +40,18 @@ Set commitments on Sunday; verify completion on Friday. Focus on inputs (100% wi
 | Post Saves / Bookmarks | $\ge$ 3 / post | | Utility & actionable value |
 | Inbound DMs / Audit Inquiries | $\ge$ 1 / week | | Bio & CTA positioning |
 | Warm / Cold Outreach Replies | $\ge$ 20% | | Observation sharpness |
+
+### Weekly Operating Commitments
+
+Set these on Sunday and review them on Friday. They are controllable inputs, not promises of results.
+
+| Commitment | Target | Actual | Complete? |
+|------------|--------|--------|-----------|
+| Qualified founder candidates scored | 10–15 / weekday | | [ ] |
+| Deep studies / product or public-journey analyses | 1–3 / weekday | | [ ] |
+| Evidence-based DMs personally sent (after ramp) | 3–5 / weekday; not pre-launch | | [ ] |
+| Coach-mode attempts before AI drafts | Every writing task | | [ ] |
+| Content sounds like Akaka (self-score) | 7/10 or above | | [ ] |
 
 ---
 
@@ -59,10 +71,46 @@ Track the health of the entire sales funnel weekly. Identify the weakest link to
 
 ---
 
-## 4. THE FRIDAY 10-MINUTE RITUAL
+## 4. THE MONTH-END READ-OUT (Close the Loop)
+
+> The ledger above collects data. **This section turns it into a decision.** Run it on the last Sunday of each month. If you never do this, the ledger is just a place to write numbers you never read.
+
+**Rank formats by median saves per post** (not averages — one viral post skews an average):
+
+| Format | Posts run | Median saves | Median DMs | Verdict |
+|---|---|---|---|---|
+| | | | | Double / Hold / Kill |
+
+**Rank virality patterns the same way:**
+
+| Pattern | Posts run | Median saves | Median comments | Verdict |
+|---|---|---|---|---|
+| | | | | Double / Hold / Kill |
+
+**Then answer three questions:**
+
+1. **Which single format produced the most direct founder DMs?** → that becomes next month's default on the days it fits.
+2. **Which format ran most and performed worst?** → it's on probation. Two more bad weeks and it stops.
+3. **Did saves or DMs drive the month?** → Saves mean you're teaching well. DMs mean your profile and CTA are converting. **Strong saves + weak DMs is a profile problem, not a content problem** — fix `profile-optimization.md`, not the writing.
+
+**Then set next month's mix deliberately** — don't just default:
+
+| Slot | Format to run | Why (cite the ledger) |
+|---|---|---|
+| Anchor (40%) | | |
+| Secondary (30%) | | |
+| Experimental (20%) | the format you're least sure about | |
+| Story/observation (10%) | | |
+
+**Rotation rule:** never run the same format two days running. The rotation is what generates the data.
+
+---
+
+## 5. THE FRIDAY 10-MINUTE RITUAL
 
 Answer these 4 questions at the conclusion of every week:
 1. Which acquisition channel produced the highest-quality leads this week?
 2. Which post format and angle generated the most saves and genuine comments?
 3. Where did the conversion chain experience the biggest drop-off?
 4. **The single operational change to implement next week:** _______________________
+5. **What did I promise, miss, and learn about the process?** _______________________

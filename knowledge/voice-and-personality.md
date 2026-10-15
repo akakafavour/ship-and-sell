@@ -1,6 +1,6 @@
-# Voice, Personality & Authentic Story Bank
+# Voice, Personality & Story-Prompt Bank
 
-> **STATUS: ACTIVE** — Reference before drafting any post, comment, or outreach DM. This file provides voice calibration and ground-truth personal stories to prevent AI-cadence and fabricated experiences.
+> **STATUS: ACTIVE** — Reference before drafting any post, comment, or outreach DM. The story bank is a set of candidate prompts, not proof that an event occurred. Confirm each moment with Akaka and log it in `raw-notes.md` before using it publicly. The file's voice and banned-language rules remain active.
 
 ---
 
@@ -32,11 +32,11 @@
 
 ---
 
-## 3. REAL PERSONAL STORY BANK (Ground-Truth Experiences)
+## 3. PERSONAL STORY PROMPTS — VERIFY BEFORE USE
 
-Use these lived moments whenever a personal angle, belief post, or contrast story is needed. **Never invent fake stories.**
+Treat every item below as unverified until Akaka confirms that it happened and records the specific source/detail in `raw-notes.md`. Do not repeat illustrative numbers, timing, or founder comparisons as facts without that confirmation.
 
-### Category A: Real Observations & Teardown Moments
+### Category A: Candidate Observation Prompts
 1. **The WhatsApp Seller vs. SaaS Follow-Up:**  
    *Observation:* A vendor in Port Harcourt selling watches on WhatsApp responds in 2 minutes, answers questions directly, and follows up the next morning. Meanwhile, a funded SaaS startup sends a generic receipt email and goes silent for 5 days.  
    *Lesson:* Prompt, human follow-up beats automated silence every time.
