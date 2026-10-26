@@ -40,12 +40,9 @@ Treat every item below as unverified until Akaka confirms that it happened and r
 1. **The WhatsApp Seller vs. SaaS Follow-Up:**  
    *Observation:* A vendor in Port Harcourt selling watches on WhatsApp responds in 2 minutes, answers questions directly, and follows up the next morning. Meanwhile, a funded SaaS startup sends a generic receipt email and goes silent for 5 days.  
    *Lesson:* Prompt, human follow-up beats automated silence every time.
-2. **The 30-Second Drop-off:**  
-   *Observation:* Signing up for a new product, hitting a completely empty dashboard with no guided setup, and quietly closing the tab 30 seconds later.  
-   *Lesson:* If a user doesn't hit a first win in 3 minutes, they aren't coming back.
-3. **The 5-Email Silence:**  
-   *Observation:* Signing up for 5 different software tools in one week and receiving the exact same "Welcome to [App], here is your login link" receipt email from 4 of them.  
-   *Lesson:* A welcome email is your highest-open asset; treating it as a login receipt wastes the best attention you will ever get.
+2. **The 30-Second Drop-off:** ❌ **REJECTED by Akaka (Oct 26 2026) — "lies."** The empty-dashboard anecdote did not happen as written. Never narrate it as lived experience. The *lesson* survives only as a general teaching claim, not a personal story.
+3. **The 5-Email Silence:** ⚠️ **NARRATIVE UNVERIFIED (Oct 26 2026)** — the "5 tools in one week, 4 identical" anecdote is not confirmed and must not be narrated. The *usable* signal is the logged pattern in `raw-notes.md` accumulator ("welcome email acts merely as login receipt," seen ×5) — count-faithful framing only, no invented specifics.
+   *Lesson (teaching claim, no anecdote):* A welcome email is your highest-open asset; treating it as a login receipt wastes the best attention you will ever get.
 
 ### Category B: The Local Lens (Nigeria / Port Harcourt)
 4. **The Trust Deficit Reality:**  

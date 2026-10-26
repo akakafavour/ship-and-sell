@@ -5,6 +5,14 @@
 > ⚠️ **HOW TO READ THIS FILE:** everything below is an append-only history. Entries dated before Sep 24 2026 describe the **old "Revenue System Strategist" positioning, the old offer ladder, the Beehiiv newsletter era, and the old file names**. All of that is superseded. The only current identity is in `positioning-and-offer.md`, the only current pricing in `MASTER-PLAN-30-DAYS.md` §4, and the only current file map in `AGENTS.md` §4. **Never quote a pre-H5 entry as a current fact.** If a statement here contradicts those three files, those three files win.
 
 
+**Last updated:** Mon Oct 26 2026 (session H9 — live-profile audit vs identity lock)
+
+## What happened Oct 26 — session H9 (profile audit + rewrites delivered)
+- Audited live profiles from screenshots (LinkedIn, X, Instagram) against the identity lock: **every platform still carries the dead "Revenue Strategist / Revenue Systems Strategist" identity + dev references** — LinkedIn headline + banner, X bio + banner + pinned (Jul 14 "systems problem"), IG name/bio. None of the four completion criteria in `profile-optimization.md` met. Full before→after rewrites delivered in chat (prescribed copy from `profile-optimization.md` as base).
+- **Akaka's corrections applied:** (1) **NO location in profile copy** — "Port Harcourt" line stripped from the About draft ("am remote"); daily-life PH observations may still fuel POSTS per AGENTS rule 4, but profiles stay location-free. (2) Pinned-post draft built on voice-prompt #2 (30-second drop-off) **REJECTED as fabricated** — "lies." `voice-and-personality.md` updated: #2 rejected, #3 narrative flagged unverified (accumulator ×5 count is the only usable signal).
+- **Pinned rebuilt from real logged signal:** `raw-notes.md` accumulator "welcome email acts merely as login receipt" seen ×5 (Sep 2026) — count-faithful draft ending with the "happy to look" invitation. Second real post candidate logged Sep 11: marketing tool demanding card details before any UI value.
+- Pending from H9 (Akaka's clicks): apply LinkedIn headline/About/banner, X bio/banner/pinned, IG bio; claim custom URL `linkedin.com/in/akakafavour`; verify badge; Featured = 5-Leaks checklist PDF (asset exists, marked client-facing). Scoreboard action: profiles applied = the session's real action.
+
 **Last updated:** Sun Oct 11 2026 (session H8 — launch-readiness workflow alignment)
 
 ## What happened Sep 24 — session H5 (identity + pricing + content system + git)
