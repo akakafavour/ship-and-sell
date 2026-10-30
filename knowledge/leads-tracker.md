@@ -17,4 +17,4 @@
 - **AI's job at session start:** surface every row where "When" ≤ today. DUE TODAY. Akaka never has to remember.
 - Lab crossover: a founder whose product Akaka studies in product-lab.md enters here the moment contact starts.
 
-**Note:** the old lead files (Nigeria_Leads_Full.md, SaaS_Founder_Leads.md) lived on the old Linux machine — never migrated. This table is the pipeline now. Fill it fresh via the daily lead engine.
+**Note:** the old lead files (Nigeria_Leads_Full.md, SaaS_Founder_Leads.md) lived on the old Linux machine — never migrated. This table is the pipeline now. Fill it fresh via the SOP prospecting workflow at the session-start sweep.

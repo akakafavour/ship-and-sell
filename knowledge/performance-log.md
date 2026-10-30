@@ -1,6 +1,6 @@
-# Performance Log & Weekly Scoreboard
+# Performance Log — Content & Pipeline Ledger
 
-> **STATUS: ACTIVE** — Continuous measurement feedback loop. Track post performance, lead source attribution, pipeline conversion, and weekly process commitments. Reviewed every Friday in the 10-minute audit ritual.
+> **STATUS: ACTIVE** — Measurement only: what actually happened. Post performance, lead source attribution, pipeline conversion. Commitments live in `weekly-scoreboard.md`; the Friday review runs in two halves (data here §5, commitments in scoreboard §6).
 
 ---
 
@@ -8,7 +8,7 @@
 
 Log every published post to evaluate which formats and virality patterns produce actual pipeline results.
 
-| # | Date | Platform | Format Type (Waterfall / Listicle / Tool / Carousel / Photo) | Virality Pattern Used | Post Gist / Angle | Impressions | Saves / Bookmarks | Comments | DMs Driven | Verdict (Double / Kill) |
+| # | Date | Platform | Format (content-system §4A: Micro-copy / Dashboard / Calculation / Framework / Contrarian / Observation / Carousel / Data / Story) | Virality Pattern Used | Post Gist / Angle | Impressions | Saves / Bookmarks | Comments | DMs Driven | Verdict (Double / Kill) |
 |---|------|----------|-------------------------------------------------------------|-----------------------|-------------------|-------------|-------------------|----------|------------|-------------------------|
 | 1 |      |          |                                                             |                       |                   |             |                   |          |            |                         |
 | 2 |      |          |                                                             |                       |                   |             |                   |          |            |                         |
@@ -17,41 +17,17 @@ Log every published post to evaluate which formats and virality patterns produce
 
 ---
 
-## 2. WEEKLY PROCESS SCOREBOARD
+## 2. OUTCOME SIGNALS (Steering Feedback)
 
-Set commitments on Sunday; verify completion on Friday. Focus on inputs (100% within control), not just outcome metrics.
+Process commitments live in `weekly-scoreboard.md` §2 — set Sunday, checked Friday. This file only records what actually came back.
 Before Gate 0 and launch, production quotas are not due; blank cells are not misses.
-
-### Process Commitments (Hit / Miss)
-
-| Commitment Goal | Target | Actual | Completed? |
-|-----------------|--------|--------|------------|
-| Evidence-Based Posts Published (selected platform/format) | 3–4 total / week | | [ ] |
-| Meaningful Founder Comments (2–10x size) | 5–10 / day | | [ ] |
-| Deep product studies initiated in Product Lab (after launch) | 1–3 / weekday, per Master Plan | | [ ] |
-| Daily Raw Notes Recorded in `raw-notes.md` | $\ge$ 4 days | | [ ] |
-| Humanizer & 4-Test Review Completed Before Posting | 100% | | [ ] |
-
-### Outcome Signals (Steering Feedback)
 
 | Metric | Target | Actual | Learning Signal |
 |--------|--------|--------|-----------------|
 | Profile Visits / Follower Growth | Organic | | Content resonance |
-| Post Saves / Bookmarks | $\ge$ 3 / post | | Utility & actionable value |
-| Inbound DMs / Audit Inquiries | $\ge$ 1 / week | | Bio & CTA positioning |
-| Warm / Cold Outreach Replies | $\ge$ 20% | | Observation sharpness |
-
-### Weekly Operating Commitments
-
-Set these on Sunday and review them on Friday. They are controllable inputs, not promises of results.
-
-| Commitment | Target | Actual | Complete? |
-|------------|--------|--------|-----------|
-| Qualified founder candidates scored | 10–15 / weekday | | [ ] |
-| Deep studies / product or public-journey analyses | 1–3 / weekday | | [ ] |
-| Evidence-based DMs personally sent (after ramp) | 3–5 / weekday; not pre-launch | | [ ] |
-| Coach-mode attempts before AI drafts | Every writing task | | [ ] |
-| Content sounds like Akaka (self-score) | 7/10 or above | | [ ] |
+| Post Saves / Bookmarks | 3+ / post | | Utility & actionable value |
+| Inbound DMs / Audit Inquiries | 1+ / week | | Bio & CTA positioning |
+| Warm / Cold Outreach Replies | 20%+ | | Observation sharpness |
 
 ---
 
@@ -106,11 +82,10 @@ Track the health of the entire sales funnel weekly. Identify the weakest link to
 
 ---
 
-## 5. THE FRIDAY 10-MINUTE RITUAL
+## 5. THE FRIDAY DATA REVIEW (data half — the commitments half lives in `weekly-scoreboard.md` §6)
 
-Answer these 4 questions at the conclusion of every week:
+Answer at the end of every week, from the ledger and the conversion chain above:
 1. Which acquisition channel produced the highest-quality leads this week?
 2. Which post format and angle generated the most saves and genuine comments?
 3. Where did the conversion chain experience the biggest drop-off?
 4. **The single operational change to implement next week:** _______________________
-5. **What did I promise, miss, and learn about the process?** _______________________

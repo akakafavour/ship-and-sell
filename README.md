@@ -14,7 +14,7 @@ Every session follows `AGENTS.md` §2. In brief: read `knowledge/memory.md`, rea
 - `knowledge/OPERATING-LOOP.md` — session router and due-today sweep.
 - `knowledge/content-system.md` — sole active content workflow.
 
-Two older content guides are retained as **superseded legacy references**; the current file map identifies them. The draft bank and voice story prompts are not proof or permission to publish.
+The two superseded legacy content guides were removed from the repo on Oct 30 2026; `knowledge/content-system.md` is the sole active content workflow. The draft bank and voice story prompts are not proof or permission to publish.
 
 ## Local agents
 

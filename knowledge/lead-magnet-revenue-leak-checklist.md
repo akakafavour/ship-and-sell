@@ -104,4 +104,4 @@ Lifecycle marketer · Ship & Sell
 3. Reply to anyone who asks what you do
 4. End of relevant posts: "I made a free 5 Lifecycle Leaks checklist — DM me AUDIT"
 
-**Never publish the pre-rebuild version.** It had Conversion missing and two invented leaks (Expansion Revenue, Connection Gap), which contradicted the paid framework. That corruption is documented in `archive/README.md`.
+**Never publish the pre-rebuild version.** It had Conversion missing and two invented leaks (Expansion Revenue, Connection Gap), which contradicted the paid framework.

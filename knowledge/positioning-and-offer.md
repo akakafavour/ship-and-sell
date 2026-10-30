@@ -20,7 +20,7 @@ Not a fit: idea-stage products, enterprise sales-led software, large growth team
 
 ## Offer ladder
 
-1. First three private teardowns — free, in exchange for honest feedback/testimonial where deserved.
+1. First three private teardowns — free. Honest feedback or a testimonial is requested separately if the work earned it, and is never a condition of the free work.
 2. Lifecycle Audit — $500.
 3. Lifecycle Fix — $1,500: placement-mapped copy, email sequence, trigger/timing map, and one revision.
 4. Implementation — $2,500.

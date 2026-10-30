@@ -52,7 +52,7 @@ When two files conflict or give differing advice, follow this strict priority or
 
 ## 4. ACTIVE FILE MAP (Open by Trigger)
 
-The `knowledge/` directory has 22 current operating files and two superseded content guides retained for history. Open files **by trigger, not all at once**; the map below identifies which source is authoritative.
+The `knowledge/` directory has 22 current operating files. (The two superseded content guides were removed from the repo on Oct 30 2026.) Open files **by trigger, not all at once**; the map below identifies which source is authoritative.
 
 | File Path | Core Purpose | When Any AI Must Read It |
 |-----------|--------------|--------------------------|

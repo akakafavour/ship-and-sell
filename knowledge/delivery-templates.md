@@ -100,13 +100,13 @@ Send privately to founders via DM or private link:
 ## 4. OBJECTION HANDLING BANK
 
 - *"No case studies?"*  
-  $\rightarrow$ *"Correct. You can evaluate the diagnostic directly before deciding whether to proceed. Payment is tied to the agreed deliverables, not to a testimonial or permission to publish. I can ask separately for honest feedback after delivery."*
+  → *"Correct. You can evaluate the diagnostic directly before deciding whether to proceed. Payment is tied to the agreed deliverables, not to a testimonial or permission to publish. I can ask separately for honest feedback after delivery."*
 - *"It's a lot of money right now."*  
-  $\rightarrow$ If verified baseline inputs and a source-backed benchmark exist, explain the estimated opportunity and assumptions. Do not call it a guaranteed loss or promise the work will permanently close the gap. If inputs are missing, say the math is unavailable.
+  → If verified baseline inputs and a source-backed benchmark exist, explain the estimated opportunity and assumptions. Do not call it a guaranteed loss or promise the work will permanently close the gap. If inputs are missing, say the math is unavailable.
 - *"Let me think about it."*  
-  $\rightarrow$ *"Understood. Let's schedule a quick check-in for Thursday to see if the roadmap fits your dev cycle."* Follow up once after 4 days. If no reply, mark dead.
+  → *"Understood. Let's schedule a quick check-in for Thursday to see if the roadmap fits your dev cycle."* Follow up once after 4 days. If no reply, mark dead.
 - *"Can you discount this?"*  
-  $\rightarrow$ *"I don't compromise on audit depth or copy rigor, but we can split the payment across milestones. The scope and standard remain fixed."*
+  → *"I don't compromise on audit depth or copy rigor, but we can split the payment across milestones. The scope and standard remain fixed."*
 
 ---
 

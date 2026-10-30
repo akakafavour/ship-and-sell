@@ -54,7 +54,7 @@
 | Founder reachable (active on X/LI/PH/IH) | 0–1 |
 
 - **7–10 → study now** (start the folder, sign up)
-- **5–6 → watchlist** (re-check in 2 weeks)
+- **5–6 → watchlist** (re-check in 2 weeks — this rubric is the authority; any agent-file copy of it must match, never override)
 - **<5 → drop, log nothing further**
 
 ### Three paths to a client — signup is optional
@@ -101,7 +101,7 @@ There is no Gmail MCP in this environment — no AI auto-watches your inbox. Wor
 
 **Run ONE personal brand (Akaka / Ship & Sell) on the existing X + LinkedIn.** Do NOT create separate agency accounts now. Reasons: a founder-led brand outperforms a faceless agency account at this size; splitting attention halves both; the audience is the long-term asset (the Hormozi pattern — his audience points at whatever he builds next). An agency brand becomes a consideration only when there's a team and revenue — and even then the personal account keeps growing; the agency brand inherits it, not the reverse.
 
-**Future leverage:** this business funds and feeds everything next — education products, tooling, adjacent services. Keep frameworks written industry-agnostic in your notes; keep profits as capital; keep the audience. (Full ladder in MASTER-PLAN §7/Hormozi path.)
+**Future leverage:** this business funds and feeds everything next — education products, tooling, adjacent services. Keep frameworks written industry-agnostic in your notes; keep profits as capital; keep the audience. (Full ladder in MASTER-PLAN §11.)
 
 ## 7. Lead magnet & email list (FUTURE — not now)
 
@@ -191,4 +191,3 @@ Same diagnosis skill, six deliverable shapes. The founder's situation picks the 
 - **Conversion chain:** count found → DM'd → replied → call → proposal → paid weekly. **The weakest stage is automatically next week's project.** Zero replies = fix the DM; replies but no calls = fix the CTA; calls but no closes = fix the offer/objections. You never "try harder" — you fix the measured leak.
 
 **Weekly ritual (10 min):** which source produced · which post produced · which chain stage leaked · one change for next week.
-- Volume ruling: **3–5 evidence-based DMs per weekday after ramp**, matching the Master Plan. This is a post-launch target, not a pre-launch obligation. A DM built on a real observation cannot be produced 10×/day on a phone, and a swapped-name DM is worse than no DM. The un-copy-pasteable test: if changing only the product name makes the DM true for another SaaS, rewrite it or don't send it.

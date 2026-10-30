@@ -1,6 +1,6 @@
 # Profile Optimisation — LinkedIn and X
 
-> **STATUS: ACTIVE — ONE-TIME TASK.** This file sets the profile once, at Gate 0. When the criteria below are met, it is done — move it to `archive/`. Do not re-open it to keep tweaking the profile.
+> **STATUS: ACTIVE — ONE-TIME TASK.** This file sets the profile once, at Gate 0. When the criteria below are met, it is done — flip this STATUS line to ARCHIVED and stop. Do not re-open it to keep tweaking the profile.
 >
 > **Completion criteria — all four, then archive:**
 > 1. LinkedIn headline, banner, About, and Experience entry match `positioning-and-offer.md`
@@ -8,7 +8,7 @@
 > 3. Featured section holds at least the framework post (the checklist goes in once built)
 > 4. One real post published — a profile with nothing to point at converts nobody
 >
-> After archiving it lives at `archive/profile-optimization.md`. The only reason to bring it back is **new evidence**: a client result worth featuring, or the checklist going live.
+> The only reason to re-open it after archiving is **new evidence**: a client result worth featuring, or the checklist going live.
 
 ## Core public line
 

@@ -54,7 +54,7 @@ This rhythm applies after Gate 0. Before then, use the week for verified setup a
 | Pattern, line, number, or lesson to compound | `insight-bank.md` |
 | Practice, recall, or mock drill | `learning-log.md` |
 | Setting weekly goals or checking SOP drift | `weekly-scoreboard.md` |
-| Writing any content | `content-system.md` §4A, then `voice-and-personality.md` and the Humanizer; older micro/viral guides are superseded |
+| Writing any content | `content-system.md` §4A, then `voice-and-personality.md` and the Humanizer |
 | End of month — what worked? | `performance-log.md` §4 (read-out) and `weekly-scoreboard.md` (next month's mix) |
 | Voice or a personal story | `voice-and-personality.md`, then `content-post-bank.md` |
 | Audit, scope, or client copy | `delivery-templates.md` and `copy-map.md` |

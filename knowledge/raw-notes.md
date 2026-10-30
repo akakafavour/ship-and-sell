@@ -23,13 +23,9 @@ Capture real moments, friction, surprises, and founder interactions. No polished
 
 ## 2. INSIGHT PATTERN ACCUMULATOR
 
-Compound observations over time. When a recurring software mistake or sales pattern is spotted, increment its frequency count instead of making a duplicate note.
+Counted patterns now live in ONE place: `insight-bank.md` §1 (Patterns). When a recurring software mistake or sales pattern is spotted, increment its counter there — never a duplicate entry, never a second table here.
 
-| Pattern Observed | Frequency Count | First Identified | Example / Notes | Turned Into Content? |
-|------------------|-----------------|------------------|-----------------|----------------------|
-| Welcome email acts merely as login receipt | 5 | Sep 2026 | No direction to first aha moment | Yes (Content System) |
-| Day 3 silence in SaaS trial onboarding | 4 | Sep 2026 | Zero behavioral triggers sent | In progress |
-| Pricing tiers hide limits / lack transparency | 3 | Sep 2026 | Users bounce at checkout | Pending draft |
+Migrated to `insight-bank.md` §1 (session H12): welcome-email-as-login-receipt ×5 · day-3 trial silence ×4 · pricing tiers hiding limits ×3 (all first seen Sep 2026).
 
 ---
 

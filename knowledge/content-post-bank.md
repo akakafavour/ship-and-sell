@@ -409,9 +409,9 @@ Fix the message before you pay to amplify it.
 
 ## PERSONAL STORY PROMPTS — USE ONLY IF TRUE
 
-These prompts replace old “ready-made stories.” They are not claims for Akaka to copy. Use one only when the event actually happened and add the concrete detail from `raw-notes.md`.
+These prompts replace old “ready-made stories.” They are not claims for Akaka to copy. Use one only when the event actually happened and add the concrete detail from `raw-notes.md`. `voice-and-personality.md` §3 is the governing story bank — its verification status (confirmed / unverified / rejected) rules over this list.
 
-1. A product's empty dashboard made you leave before reaching first value.
+1. A product's empty dashboard made you leave before reaching first value. ❌ **REJECTED by Akaka (Oct 26 2026)** — same event as the rejected voice prompt #2. Never narrate it as lived experience.
 2. A welcome email acted like a login receipt instead of guiding the next step.
 3. A Port Harcourt seller followed up faster and more clearly than a software product.
 4. You changed a profile line, banner, or CTA after noticing real friction in your own journey.

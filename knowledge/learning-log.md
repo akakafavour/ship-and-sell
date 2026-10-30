@@ -36,7 +36,7 @@
 
 | Date | Concept | Source framework | Explain-back passed | Notes |
 |------|---------|------------------|---------------------|-------|
-| Sep 11 | The Money Path — how Ship & Sell becomes a business (2 layers: services now, newsletter later; the stranger→client chain; viral = trap, relationships = engine) | Master §2.5, §11, §14, §17, §22 | ☐ pending — trace-the-path check assigned | |
+| Sep 11 | The Money Path — how Ship & Sell becomes a business (2 layers: services now, newsletter later; the stranger→client chain; viral = trap, relationships = engine) | Master §2.5, §11, §14, §17, §22 | ☐ pending — trace-the-path check assigned | Section numbers refer to the old (pre-H5) master file — the current Master Plan has no §14/§17/§22. |
 
 ---
 

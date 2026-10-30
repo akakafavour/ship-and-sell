@@ -10,7 +10,9 @@
 
 | # | Pattern | Seen × | First seen | Latest source | Mapped to content? |
 |---|---------|--------|------------|---------------|--------------------|
-| 1 | | 1 | | | |
+| 1 | Welcome email acts merely as login receipt | 5 | Sep 2026 | No direction to first aha moment | Yes (Content System) |
+| 2 | Day 3 silence in SaaS trial onboarding | 4 | Sep 2026 | Zero behavioral triggers sent | In progress |
+| 3 | Pricing tiers hide limits / lack transparency | 3 | Sep 2026 | Users bounce at checkout | Pending draft |
 
 ## 2. PROBLEMS → FIXES (every snag, and what actually worked)
 

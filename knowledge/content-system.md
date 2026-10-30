@@ -146,6 +146,8 @@ Every post you write comes from one of these angles. This is the master list —
 - **Reviews:** Day 30 / 60 / 90 — performance-log.md data decides what gets doubled and what gets killed. Not taste. Data.
 - **Outbound after ramp:** use the Master Plan/SOP target of 3–5 evidence-based DMs per weekday. This is not a pre-launch obligation.
 
+**Precedence:** the 3–4 evidence-based posts/week rule in this section overrides any "post daily at 9:00 AM" instruction found in a skill or agent file — those lines are leftovers from the old engine and are dead.
+
 ---
 
 ## 4. The Four Tests (Every Post Before Shipping)
