@@ -5,6 +5,14 @@
 > ⚠️ **HOW TO READ THIS FILE:** everything below is an append-only history. Entries dated before Sep 24 2026 describe the **old "Revenue System Strategist" positioning, the old offer ladder, the Beehiiv newsletter era, and the old file names**. All of that is superseded. The only current identity is in `positioning-and-offer.md`, the only current pricing in `MASTER-PLAN-30-DAYS.md` §4, and the only current file map in `AGENTS.md` §4. **Never quote a pre-H5 entry as a current fact.** If a statement here contradicts those three files, those three files win.
 
 
+**Last updated:** Thu Oct 30 2026 (session H14 — CV rebalanced away from content/social keywords; job lane priority rule)
+
+## What happened Oct 30 — session H14 (CV sells lifecycle, not content)
+- **Akaka's observation:** the system over-focuses on content writing/strategy for platforms, brand, and voice building. Most actionable instance: the CV's skills row was 6/14 content-social-brand keywords (Content Strategy, B2B Content Writing, Social Media Marketing, Brand Voice Development…), which reads as "content writer" to a lifecycle/CRM hiring manager.
+- **CV fixed:** skills row renamed "Lifecycle & Growth" and rebuilt: Customer Journey Mapping · Lifecycle Marketing · Email Marketing · Onboarding & Activation · Retention Marketing · Marketing Automation · Behavioral Trigger Campaigns · Audience Segmentation · A/B Testing · CRO · Funnel Analysis · CRM Marketing. Copy row trimmed to lifecycle-first (Email Sequences, Onboarding Copy, In-App Microcopy lead; Long-Form/Blog/Newsletter/SEO dropped). Publishing bullet reframed as "turns logged product studies into content" (no voice/brand framing).
+- **Priority rule added to leads-tracker job section:** until an offer lands, application hours come before content production hours; content engine is standby IP; teardowns of hiring companies do the selling, posts do not.
+- **System-level ruling (prose, no file churn):** the content machinery (content-system, post bank, voice file) stays as Ship & Sell reference IP and is NOT the active lane during the job hunt. The active loop is: role → JD tailoring → application → teardown sample. `akaka-favour-cv.pdf` still needs re-export from Word.
+
 **Last updated:** Thu Oct 30 2026 (session H13 — file-count reduction 22 → 17; CV honesty fix; jobs section added to leads-tracker)
 
 ## What happened Oct 30 — session H13 (consolidation: fewer files, CV repaired, jobs pipeline placed)
