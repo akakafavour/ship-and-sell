@@ -101,3 +101,58 @@ These are structural methods and rhetorical approaches, not fixed personas or lo
 * **No unprompted location drops:** Keep the focus on the product, the behavior, and the founder's reality.
 * **Zero corporate filler:** State mechanisms plainly without generic marketing buzzwords.
 
+---
+
+## 6. LINE CRAFT — the learned ruleset (H15)
+
+> Extracted from the installed corpora (linkedin-skills, marketingskills, humanizer) and cross-checked against 2026 web sources. The organizing theory, from the humanizer corpus: **AI text makes the default choice for the widest audience; humans choose for one reader, so their choices are uneven and specific.** Every AI tell is a form of the default choice; every fix is a specific one.
+
+### Opening (the first ~140 characters is the mobile hook window)
+- **Never open with a question.** Invert it into the number that answers it; the question moves to the close. Question-first line 1 measures −34% median likes; the same question at the close +3%.
+- **Number-first line 1 is the strongest opener.** Odd precision beats round: "$873.47 beats $900; 40,000 beats 'a lot of'." Zero-fabrication applies — the number must exist in a tracker, log, or verified source.
+- **"How I" beats "How to" by 2–3×.** Akaka's honest versions: "How I logged…" · "What I found signing up for…" — never client claims.
+- **A real failure or wrong prediction in the first 3 lines outperforms polished framing.** "I predicted 3 months. It took 11." Stated as flat fact.
+- Hook formulas are shapes, not content: fill every slot with a specific fact, number, or moment, or discard the formula.
+
+### Density (the anti-robotic core)
+- **One contrast and one list-of-three per post, maximum.** The device is not the tell; repetition plus emptiness is. A triple must be three named things or sourced numbers, never three adjectives.
+- **Every abstract line pays for itself with a specific within two lines:** a date, amount, name, percentage, or mechanism.
+- **Fingerprints to include per ~100 words:** one odd-precision number with a named referent, one named entity, one first-person sensory detail, one self-correction stated as fact.
+- **Specificity test:** every claim sentence carries a number, a name, a mechanism, or a concrete action.
+
+### The banned bridges (delete, never rephrase)
+- "The result?" · "Plot twist:" · "Here's what" · "Here's the thing" · "Let me be honest" · "Confession:" · "Not X. It's Y." · "It's not just X, it's Y" · "No X. No Y. No Z." · announced candor of any kind.
+- **The fix is deletion or the fact behind the word — never a synonym swap.** "Leverage → harness" is not a fix. "Robust" → "99.99% uptime over two years."
+- Self-answered questions ("The result? 3x faster.") → delete the question, keep the answer. Questions are allowed only in the reader's voice ("Need to share a screenshot?").
+- Negation lists define by lack; say what happens instead. One plain absence near the CTA is acceptable ("No card required").
+- Swap test: if a line survives unchanged on a competitor's site, rewrite it.
+
+### Rhythm
+- 1–2 sentence paragraphs with blank lines between ideas: correct, not a tell.
+- **Do not manufacture long/short sentence seesaws** — variance is null-to-negative on LinkedIn and the seesaw is itself an AI fingerprint. Fix only paragraphs where every sentence sits at the same flat length.
+- Max 2 standalone fragments (<4 words) per post. No staccato stacks ("Short. Punchy. Done."), no one-word paragraphs.
+- Em dashes: **Akaka's locked rule (zero in published copy) stands** (H11). For the record, the vendor corpus caps rather than bans (~1 per 100 words) and calls a forced zero-dash its own tell. Akaka's call wins until he changes it.
+- Connectors: "Also," · "Plus," · "But," · "That said," · "So," — varied. Never "moreover / furthermore / additionally / that being said / at its core."
+
+### Vulnerability & state posts (the honest-state lane)
+- **State the uncomfortable fact flat, with no frame.** "We lost the client on 14 Feb." carries the vulnerability; "I'll be honest, this hurt:" performs it and kills it. Genuine flat vulnerability measures +7–10%; announced candor is a named AI tell.
+- **State ≠ milestone (H14 ruling):** a state post names an internal state with zero progress information — no numbers, launches, followers, or business news. Max one per week. The milestone/struggle lane stays private per MASTER-PLAN §9.
+
+### Close & CTA
+- A **specific, experience-anchored question** beats "Thoughts?" by 20–40%. Name the topic inside it: "What does your sequence send on day 3?" — never "What do you think?"
+- **Punchline turn** (one quotable final line) optimizes shares and screenshots; a question optimizes comments. Pick one per post.
+- Never "comment X to get Y" (named target of LinkedIn's 2026 authenticity enforcement). Author replies in the first hour must each add a new detail — "Great point!" downranks the thread.
+- Never announce the device: "Let that sink in", "Read that again", "Exciting times ahead" — cut the send-off, end on the last concrete fact.
+
+### Humanizer scoring (how the pass is judged, not just run)
+- AI vocabulary is scored **per paragraph**: 3+ markers → rewrite the whole paragraph; 2 → replace the weakest; 1 → leave it.
+- Fix grammar tells structurally: put the actor first on "-ing" openers ("Leveraging our data, we cut churn" → "We cut churn with our data"); turn nominalisations into verbs ("the implementation of" → "when we implemented").
+- The two governing checks: every kept sentence adds something the reader lacks; a tell counts in proportion to how rarely a careful writer makes it on purpose.
+- Workflow: mark all tells strongest-first → rewrite keeping every supported claim (never add a fact) → read aloud → restate the points, don't patch phrases.
+
+### Platform mechanics (vendor-corpus + web 2026 claims — hypotheses, test on own account per MASTER-PLAN §12)
+- Saves weigh ~5× a like; a 10+-word comment ~3×; save-bait = frameworks, checklists, exact numbers. Web 2026: dwell is a top-3 signal (61+ seconds ≈ ~15.6% engagement; under 3 seconds ≈ ~1.2%); substantive comments outweigh reply volume (360Brew ranking model).
+- 1,000+ characters ≈ 1.18× reach; links in the body −40–60% reach (first comment instead); 0–2 hashtags; structural edits >20% after publishing reset distribution — typo fixes only, and only after the first hour.
+- X: specific claim in the first 8 words, topic named in the first 10 (topic routing + dwell); space posts ~60 minutes apart; optimize for DM-shares, follows, and profile clicks over likes; a quote-post with added insight beats a bare repost; specific nouns ("Stripe") dodge muted-keyword filters.
+- The simplest hook that survives every platform: **time + action + one real thing** ("Yesterday I signed up for X. Before showing a single screen, it asked for my card.").
+

@@ -5,6 +5,15 @@
 > ⚠️ **HOW TO READ THIS FILE:** everything below is an append-only history. Entries dated before Sep 24 2026 describe the **old "Revenue System Strategist" positioning, the old offer ladder, the Beehiiv newsletter era, and the old file names**. All of that is superseded. The only current identity is in `positioning-and-offer.md`, the only current pricing in `MASTER-PLAN-30-DAYS.md` §4, and the only current file map in `AGENTS.md` §4. **Never quote a pre-H5 entry as a current fact.** If a statement here contradicts those three files, those three files win.
 
 
+**Last updated:** Thu Oct 30 2026 (session H15 — craft learning pass: corpora mined, ruleset codified in voice §6)
+
+## What happened Oct 30 — session H15 (learn content writing/strategy/branding/LinkedIn/X — done)
+- **Akaka's directive:** go and learn content writing, strategy, branding, LinkedIn and X content.
+- **Three study agents mined the installed corpora** (linkedin-skills 14 files, marketingskills 15 files, humanizer full SKILL.md) + a 2026 web check (postiv.ai 360Brew analysis, Hootsuite brand-voice guide — web confirmed corpus: saves > likes, dwell top-3 signal, comment quality over volume; brand-voice web results were generic, our files are stronger).
+- **Codified as `voice-and-personality.md` §6 "LINE CRAFT — the learned ruleset"** (single home; `content-system.md` §4 now points to it). Highest-value rules: never open with a question (invert into the number, question goes to close: −34% vs +3%); number-first line 1 with odd precision; "How I" beats "How to" 2–3×; flat failure in first 3 lines; ONE contrast + ONE triple per post max; every abstract line pays with a specific within two lines; banned bridges are deleted not rephrased ("leverage→harness is not a fix"); no manufactured sentence-length seesaws; flat uncomfortable facts carry vulnerability (announced candor is an AI tell); state ≠ milestone lane confirmed with max 1/week; specific experience-anchored questions +20–40% vs "Thoughts?"; punchline turn = shares, question = comments; Humanizer scored per paragraph (3+ markers = rewrite paragraph); saves ~5× a like, links in body −40–60%, X first-8-words specific claim.
+- **Contradictions found in the corpora (resolved in §6):** em-dash zero-ban (Akaka's H11 lock) vs vendor cap (~1/100 words) — Akaka's rule stands, noted for the record; fragment stacks praised in one vendored file vs banned in the stricter/later ai-tells file — stricter wins; "Agree?"-style CTAs both banned and used in vendored templates — real-question rule governs.
+- **No new files created** (Akaka's standing rule). Log only; trackers untouched.
+
 **Last updated:** Thu Oct 30 2026 (session H14 — CV rebalanced away from content/social keywords; job lane priority rule)
 
 ## What happened Oct 30 — session H14 (CV sells lifecycle, not content)

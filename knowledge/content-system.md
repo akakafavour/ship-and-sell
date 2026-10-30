@@ -157,6 +157,8 @@ Every post you write comes from one of these angles. This is the master list —
 3. **Mechanism** — Every claim backed by HOW. No naked claims.
 4. **Out-loud** — You'd say it to a founder across a table. Kills AI cadence.
 
+Line mechanics (hook window, density caps, banned bridges, close variants, Humanizer scoring) live in `voice-and-personality.md` §6 — read it before drafting.
+
 ---
 
 ## 4A. FORMAT ROUTING — Match the Observation, Not the Calendar
