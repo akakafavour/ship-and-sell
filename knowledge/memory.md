@@ -5,6 +5,20 @@
 > ⚠️ **HOW TO READ THIS FILE:** everything below is an append-only history. Entries dated before Sep 24 2026 describe the **old "Revenue System Strategist" positioning, the old offer ladder, the Beehiiv newsletter era, and the old file names**. All of that is superseded. The only current identity is in `positioning-and-offer.md`, the only current pricing in `MASTER-PLAN-30-DAYS.md` §4, and the only current file map in `AGENTS.md` §4. **Never quote a pre-H5 entry as a current fact.** If a statement here contradicts those three files, those three files win.
 
 
+**Last updated:** Thu Oct 30 2026 (session H13 — file-count reduction 22 → 17; CV honesty fix; jobs section added to leads-tracker)
+
+## What happened Oct 30 — session H13 (consolidation: fewer files, CV repaired, jobs pipeline placed)
+- **Akaka's directive:** no new files, fewer files, fix the CV, don't stop. The `jobs-tracker.md` suggestion was deliberately NOT created as a new file — the job-hunt pipeline lives as a section inside `leads-tracker.md`.
+- **Five files merged into their hosts (22 → 17 operating files):**
+  - `weekly-scoreboard.md` → `performance-log.md` (now "Commitments, Ledger & Pipeline": §6 season targets, §7 weekly commitments, §8 SOP drift, §9 independence check, §10 Friday commitments review, §11 blank template; the scoreboard-only outcome row "teardowns → paid ≥ 1 in 3" preserved in §2).
+  - `profile-optimization.md` → `positioning-and-offer.md` ("Profile setup" section; archives by marking the section ARCHIVED).
+  - `outreach-playbook.md` → `SOP.md` §14 (evidence paths, sequence, message structures, boundaries).
+  - `PIPELINE-PLAYBOOK.md` → `SOP.md` §15 (agent operating sequence, roles, pipeline: commands, gates, boundary). AGENTS §3 hierarchy updated accordingly.
+  - `lead-magnet-revenue-leak-checklist.md` → `delivery-templates.md` §7 (client-facing one-pager + build notes).
+- **All live cross-references updated:** AGENTS §3/§4 (17-file map), OPERATING-LOOP decision tree + trigger table, SOP §7, performance-log internal pointers, leads-tracker rules line. Known residue (agents untouched per Akaka's earlier instruction): `.opencode/agents/outreach.md` still names `knowledge/outreach-playbook.md` — harmless, it also reads `SOP.md`, which now owns that content.
+- **CV fixed in place (`akaka-favour-cv.docx`), zero fabrication enforced:** summary rewritten to the honest spec-work frame (no implied paying clients; "planned and executed content strategies" → "built a complete content system"); founder bullets now claim only what exists (5-Leak framework + logged signup studies, 30-asset copy inventory, delivery system, content system — the "manage full client workflow" bullet is gone); the 10-title "ROLES I AM APPLYING FOR" section deleted from the CV (three target lanes live in `leads-tracker.md`'s job section instead); Figma removed from Tools (Akaka doesn't use it — memory session E); GitHub handle added to the contact line. **`akaka-favour-cv.pdf` is now STALE — re-export it from Word after reviewing the docx.**
+- **Job-hunt rules stored in leads-tracker:** three lanes in fit order (lifecycle/email/CRM at SaaS + dev-tools → growth/PMM associate at startups → content at dev-tools); no generic applications (JD-tailored CV + 3-block letter before `tailored` status); teardown-of-the-hiring-company attached to lifecycle applications when public evidence supports it; weekly chain review found → applied → replies → screens → interviews.
+
 **Last updated:** Thu Oct 30 2026 (session H12 — full workspace audit + cleanup)
 
 ## What happened Oct 30 — session H12 (full audit, dedup + dangling-ref repair; skills/agents left untouched per Akaka)

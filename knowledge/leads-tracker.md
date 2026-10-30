@@ -10,11 +10,27 @@
 
 **Next Action examples:** "comment on their week-X post" · "send connect request" · "first DM" · "follow up on audit offer (2nd touch)" · "send audit write-up" · "ask for testimonial"
 
-**Rules (from outreach-playbook.md):**
+**Rules (from `SOP.md` §3 and §14):**
 - 2–3 real engagements before any connect request
 - No pitch in comments, ever
 - No reply after 2 touches → mark `dead`, move on. Silence isn't rejection, it's just not their week.
 - **AI's job at session start:** surface every row where "When" ≤ today. DUE TODAY. Akaka never has to remember.
 - Lab crossover: a founder whose product Akaka studies in product-lab.md enters here the moment contact starts.
+
+## Job-hunt pipeline (roles, not clients)
+
+Same discipline as the founder pipeline: every row carries a Next Action + date, one follow-up, and silence after two touches is an answer. Run the weekly chain review with `performance-log.md` §5.
+
+| # | Role title | Company | Source | CV + letter tailored? | Applied (date) | Next Action | When | Status |
+|---|------------|---------|--------|----------------------|----------------|-------------|------|--------|
+| 1 | | | | | | | | |
+
+**Status values:** `found` → `tailored` → `applied` → `reply` → `screen` → `interview` → `offer` → `dead` (rejection, or two weeks silent — log the lesson in `insight-bank.md` §2)
+
+**Rules:**
+- Target lanes (in order of fit): lifecycle/email/CRM at SaaS and dev-tools · growth or product marketing associate at startups · content marketing at dev-tools. Three lanes, not ten.
+- **No generic applications.** A role moves to `tailored` only after the CV summary and top bullets are matched to the JD language and a 3-block cover letter is drafted: their product's observed journey → what Akaka brings (framework + build + copy) → the ask.
+- Strongest move for lifecycle roles: a one-page teardown of the hiring company's own signup journey, built on public evidence only (SOP §3 rules), attached to the application.
+- Weekly chain review: found → applied → replies → screens → interviews. The weakest stage is next week's fix.
 
 **Note:** the old lead files (Nigeria_Leads_Full.md, SaaS_Founder_Leads.md) lived on the old Linux machine — never migrated. This table is the pipeline now. Fill it fresh via the SOP prospecting workflow at the session-start sweep.

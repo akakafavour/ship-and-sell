@@ -106,7 +106,7 @@ There is no Gmail MCP in this environment — no AI auto-watches your inbox. Wor
 ## 7. Lead magnet & email list (FUTURE — not now)
 
 - Trigger: **after the first 2–3 paid clients**, not before.
-- The 5 Lifecycle Leaks Checklist (`lead-magnet-revenue-leak-checklist.md`) becomes the lead magnet → Beehiiv relaunches as the build-in-public log of real client results ("here's exactly what I did for X, week by week") — advice from proof, not theory.
+- The 5 Lifecycle Leaks Checklist (the client-facing asset in `delivery-templates.md` §7) becomes the lead magnet → Beehiiv relaunches as the build-in-public log of real client results ("here's exactly what I did for X, week by week") — advice from proof, not theory.
 - Role then: newsletter converts your content audience into future buyers (courses/cohort) — Layer 3 of the long-term architecture. Until then: paused, no guilt.
 
 ## 8. What success looks like
@@ -191,3 +191,44 @@ Same diagnosis skill, six deliverable shapes. The founder's situation picks the 
 - **Conversion chain:** count found → DM'd → replied → call → proposal → paid weekly. **The weakest stage is automatically next week's project.** Zero replies = fix the DM; replies but no calls = fix the CTA; calls but no closes = fix the offer/objections. You never "try harder" — you fix the measured leak.
 
 **Weekly ritual (10 min):** which source produced · which post produced · which chain stage leaked · one change for next week.
+
+---
+
+## 14. OUTREACH PLAYBOOK — evidence paths, sequence, message shapes
+
+*(Merged from the former `outreach-playbook.md`. `MASTER-PLAN-30-DAYS.md` owns gates and prices; this file owns procedure.)*
+
+**Three valid evidence paths** (detail in §3): firsthand trial/signup · public journey (comment first; DM only after a conversation starts or the founder requests it) · warm introduction. Never imply a signup, account access, or a full teardown on the public-evidence or referral paths.
+
+**The sequence, every time:**
+1. Record the source and one specific observation. Separate observed fact from inference.
+2. Akaka writes the first rough comment or DM. No attempt → pause and ask for one.
+3. AI critiques with **worked / fix / principle**, then offers a comparison draft.
+4. Run the Humanizer without changing evidence. Recheck every claim against its source and the voice/privacy rules.
+5. Akaka reviews and personally sends. No agent sends, posts, or logs a message as sent.
+6. Log the touch and next action/date in `leads-tracker.md`. One follow-up after 4–5 days, then `dead`.
+
+LinkedIn connection requests: 2–3 genuine engagements first (tracker rule) — never a reason to delay a specific, evidence-based DM on another path.
+
+**Message structures (not copy-and-paste scripts):**
+- **Public-journey note:** "On your [post/page], I noticed [specific public detail]. That may leave [decision] unclear. I wrote a short note about that public handoff. Would you like me to send it?" — use only when every bracket is verified; never imply signup, user behavior, or a private teardown.
+- **Firsthand trial note:** "I signed up on [date]. At [specific step], [what actually happened]. I wrote a short note about that handoff. Would it be useful if I sent it?" — use only for events Akaka personally observed; no invented silence, user impact, or revenue loss.
+- **Warm introduction request:** "I'm starting a lifecycle-marketing service for self-serve SaaS founders. Do you know a founder with paying customers who is working on signup-to-value, trial conversion, or retention?" — personalize honestly; send only if the contact and the ask fit.
+
+**Boundaries:** the first three full teardowns are free and private — offer one only while a slot remains, per Gate 1. Before Gate 1, do not quote or sell paid work; after Gate 1, quote only the current Master Plan ladder ($500 Audit, $1,500 Fix, $2,500 Implementation on request, separately scoped larger work/retainer). Never promise a result, and never trade a testimonial or publication permission for free work. No newsletter-era CTA, fake urgency, generic praise, or "no pitch" disclaimer. `leads-tracker.md` is the sole live pipeline — no competing list here.
+
+---
+
+## 15. AGENT PIPELINE — how the local agents plug in
+
+*(Merged from the former `PIPELINE-PLAYBOOK.md`.)*
+
+**Operating sequence:** 1. **Scout** scores a prospect from what Akaka supplies plus public sources, showing each score with its source and uncertainty — Akaka decides whether to study it and logs the lead. 2. **Study:** Akaka signs up and observes, or provides a public source; record what was actually seen in `product-lab.md` (public-page evidence supports a public-journey note only, not a full teardown). 3. **Auditor** organizes evidence by SaaS type and the five leak names; returns candidate findings, supporting evidence, unknowns, and questions — Akaka chooses the primary leak, always. 4. **Outreach** follows the path rules in §3 and §14; Akaka writes the first rough message, the agent critiques, Humanizes, and returns an unapproved comparison. 5. **Creator:** Akaka supplies a logged observation and rough hook; the agent helps select a supported angle and format, critiques the hook, runs the Humanizer and QA, and returns an unapproved comparison. 6. **Log:** update trackers only for work that actually happened — never record a draft as a published post, an unsent message as outreach, or an unverified inference as an observation.
+
+**Roles:** `@scout` source-based lead scoring and qualification; `@auditor` evidence organizer and diagnostic coach (Akaka owns the final leak judgment); `@outreach` evidence-based message critique and drafting, never sends; `@creator` evidence-based content coaching and drafting, never publishes; `@product-marketing` advisory only when Akaka asks, never overrides the Master Plan.
+
+**Commands:** `pipeline:qualify <product + source links/public evidence>` · `pipeline:audit <product + source path + observed events/email log>` · `pipeline:outreach <founder + evidence path + observation + Akaka's rough DM>` · `pipeline:content <mode: choose / review / new / hook / short-form + goal/platform + evidence or tracker location + Akaka's rough hook when drafting>`. If a content request is ambiguous, ask whether Akaka wants recommendation-only, a review/adaptation, or a new draft — and never treat a content-bank draft or story prompt as evidence.
+
+**Launch and price gates:** before Gate 1, only the first three free private teardowns may be offered; do not quote paid work. After Gate 1, use only the Master Plan menu. No $300 founding offer. Respect client privacy; publication permission is always separate.
+
+**Non-negotiable boundary:** no agent signs up for products, contacts founders, sends DMs/emails, posts, schedules, or claims work was completed unless Akaka actually did it. Every client-facing claim must trace to recorded evidence. The Humanizer improves prose; it does not verify facts.

@@ -45,38 +45,32 @@ When two files conflict or give differing advice, follow this strict priority or
 3. **`knowledge/delivery-templates.md`** — Client deliverable standards. Teardown schemas, proposals, intake scripts, and diagnostic checklists.
 4. **`knowledge/copy-map.md`** — 30-asset deliverable inventory, SaaS classification matrix, and placement-mapped copy rules.
 5. **`knowledge/content-system.md`** — Complete content authority. 12 angle categories (A–L), 90-day engine, format testing matrix, carousel architecture, and YouTube extraction protocol.
-6. **`knowledge/PIPELINE-PLAYBOOK.md`** — AI subagent execution engine (`@creator`, `@scout`, `@auditor`, `@outreach`).
-7. **`knowledge/memory.md`** — Session log and running state.
+6. **`knowledge/memory.md`** — Session log and running state.
 
 ---
 
 ## 4. ACTIVE FILE MAP (Open by Trigger)
 
-The `knowledge/` directory has 22 current operating files. (The two superseded content guides were removed from the repo on Oct 30 2026.) Open files **by trigger, not all at once**; the map below identifies which source is authoritative.
+The `knowledge/` directory has 17 current operating files. (The two superseded content guides were removed Oct 30 2026; five overlapping files were merged into their host files the same day — see the H13 entry in `memory.md`.) Open files **by trigger, not all at once**; the map below identifies which source is authoritative.
 
 | File Path | Core Purpose | When Any AI Must Read It |
 |-----------|--------------|--------------------------|
 | `knowledge/OPERATING-LOOP.md` | Daily decision tree, due-today sweep, and file triggers. | Every session start. |
 | `knowledge/MASTER-PLAN-30-DAYS.md` | Core business model, gate ladder (Gates 0–5), pricing, ICP, and sprint rules. | Strategy, scope, pricing, or gate decisions. |
-| `knowledge/SOP.md` | Standard operating procedures: daily 90–120 min engine, qualification rubric, outreach protocol, and partnership rules. | Executing a process. |
+| `knowledge/SOP.md` | Standard operating procedures: daily 90–120 min engine, qualification rubric, outreach playbook, agent pipeline, and client delivery process. | Executing a process. |
 | `knowledge/memory.md` | Append-only running history of sessions, decisions, and active pipeline state. | First file to inspect at start of session. |
 | `knowledge/content-system.md` | The master content system: 12 angle categories (A–L), weekly format testing matrix, carousel architecture, and YouTube extraction pipeline. | Whenever writing, planning, or reviewing content. |
 | `knowledge/voice-and-personality.md` | Voice traits, banned language, and personal-story prompts that must be verified. | Before drafting any post, comment, or DM (Humanizer pass). |
-| `knowledge/delivery-templates.md` | Teardown presentation templates, client intake scripts, 5-Leak audit framework, and leak-math calculator. | When conducting product audits or preparing deliverables. |
+| `knowledge/delivery-templates.md` | Teardown presentation templates, client intake scripts, 5-Leak audit framework, leak-math calculator, and the client-facing 5-Leak self-diagnostic (§7). | When conducting product audits, preparing deliverables, or delivering the checklist. |
 | `knowledge/copy-map.md` | 30-asset lifecycle deliverable inventory, trigger maps, and SaaS type taxonomy. | When scoping fixes, onboarding sequences, or retention flows. |
-| `knowledge/PIPELINE-PLAYBOOK.md` | Orchestration map for subagents (`@scout`, `@auditor`, `@outreach`, `@creator`) and how they trigger skills. | When running automated multi-step workflows. |
-| `knowledge/leads-tracker.md` | CRM tracker: prospect names, handles, ICP score, pipeline stages, next action dates, and attribution. | Forgetting-killer sweep & after prospect interactions. |
+| `knowledge/leads-tracker.md` | Two pipelines: founder CRM (prospects, ICP score, stages, next actions) and the job-hunt pipeline (roles, tailoring, applications). | Forgetting-killer sweep & after any prospect or job application interaction. |
 | `knowledge/product-lab.md` | Deep SaaS study laboratory: audit notes, email sequences received, onboarding teardowns, and DM angles. | Forgetting-killer sweep & when studying new software. |
-| `knowledge/performance-log.md` | Content performance ledger (format, pattern, bookmarks/saves) and pipeline conversion chain. | Every Friday review & after posting content. |
-| `knowledge/weekly-scoreboard.md` | Weekly commitments, season targets, SOP-drift check, and the "can a stranger run it" independence test. | Sunday goal-setting & Friday review. |
+| `knowledge/performance-log.md` | Weekly commitments, season targets, post ledger (format, pattern, saves), pipeline conversion chain, and all review rituals. | Sunday goal-setting, Friday review, and after posting content. |
 | `knowledge/raw-notes.md` | Daily capture log: real observations, thoughts, software friction, lessons learned, and weekly concept drills. | During daily sweeps & when mining fresh post ideas. |
 | `knowledge/insight-bank.md` | Counted recurring patterns, winning lines, problems, fixes, and real numbers. | After a teardown, campaign, or repeated observation. |
 | `knowledge/learning-log.md` | Coach-mode attempts, recall questions, and mock drills. | Skill practice and monthly drills. |
-| `knowledge/outreach-playbook.md` | Founder discovery, engagement sequence, and outreach rules. | Finding or warming founders. |
 | `knowledge/content-post-bank.md` | Unverified draft bank, not an approved publishing queue. | Use only after source-checking every claim and confirming each story with Akaka. |
-| `knowledge/positioning-and-offer.md` | Concise identity and offer reference; Master Plan wins in a conflict. | Profile or offer work. |
-| `knowledge/profile-optimization.md` | LinkedIn and X public-profile setup. | Profile review or update. |
-| `knowledge/lead-magnet-revenue-leak-checklist.md` | The 5 Lifecycle Leaks self-diagnostic — the free profile asset and DM opener. | Delivering the checklist or writing a CTA for it. |
+| `knowledge/positioning-and-offer.md` | Identity, offer ladder, and the LinkedIn/X profile setup spec (one-time task); Master Plan wins in a conflict. | Profile or offer work. |
 | `knowledge/vps-setup-runbook.md` | Infrastructure and server deployment reference. | Only when configuring server automation or VPS tools. |
 
 ---

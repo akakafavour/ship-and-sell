@@ -16,9 +16,9 @@ Never send, publish, or make the primary diagnosis for Akaka. Coach Mode applies
 ```text
 Gate 0 not verified? → use MASTER-PLAN §7 setup checklist only, then stop; production quotas are not due, and blank trackers are not misses.
 Gate 0 verified? → continue to the branches below.
-Follow-up due today? → use leads-tracker + outreach-playbook → Akaka sends.
+Follow-up due today? → use leads-tracker + SOP §14 outreach playbook → Akaka sends.
 Active product trial / Day 3–4 observation? → use product-lab + delivery templates → draft evidence note.
-No active product to study after Gate 0? → use outreach-playbook + SOP qualification rubric → find and score candidates.
+No active product to study after Gate 0? → use the SOP prospecting rubric (§3) + outreach playbook (§14) → find and score candidates.
 Writing or planning content? → start from a logged observation, then use `content-system.md` §4A + voice rules + Humanizer; Akaka attempts first and publishes only after review.
 Founder wants a teardown or paid work? → use delivery templates + copy map.
 Friday or end of week? → use performance log → identify the weakest pipeline stage and one operating change.
@@ -48,13 +48,13 @@ This rhythm applies after Gate 0. Before then, use the week for verified setup a
 |---|---|
 | Strategy, ICP, offer, gates | `MASTER-PLAN-30-DAYS.md` |
 | Exact process | `SOP.md` |
-| Prospecting and engagement | `outreach-playbook.md` |
+| Prospecting and engagement | `SOP.md` §3 (rubric) and §14 (outreach playbook) |
 | A live prospect or follow-up | `leads-tracker.md` |
 | Product observation or trial | `product-lab.md` |
 | Pattern, line, number, or lesson to compound | `insight-bank.md` |
 | Practice, recall, or mock drill | `learning-log.md` |
-| Setting weekly goals or checking SOP drift | `weekly-scoreboard.md` |
+| Setting weekly goals or checking SOP drift | `performance-log.md` §7 (commitments) and §8 (drift) |
 | Writing any content | `content-system.md` §4A, then `voice-and-personality.md` and the Humanizer |
-| End of month — what worked? | `performance-log.md` §4 (read-out) and `weekly-scoreboard.md` (next month's mix) |
+| End of month — what worked? | `performance-log.md` §4 (read-out) and §6 (season targets) |
 | Voice or a personal story | `voice-and-personality.md`, then `content-post-bank.md` |
 | Audit, scope, or client copy | `delivery-templates.md` and `copy-map.md` |
