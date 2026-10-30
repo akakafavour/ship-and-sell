@@ -64,3 +64,40 @@ When commenting on founders' posts:
 1. **Never pitch:** No "Check out my services" or "DM me".
 2. **Apply the Table Test:** What would you say if sitting across a coffee table from them?
 3. **The Formula:** Specific reference to their post + a pattern you observed + one sharp question.
+
+---
+
+## 5. MODULAR CONTENT LENSES (Approaches & Mechanics)
+
+These are structural methods and rhetorical approaches, not fixed personas or locked identities. The personality is always Akaka's own voice: observant, grounded, and human. Use these flexible lenses to vary rhythm and explore different angles:
+
+### Lens 1: The Noise vs. Reality Callout
+* **Mechanic:** Contrast loud internet claims, vanity metrics, or common advice with the quiet, unglamorous reality real operators face in the trenches.
+* **Cadence & Rhythm:** Observational, calm, calling out vanity (10k signups, ad spend) vs. operational truth (empty dashboards, retention leaks, quiet fixes).
+* **Approach:**
+  1. Highlight an exaggerated trend or common advice circulating online.
+  2. Reveal the unglamorous, practical reality that actually moves the needle.
+  3. Close on a grounded takeaway without preachiness.
+
+### Lens 2: The Honest Builder Paradox
+* **Mechanic:** Highlight the genuine cognitive tension and humility of doing hard, practical work.
+* **Cadence & Rhythm:** Candid, relatable, self-aware. Respects the difficulty of making software feel intuitive.
+* **Approach:**
+  1. State the dual reality: where things look obvious on paper vs. where execution is hard.
+  2. Contrast the outsider critique with the builder's friction.
+  3. Close on an authentic human realization.
+
+### Lens 3: The Behavioral Reframe
+* **Mechanic:** Take an everyday metric or assumption (churn, onboarding, pricing, trials) and flip the timeline or definition on its head using cause and effect.
+* **Cadence & Rhythm:** High contrast, crisp pacing, clear causal logic.
+* **Approach:**
+  1. State the conventional assumption or lagging indicator.
+  2. Reveal the actual moment or leading cause where user behavior broke down.
+  3. Conclude with a clear, memorable operational principle.
+
+### Voice Safeguards & Flexibility
+* **Open to new styles:** Do not lock to a single format. Mix storytelling, teardown analysis, quick notes, and questions freely.
+* **Zero em-dashes:** Use clean periods, commas, or line breaks.
+* **No unprompted location drops:** Keep the focus on the product, the behavior, and the founder's reality.
+* **Zero corporate filler:** State mechanisms plainly without generic marketing buzzwords.
+

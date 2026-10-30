@@ -73,8 +73,6 @@ The `knowledge/` directory has 22 current operating files and two superseded con
 | `knowledge/insight-bank.md` | Counted recurring patterns, winning lines, problems, fixes, and real numbers. | After a teardown, campaign, or repeated observation. |
 | `knowledge/learning-log.md` | Coach-mode attempts, recall questions, and mock drills. | Skill practice and monthly drills. |
 | `knowledge/outreach-playbook.md` | Founder discovery, engagement sequence, and outreach rules. | Finding or warming founders. |
-| `knowledge/micro-copy-content-system.md` | Superseded legacy guide; retained for reference only. | Do not use as an active workflow; `content-system.md` wins. |
-| `knowledge/viral-content-writing-guide.md` | Superseded legacy guide; retained for reference only. | Do not use as an active workflow; `content-system.md` wins. |
 | `knowledge/content-post-bank.md` | Unverified draft bank, not an approved publishing queue. | Use only after source-checking every claim and confirming each story with Akaka. |
 | `knowledge/positioning-and-offer.md` | Concise identity and offer reference; Master Plan wins in a conflict. | Profile or offer work. |
 | `knowledge/profile-optimization.md` | LinkedIn and X public-profile setup. | Profile review or update. |

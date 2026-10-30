@@ -176,6 +176,30 @@ Close (optional): A question that invites the reader's experience.
 
 ---
 
+## Modular Resonance Lenses (Rhetorical Approaches)
+
+When building brand content, avoid sounding like a clinical textbook or robotic teardown machine. These are structural approaches and mechanics, not fixed personas or rigid templates. Mix and adapt them flexibly:
+
+### 1. The Noise vs. Reality Callout
+* **Mechanic:** Contrast loud internet claims or vanity metrics with the quiet, unglamorous reality of doing the real work.
+* **Tone:** Observant, calm, contrasting vanity metrics (impressions, signups) with real problems (confusing UX, blank screens).
+* **Hook Approach:** Highlight a trend or common piece of advice circulating online, then bring the reader down to ground reality.
+* **Payoff:** A grounded truth about what actually drives retention and customer trust.
+
+### 2. The Honest Builder Paradox
+* **Mechanic:** Express genuine human humility and the cognitive tension of building, testing, and mastering craft.
+* **Tone:** Relatable, grounded, self-aware. Respects how hard it is to make software feel simple.
+* **Hook Approach:** Contrast how obvious things look from the outside with how nuanced and difficult real execution is.
+* **Payoff:** An honest reflection on the craft of building products that guide real humans.
+
+### 3. The Behavioral Reframe
+* **Mechanic:** Take an everyday metric or assumption (churn, pricing, trials) and flip the timeline or definition on its head using cause and effect.
+* **Tone:** Punchy, decisive, memorable, high contrast.
+* **Hook Approach:** Challenge the timing or surface-level reason people think a problem happens.
+* **Payoff:** Reveal the actual root event where user behavior broke down.
+
+---
+
 ## ADVANCED VIRALITY & SCRIPTING FORMULAS (From Top Creators)
 
 ### 1. The 4-Layer Hook Stack (1.7-Second Rule)
