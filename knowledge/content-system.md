@@ -217,7 +217,7 @@ Banned in every format: "revenue system", "revenue strategist", "building in pub
 
 ## 5. The 7 Virality Patterns (Pick Before Writing)
 
-See `skills/virality-patterns/SKILL.md` for the full mechanics and structures.
+See `skills/virality-patterns/SKILL.md` for the full mechanics and structures (vendored reference). In ZCode sessions, use the proven `viral-hooks` skill instead (installed globally, session H18); the same rules apply.
 Pattern/metric and platform-algorithm claims are hypotheses, not guarantees or scheduling rules. Use patterns for structure; publish no benchmark or performance claim without a verified source.
 
 | Pattern | Best For | Algorithm Trigger |

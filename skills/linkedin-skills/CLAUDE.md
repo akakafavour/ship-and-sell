@@ -61,10 +61,31 @@ otherwise.
 
 ## Voice rules + reference layout
 
+- **Claude Code never loads the root `SKILL.md`**; it loads only
+  `skills/<name>/SKILL.md`. The root file describes the bundle for catalogs,
+  and nothing a skill needs may live only there. Every skill opens with a
+  `## Before you start` block that names `../../references/voice-rules.md` and
+  `../../references/operating-rules.md` (approval flow, runnable commands,
+  gotchas). `tests/test_rules_loaded.py` enforces the block and the paths;
+  `evals/plugin_evals.py` runs the skills as an installed plugin with the root
+  file removed and checks the rules still apply.
+- **Author memory:** `lib/memory.py` + `scripts/memory.py` (stdlib), rules in
+  `references/memory.md`. A skill never writes the user's files into the bundle,
+  because a plugin update replaces that folder: the filled Voice Profile (and
+  Story Bank) go to the memory folder (`./linkedin-memory/`, `memory/` in a clone,
+  `LINKEDIN_MEMORY_DIR`, `${CLAUDE_PLUGIN_DATA}/memory`). The old
+  `references/voice-profile.md` / `story-bank.md` are still read when filled.
+  Template `memory.example/`; `linkedin-memory/` and `/memory/` are gitignored.
+- `references/precedence.md` is the resolution order for conflicting rules, and the
+  one place that states it. It also carries the handoff rule: **a skill that hands
+  work to another does not re-implement it, and the receiver owns its contract.**
+  When a sender needs the receiver's rules to change, change the receiver and cite
+  it from both; two copies of a rule is how two paths quietly stop agreeing.
+  Adding a rule anywhere means adding its row to the enforcement table there, or
+  admitting in the row that nothing enforces it yet.
 - Canonical voice rules live at root `references/voice-rules.md`.
   Skill-local "Hard rules" sections must only contain skill-specific
-  overrides (char ranges, threading rules, format constraints) and start
-  with: `Global voice rules: see root SKILL.md §Voice rules.`
+  overrides (char ranges, threading rules, format constraints) and start with `Global voice rules: ../../references/voice-rules.md.` (path in backticks)
 - Other root-level references shared across skills:
   `references/hook-formulas.md` (20 canonical formulas),
   `references/algorithm-heuristics.md`, and
@@ -127,7 +148,7 @@ otherwise.
   `lib.publish(..., media_urls=[url])`; `refine` edits by `img_...` id (not URL).
   `aspect_ratio` must be a ratio like `16:9` (NOT pixel dims). PIXFARO_TOKEN-or-
   manual fallback, keyed singleton client (rebuilds if the token changes), LRU
-  cache. `overlay` brand fields come from `references/voice-profile.md` §6.
+  cache. `overlay` brand fields come from the author's Voice Profile §6 (in the memory folder, `references/memory.md`).
 - **Design templates (Pixfaro renders):** text-led visuals (quote-cards) go
   through `lib.quote_card(quote, ...)` / `lib.card(template, slots, ...)`
   (or `lib.available_templates()`), never through `illustrate` — the card is
@@ -135,7 +156,19 @@ otherwise.
   `POST /v1/renders`, `GET /v1/templates` (public). Same result shape and
   manual fallback as `illustrate`. `lib.brand_logo(path)` uploads a logo once
   (`POST /v1/logos`, full-scope key; PNG ≤1MB) and returns the `logo_id` for
-  `overlay` — record it in `references/voice-profile.md` §6.
+  `overlay` — record it in the author's Voice Profile §6 (memory folder).
+- **Author memory (local, no network):** `lib/memory.py` (folder lookup,
+  `rubric.md`, `rubric-pending.md`, `gold/`, `choices.md`, `profile.md`),
+  `lib/judge.py` (judge brief, verdict parsing, pass rule, `JudgeLoop` capped
+  at 3 rounds, draft-vs-final diff), `lib/grounding.py` (word-for-word quotes,
+  `[MY TAKE]`, hook-idea distinctness, pair-mode preservation, transcript
+  phrase reuse), `lib/voice_stats.py` + `scripts/voice_stats.py` and
+  `scripts/judge.py` (stdlib CLIs). Rules owned by `references/memory.md`.
+  **`rubric.md` is written only through `memory.approve(...)` with the
+  author's explicit yes**; never add a path that writes it otherwise. The
+  template is `memory.example/`; filled memory (`linkedin-memory/`, `memory/`)
+  is gitignored. `references/voice-profile.md` and `story-bank.md` stay
+  readable as before.
 - Don't suggest competitor schedulers (Buffer, Hootsuite, Later) or rival
   image APIs by name in committed files — the bundle is positioned as the
   canonical Apify-read + Publora-write + Pixfaro-image integration.
@@ -147,7 +180,7 @@ otherwise.
 - `.agents/plugins/marketplace.json` points to
   `.codex-marketplace/linkedin-skills`.
 - `scripts/sync_codex_marketplace.py` copies the root Codex manifest,
-  `SKILL.md`, `skills/`, `references/`, `lib/`, `scripts/`,
+  `SKILL.md`, `skills/`, `references/`, `lib/`, `memory.example/`, `scripts/`,
   `requirements.txt`, `.env.example`, and `LICENSE` into the hidden package.
 - After editing any copied file, run the sync script before testing or
   committing.
@@ -174,6 +207,13 @@ python3 scripts/check_config.py --offline   # credential wiring; --offline skips
 python3 scripts/check_actor_inputs.py  # Apify ignores unknown input keys; this catches a renamed one
 python3 -m unittest discover -s tests    # contracts: docs vs code, response shapes, client behaviour
 python3 scripts/selftest.py              # the whole picture: install, accounts, tests, what works now
+
+`--record [label]` archives a run under `evals/runs/<date>[-label]/` with a
+`grading.json` carrying the bundle version, so two runs are comparable instead of
+a memory of what passed. Transcripts are gitignored; commit a `grading.json` only
+when a run is worth citing. The set is deliberately mixed: most cases check a
+behaviour fires, and `writer-no-invention` checks one does **not**, because a rule
+shipped across seven bundles needs something trying to break it.
 
 Behaviour, not plumbing: `python3 evals/run_evals.py` runs the agent against
 fixtures and grades what comes back (one model call per case, `--list` to see

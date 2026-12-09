@@ -32,6 +32,8 @@ export PATH="$PATH:/path/to/marketingskills/tools/clis"
 
 ## Authentication
 
+For step-by-step account setup and private credential loading, see [guided tool connections](../SETUP.md).
+
 Every CLI reads credentials from environment variables:
 
 | CLI | Environment Variable |
@@ -48,6 +50,7 @@ Every CLI reads credentials from environment variables:
 | `calendly` | `CALENDLY_API_KEY` |
 | `clay` | `CLAY_API_KEY` |
 | `clearbit` | `CLEARBIT_API_KEY` |
+| `cloro` | `CLORO_API_KEY` |
 | `close` | `CLOSE_API_KEY` |
 | `coupler` | `COUPLER_API_KEY` |
 | `crossbeam` | `CROSSBEAM_API_KEY` |
@@ -62,6 +65,7 @@ Every CLI reads credentials from environment variables:
 | `google-ads` | `GOOGLE_ADS_TOKEN`, `GOOGLE_ADS_DEVELOPER_TOKEN`, `GOOGLE_ADS_CUSTOMER_ID` |
 | `google-search-console` | `GSC_ACCESS_TOKEN` |
 | `github-prospects` | `GITHUB_TOKEN` |
+| `goanyapi` | `GOANYAPI_API_KEY` |
 | `hotjar` | `HOTJAR_CLIENT_ID`, `HOTJAR_CLIENT_SECRET` |
 | `intercom` | `INTERCOM_API_KEY` |
 | `keywords-everywhere` | `KEYWORDS_EVERYWHERE_API_KEY` |
@@ -76,6 +80,7 @@ Every CLI reads credentials from environment variables:
 | `onesignal` | `ONESIGNAL_REST_API_KEY`, `ONESIGNAL_APP_ID` |
 | `optimizely` | `OPTIMIZELY_API_KEY` |
 | `outreach` | `OUTREACH_ACCESS_TOKEN` |
+| `parallel` | `PARALLEL_API_KEY` (optional); `PARALLEL_DISABLED=1` blocks network |
 | `paddle` | `PADDLE_API_KEY`, `PADDLE_SANDBOX` (optional) |
 | `partnerstack` | `PARTNERSTACK_PUBLIC_KEY`, `PARTNERSTACK_SECRET_KEY` |
 | `pendo` | `PENDO_INTEGRATION_KEY` |
@@ -161,6 +166,7 @@ DOMAINS=$(rewardful affiliates list | jq -r '.data[].email')
 | `calendly.js` | Scheduling | [Calendly](https://calendly.com) |
 | `clay.js` | Data Enrichment | [Clay](https://clay.com) |
 | `clearbit.js` | Data Enrichment | [Clearbit](https://clearbit.com) |
+| `cloro.js` | AEO | [cloro](https://cloro.dev) |
 | `close.js` | CRM | [Close](https://close.com) |
 | `coupler.js` | Data Aggregation | [Coupler](https://www.coupler.io) |
 | `crossbeam.js` | Partner Ecosystem | [Crossbeam](https://www.crossbeam.com) |
@@ -192,6 +198,7 @@ DOMAINS=$(rewardful affiliates list | jq -r '.data[].email')
 | `onesignal.js` | Push | [OneSignal](https://onesignal.com) |
 | `optimizely.js` | A/B Testing | [Optimizely](https://optimizely.com) |
 | `outreach.js` | Sales Engagement | [Outreach](https://outreach.io) |
+| `parallel.js` | AI Search | [Parallel](../integrations/parallel.md) |
 | `paddle.js` | Payments | [Paddle](https://paddle.com) |
 | `partnerstack.js` | Affiliate | [PartnerStack](https://partnerstack.com) |
 | `pendo.js` | Product Analytics | [Pendo](https://pendo.io) |
@@ -215,3 +222,16 @@ DOMAINS=$(rewardful affiliates list | jq -r '.data[].email')
 | `wistia.js` | Video | [Wistia](https://wistia.com) |
 | `zapier.js` | Automation | [Zapier](https://zapier.com) |
 | `zoominfo.js` | Data Enrichment | [ZoomInfo](https://zoominfo.com) |
+
+## HTTP request deadlines
+
+HTTP calls in 66 of the CLIs use a 120-second per-request deadline, long enough for slow endpoints such as Firecrawl scrapes (60-second default on Firecrawl's side) and large analytics exports. The Truelist CLI is not covered. Lower or raise it with `--timeout-ms <1-600000>`, for example:
+
+```bash
+node tools/clis/exa.js search --query 'Recent market research' --timeout-ms 30000
+```
+
+The deadline covers obtaining headers and consuming the response body, including OAuth requests. Each subsequent HTTP call gets its own deadline; this is not a total command deadline or a bound on external credential commands. An aborted call exits as a failure. Aborting a local request does not cancel work already accepted by a provider: check provider status before manually retrying a mutation. The CLI does not add automatic retries. Dry runs issue no HTTP request.
+
+Implemented using [Node's AbortSignal.timeout](https://nodejs.org/api/globals.html#static-method-abortsignaltimeoutdelay), available on the supported Node 18+ runtime, preserving zero-dependency standalone scripts. Native loopback tests cover stalled headers, stalled bodies, OAuth, successful responses and malformed timeout values without live accounts.
+

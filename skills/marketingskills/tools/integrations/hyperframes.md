@@ -1,6 +1,6 @@
 # Hyperframes
 
-Open-source programmatic video framework from HeyGen. Create videos from HTML/CSS/JS — no React, no proprietary DSL. Designed for AI agent workflows.
+Open-source programmatic video framework from HeyGen. Create videos from HTML/CSS/JS — no React, no proprietary DSL. Ships agent skills for coding agents.
 
 ## Capabilities
 
@@ -13,10 +13,9 @@ Open-source programmatic video framework from HeyGen. Create videos from HTML/CS
 
 ## Why Hyperframes
 
-- **LLM-native**: AI models generate better HTML than React components — plain web standards, no framework DSL
-- **Deterministic**: Same input always produces identical output (ideal for automation)
-- **Open source**: Apache 2.0 license, zero per-render fees
-- **Agent-friendly**: Any coding agent that can write HTML can create videos
+- **Plain HTML**: compositions are HTML/CSS/JS files, so any agent that writes HTML can write one
+- **Deterministic**: same input, same output (good for automation)
+- **Open source**: see the [license](https://github.com/heygen-com/hyperframes/blob/main/LICENSE)
 
 ## Install
 
@@ -24,7 +23,7 @@ Open-source programmatic video framework from HeyGen. Create videos from HTML/CS
 npx hyperframes <command>          # or: npm install -g hyperframes
 ```
 
-Requires Node.js 22+ and FFmpeg. The `hyperframes` package is a **CLI only**; it has no importable API. For rendering from your own code, use `@hyperframes/producer` (below). Checked against v0.8.114, Oct 2026.
+Requires Node.js 22+ and FFmpeg. The `hyperframes` package is a **CLI only**; it has no importable API. For rendering from your own code, use `@hyperframes/producer` (below). Checked against v0.8.205, Oct 2026.
 
 ## Quick Start (CLI)
 
@@ -79,8 +78,8 @@ await executeRenderJob(job, "./my-video", "./output.mp4");
 
 For batch or personalized videos, generate one composition per row (a changelog entry, a customer, a metric), then render each:
 
-1. Keep one hand-built composition as the template.
-2. For each row, write a copy with the row's text, numbers, and images filled in, and the clip timings adjusted if the content length changes.
+1. Keep one hand-built composition per aspect ratio as the template.
+2. For each row, write a copy of each template with the row's text, numbers, and images filled in, and the clip timings adjusted if the content length changes.
 3. Lint, then render each file with `npx hyperframes render -c <file> -o <name>.mp4` or `executeRenderJob` in a loop.
 
 Product announcements, changelog videos, testimonial cards, and stat reveals all fit this pattern: a short sequence of clips with text, an image or two, and one or two GSAP moves each.
@@ -94,20 +93,21 @@ Product announcements, changelog videos, testimonial cards, and stat reveals all
 | Instagram Feed | 1080 | 1080 | 1:1 |
 | Instagram Feed | 1080 | 1350 | 4:5 |
 
+Build one composition per ratio. `render --resolution` (v0.8.214) renders the same composition at a whole-number multiple of its size, and the aspect ratio must match, so a 9:16 file cannot output a 1:1 or 16:9 video. For a batch in several sizes, keep one layout file per ratio and render the same data rows through each.
+
+### Product photos
+
+Product shots crop easily: a fixed frame plus a slow push-in cuts off the product edge, and with it a logo or brand mark printed near the edge.
+
+Starting points that worked in one product-video run (not Hyperframes limits):
+
+- Fit the photo with `object-fit: contain` inside a padded box (about 6-8% of the short side), not `cover` on the full canvas. `cover` crops tall products in landscape and wide ones in portrait.
+- Cap zoom at about 4% (`scale` 1 → 1.04) over the clip, and anchor it on the product's center. A larger push-in usually needs a photo with more margin around the product.
+- Check the frame where the zoom peaks in every size. The product and every mark on it must sit fully inside the frame and clear of text overlays.
+
 ## Hyperframes vs. Remotion
 
-| Factor | Hyperframes | Remotion |
-|--------|-------------|----------|
-| Language | HTML/CSS/JS | React/TypeScript |
-| Agent compatibility | Better (plain HTML) | Good (needs React knowledge) |
-| Animation | GSAP timeline (plus CSS) | Spring physics, interpolation |
-| Cloud rendering | Not built-in | Lambda (AWS) |
-| License | Apache 2.0 (free) | Company license for commercial use |
-| Ecosystem | New, growing | Mature, large community |
-
-**Use Hyperframes when:** AI agent is generating the video, simple animations, batch templated content, cost-sensitive.
-
-**Use Remotion when:** Complex animations needed, already using React, need Lambda for massive scale, want larger ecosystem.
+The difference is the authoring model: Hyperframes compositions are HTML files, Remotion compositions are React components. Use Hyperframes when your source material is already HTML, CSS, or a browser animation; use Remotion when you already have a React codebase. For rendering options, licensing, and current features, check the [Hyperframes docs](https://hyperframes.heygen.com/introduction) and [Remotion docs](https://www.remotion.dev/docs) rather than a comparison table that goes stale.
 
 ## Relevant Skills
 

@@ -1,7 +1,7 @@
 # CONTENT BANK — Lifecycle Drafts & Story Prompts
 
 > **STATUS: ACTIVE REFERENCE** — Candidate topics and draft prompts only, not evidence or approved copy. Do not copy a claim or hook as fact; first match it to a real observation, source, or client-safe evidence, then rewrite it in Akaka's voice.
-> **Not a publishing queue:** numerical benchmarks and example scenarios below are placeholders until verified and sourced. POST 16 (Akaka's own launch/build journey) is prohibited by the private-lane rule. POST 17's founder conversation is not verified in the trackers; do not use it unless Akaka confirms and logs the real conversation. The content system and current evidence rules override every draft here.
+> **Not a publishing queue:** numerical benchmarks and example scenarios below are placeholders until verified and sourced. POST 16 was removed Dec 8 2026 (it was a prohibited draft under the old private-lane rule; documented building is now governed by the revised MASTER-PLAN §9). POST 17's founder conversation is not verified in the trackers; do not use it unless Akaka confirms and logs the real conversation. The content system and current evidence rules override every draft here.
 > **Lifecycle filter:** Every draft must connect to Acquisition, Conversion, Onboarding, Retention, or Referral. If it is broad SaaS advice, add the lifecycle mechanism or do not publish it.
 > Possible learning signal: saves/bookmarks may indicate utility. This is not a guarantee or a required outcome; use the current performance log to assess actual results.
 
@@ -360,26 +360,6 @@ They are busy users who need a pause button you have not built yet.
 ---
 
 ## SECTION 2: PERSONAL BRAND / OBSERVATION POSTS
-
----
-
-### POST 16 — On Building This Brand
-
-The hardest marketing system to audit is your own.
-
-I can look at another founder's onboarding and spot the activation gap in 20 minutes.
-But sitting down to write my own positioning?
-I rewrote that single line 15 times before it felt honest.
-
-When you build something yourself, you are too close to see the friction.
-
-That is exactly why I decided to apply the same diagnostic to my own work that I use for clients:
-Is my offer clear in one sentence?
-Is my content triggering the right action or just getting passive likes?
-Am I removing friction from the conversation or creating it?
-
-Building in public does not mean narrating your wins.
-It means treating your own growth with the same rigor you bring to anyone else's.
 
 ---
 

@@ -15,7 +15,7 @@ When Akaka asks for content help, classify the request. If unclear, ask whether 
 - **Choose an idea / recommend only:** Review relevant recent evidence in `raw-notes.md`, `product-lab.md`, and `insight-bank.md` first. Then check only relevant candidates in `content-post-bank.md`. Recommend one of: adapt a bank idea because the evidence supports it; make a new idea from the evidence; or do not post because there is no usable signal. Give the source, supported angle, best-fit format, platform, and why. This mode does not need a hook and must not produce a finished post.
 - **Review or adapt a supplied draft/bank item:** Treat it as a candidate draft, not as evidence. Identify which claims are supported, unsupported, or need Akaka to confirm. A bank hook counts as Akaka's first attempt only if he says it is his own rough attempt; otherwise ask him to write the opening before drafting.
 - **New post / hook / format help:** First recommend the evidence-backed angle and format. Before drafting, Akaka supplies his rough hook/opening. Critique it with worked/fix/principle, then offer a comparison; never skip Coach Mode because he asked for a hook.
-- **Personal-story request:** Story prompts in `voice-and-personality.md` are memory cues only. Ask whether the event really happened, request the actual details, and require a dated source in `raw-notes.md` before use. Never use the private launch/struggle lane.
+- **Personal-story request:** Story prompts in `voice-and-personality.md` are memory cues only. Ask whether the event really happened, request the actual details, and require a dated source in `raw-notes.md` before use. Struggles and vanity milestones stay private; documented building needs a dated source in the trackers.
 - **Micro-copy / short-form request:** Use the one-line format in `content-system.md` §4A only when the evidence fits. The superseded micro-copy guide's canned lines and daily cadence are not active rules.
 
 ## Required workflow (do not skip or reorder)
@@ -24,7 +24,7 @@ When Akaka asks for content help, classify the request. If unclear, ask whether 
 2. **Set the claim and angle.** Choose one supported pillar and angle from `knowledge/content-system.md`. Do not use an angle to invent a fact or imply client work.
 3. **Select the format.** Match the evidence to `content-system.md` §4A and the platform. Do not assign formats by weekday or force a post to meet cadence.
 4. **Coach Mode first.** Akaka writes a rough hook/opening before you draft. If he has not provided one, ask for it. Critique with **worked / fix / principle**; only then offer a comparison draft.
-5. **Hook and structure.** Select a suitable structure from the virality-patterns skill and a fitting hook. Hook formulas may sharpen framing but cannot add statistics, client outcomes, quotes, or causal claims absent from the source.
+5. **Hook and structure.** Select a suitable structure from the `viral-hooks` skill (the proven equivalent installed globally; the vendored `skills/virality-patterns/SKILL.md` remains as authored reference) and a fitting hook. Hook formulas may sharpen framing but cannot add statistics, client outcomes, quotes, or causal claims absent from the source.
 6. **Humanizer and fact check.** Run `skills/humanizer/SKILL.md` while preserving supported meaning. Then independently verify each fact against the source, check privacy, identity, banned language, and the four content tests. Humanizer is not a fact-checker.
 7. **Return for Akaka's decision.** Identify source, angle, format, pattern, what worked, what to fix, and the comparison draft. Mark the draft **unapproved**. Akaka edits and chooses whether to publish.
 8. **Log only after publication.** Record format/pattern after Akaka publishes; record metrics only when available.
@@ -33,15 +33,15 @@ When Akaka asks for content help, classify the request. If unclear, ask whether 
 
 - No source, no post. A personal story from `voice-and-personality.md` is a prompt, not sufficient evidence by itself; confirm it with Akaka or a dated raw note.
 - Never expose an identifiable teardown without explicit permission.
-- Never use Akaka's launch, struggle, follower counts, or business progress as content.
-- Public identity is **lifecycle marketer**. The five leaks are Acquisition → Conversion → Onboarding → Retention → Referral.
+- Never use Akaka's struggles, follower counts, or vanity milestones as content, and never invent an anecdote. Documented building is allowed (Dec 8 2026): real work, real decisions, and real Ship & Sell progress may be narrated when the evidence is logged and the four content tests pass. Client-identifying detail stays private without permission.
+- Public identity is **Product & Growth Strategist** (Ship & Sell, the business behind the product); lifecycle marketing is the specialty. The five leaks are Acquisition → Conversion → Onboarding → Retention → Referral.
 - No “revenue system,” “revenue strategist,” “building in public,” “unpopular opinion,” “game-changer,” “deep dive,” “let that sink in,” hashtags, or engagement bait in publishable copy.
 - Follow the 3–4 posts/week ceiling in `MASTER-PLAN-30-DAYS.md`; do not force daily posting. Match every CTA to the current gate and the remaining free-teardown slots; no paid CTA before Gate 1.
 - Treat virality-skill algorithm claims, percentages, and case examples as unverified unless independently sourced. Use the skill for structure only; never copy its factual examples into a post.
 
 ## Skills
 
-Use `knowledge/content-system.md` §4A as the sole active workflow; use the virality-patterns skill for structure only, LinkedIn hook/post skills where appropriate, `skills/humanizer/SKILL.md`, and `knowledge/voice-and-personality.md`. The old micro-copy and viral-writing guides are superseded.
+Use `knowledge/content-system.md` §4A as the sole active workflow; use the `viral-hooks` and `storytelling` skills for structure (proven equivalents, installed globally; the vendored `skills/virality-patterns/SKILL.md` stays as authored reference), platform skills where they fit (`linkedin-post-writer`, `linkedin-hook-extractor`, `x-post`, `x-thread`, `ig-carousel`, `ig-reel`), `skills/humanizer/SKILL.md`, and `knowledge/voice-and-personality.md`. The old micro-copy and viral-writing guides are superseded.
 
 ## Trigger
 

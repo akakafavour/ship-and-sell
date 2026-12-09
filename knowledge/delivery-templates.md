@@ -123,7 +123,7 @@ Use only what Akaka personally observed. For a public-page observation, identify
 **Inbound / Hot Intent:**  
 > *"Two options depending on what you need: The $500 Audit provides the full diagnostic report and leak-math roadmap. If you want the copy and trigger journey built directly, the $1,500 Lifecycle Fix covers the full email sequence and placement specs. Which fits your current priority?"*
 
-Use paid-price options only after Gate 1; before then, only the first three free private teardowns may be offered. Use current scope/prices from `MASTER-PLAN-30-DAYS.md` §4.
+Use paid-price options only after Gate 1; before then, only the first three free private teardowns may be offered. Use current scope/prices from `MASTER-PLAN-30-DAYS.md` §4. The hiring-post lane is the exception (Master Plan §7): with a live role post, a scoped monthly engagement can be quoted before Gate 1.
 
 ---
 
@@ -188,7 +188,7 @@ Check each box honestly. **If you can't check it, that's the leak.**
 
 **Want the specific fix for your worst leak?** DM me **AUDIT** with your signup link. I'll sign up, go through your first week the way a new user would, and tell you exactly where the journey breaks — and what I'd change first. No call required — the write-up comes to you.
 
-— **Akaka Favour** · Lifecycle marketer · Ship & Sell
+— **Akaka Favour** · Product & Growth Strategist · Ship & Sell — the business behind the product
 
 ### Build notes (internal — strip before sending)
 

@@ -5,8 +5,10 @@
 ## Identity
 
 - **Founder:** Akaka Favour, Port Harcourt, Nigeria.
-- **Business:** Ship & Sell.
-- **Public category:** Lifecycle Marketer.
+- **Business:** Ship & Sell — *"the business behind the product."*
+- **Public category (revised Dec 8 2026):** **Product & Growth Strategist.**
+- **Searchable specialty keywords:** lifecycle marketing, activation, retention — keep them in the headline and About; they are the categories with real budgets.
+- **Headline (LinkedIn, confirmed Dec 8 2026):** `Product & Growth Strategist | Building Digital Products, Product Research, Positioning & Growth Systems | Ship & Sell`
 - **Public line:** “I help SaaS and startup founders turn signups into retained, paying users — through lifecycle marketing.”
 - **Private diagnostic:** The 5 Leaks — Acquisition, Conversion, Onboarding, Retention, Referral.
 
@@ -30,7 +32,7 @@ The public promise is clarity and a better journey, not a guaranteed revenue num
 
 ## Profile setup — LinkedIn and X (ONE-TIME TASK)
 
-> **STATUS: ONE-TIME TASK** — this sets the profile once, at Gate 0. Merged from the former `profile-optimization.md`. When the four completion criteria below are met, mark this section ARCHIVED and stop — do not re-open it to keep tweaking the profile. The only reason to bring it back is **new evidence**: a client result worth featuring, or the checklist going live.
+> **STATUS: ONE-TIME TASK — RE-OPENED Dec 8 2026 by the identity revision** (Product & Growth Strategist). This sets the profile once, at Gate 0. Merged from the former `profile-optimization.md`. When the four completion criteria below are met, mark this section ARCHIVED and stop — do not re-open it to keep tweaking the profile. The only reasons to bring it back are **new evidence** (a client result worth featuring, or the checklist going live) or another confirmed identity change.
 >
 > **Completion criteria — all four, then archive the section:**
 > 1. LinkedIn headline, banner, About, and Experience entry match the Identity section above
@@ -40,15 +42,15 @@ The public promise is clarity and a better journey, not a guaranteed revenue num
 
 ### LinkedIn
 
-- **Headline:** `Lifecycle Marketer | I help SaaS founders turn signups into retained, paying users`
-- **Experience:** Founder, Ship & Sell. Describe the service as lifecycle audits, placement-mapped copy, and onboarding/retention journeys. Do not imply clients or results not yet earned.
-- **Banner:** `Ship & Sell` / `Lifecycle marketing for SaaS founders` / `Turn signups into retained, paying users`.
+- **Headline:** `Product & Growth Strategist | Building Digital Products, Product Research, Positioning & Growth Systems | Ship & Sell`
+- **Experience:** Founder, Ship & Sell. Describe the service as product & growth research, lifecycle audits, placement-mapped copy, and onboarding/retention journeys. Do not imply clients or results not yet earned.
+- **Banner:** `SHIP & SELL` / `The business behind the product.` / `Product · Strategy · Technology · Distribution · Growth` — dark navy, warm accent, clean typography, no stock photography.
 - **Featured:** first, a real lifecycle checklist only if it is ready; second, the strongest anonymised observation post; third, a teardown sample only with permission or fully anonymised.
 - **Services:** create a personal-profile Service Page only when the profile and first proof sample are ready. [LinkedIn guidance](https://www.linkedin.com/help/linkedin/answer/a563505)
 
 ### X
 
-- **Bio:** `Lifecycle marketer for SaaS founders. I study where signups go cold — then map the path to first value, payment, and return.`
+- **Bio:** `Product & Growth Strategist — the business behind the product. I study where signups go cold — then map the path to first value, payment, and return.`
 - **Banner:** same three-line message as LinkedIn, shorter if necessary.
 - **Pinned post:** one real framework or observed lifecycle pattern, ending with a simple invitation to share a signup journey for feedback. No false case-study claim and no hard newsletter CTA.
 

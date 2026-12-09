@@ -1,6 +1,6 @@
 # Ship & Sell — Operating System
 
-> This repository is Akaka Favour's working system for a lifecycle-marketing service to self-serve SaaS founders.
+> This repository is Akaka Favour's working system for **Ship & Sell** — a product & growth strategy business for self-serve SaaS founders (*"the business behind the product"*).
 
 ## Start here
 
@@ -28,4 +28,4 @@ The two superseded legacy content guides were removed from the repo on Oct 30 20
 
 Akaka attempts the hook or message first. AI critiques with worked/fix/principle and may offer a comparison draft. Each factual claim must be traceable to a logged observation or source. The Humanizer improves prose; it does not verify facts. Akaka chooses the diagnosis, personalizes client-facing copy, and personally sends or publishes. No agent acts externally.
 
-Public identity: **lifecycle marketer**. The diagnostic framework is Acquisition → Conversion → Onboarding → Retention → Referral. Protect founder privacy; do not invent client results, product behavior, personal stories, or benchmarks.
+Public identity: **Product & Growth Strategist** — *"the business behind the product"*; lifecycle marketing, activation, and retention remain the searchable specialty keywords. The diagnostic framework is Acquisition → Conversion → Onboarding → Retention → Referral. Protect founder privacy; do not invent client results, product behavior, personal stories, or benchmarks.

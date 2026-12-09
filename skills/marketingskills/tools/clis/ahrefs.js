@@ -9,17 +9,29 @@ if ((!API_KEY) && rawArgs.length > 0) {
   process.exit(1)
 }
 
+
+function requestSignal() {
+  const raw = args['timeout-ms'] ?? '120000'
+  const ms = Number(raw)
+  if (typeof raw !== 'string' || !/^\d+$/.test(raw) || !Number.isSafeInteger(ms) || ms < 1 || ms > 600000) {
+    throw new Error('--timeout-ms must be an integer from 1 to 600000')
+  }
+  return AbortSignal.timeout(ms)
+}
+
+
 async function api(method, path) {
   if (args['dry-run']) {
     return { _dry_run: true, method, url: `${BASE_URL}${path}`, headers: { 'Authorization': '***', 'Content-Type': 'application/json' } }
   }
-  const res = await fetch(`${BASE_URL}${path}`, {
+  const res = await fetch(`${BASE_URL}${path}`, { signal: requestSignal(),
     method,
     headers: {
       'Authorization': `Bearer ${API_KEY}`,
       'Content-Type': 'application/json',
     },
   })
+  if (res.status >= 400) process.exitCode = 1
   const text = await res.text()
   try {
     return JSON.parse(text)
@@ -93,9 +105,9 @@ async function main() {
       switch (sub) {
         case 'list': {
           if (!args.target) { result = { error: '--target required (domain or URL)' }; break }
-          const params = new URLSearchParams({ target: args.target, mode })
+          const params = new URLSearchParams({ target: args.target, mode, select: reportSelect('url_from,url_to,anchor,is_dofollow') })
           if (args.limit) params.set('limit', args.limit)
-          result = await api('GET', `/site-explorer/backlinks?${params}`)
+          result = await api('GET', `/site-explorer/all-backlinks?${params}`)
           break
         }
         default:
@@ -107,7 +119,7 @@ async function main() {
       switch (sub) {
         case 'list': {
           if (!args.target) { result = { error: '--target required (domain or URL)' }; break }
-          const params = new URLSearchParams({ target: args.target, mode })
+          const params = new URLSearchParams({ target: args.target, mode, select: reportSelect('domain,domain_rating,links_to_target') })
           if (args.limit) params.set('limit', args.limit)
           result = await api('GET', `/site-explorer/refdomains?${params}`)
           break
@@ -150,8 +162,8 @@ async function main() {
     case 'keyword-overview':
       switch (sub) {
         case 'get': {
-          const params = new URLSearchParams({ keywords: args.keywords })
-          if (args.country) params.set('country', args.country)
+          if (typeof args.keywords !== 'string' || typeof args.country !== 'string') { result = { error: '--keywords and --country required' }; break }
+          const params = new URLSearchParams({ keywords: args.keywords, country: args.country, select: reportSelect('keyword,volume,difficulty,cpc') })
           result = await api('GET', `/keywords-explorer/overview?${params}`)
           break
         }
@@ -163,8 +175,8 @@ async function main() {
     case 'keyword-suggestions':
       switch (sub) {
         case 'get': {
-          const params = new URLSearchParams({ keyword: args.keyword })
-          if (args.country) params.set('country', args.country)
+          if (typeof args.keyword !== 'string' || typeof args.country !== 'string') { result = { error: '--keyword and --country required' }; break }
+          const params = new URLSearchParams({ keywords: args.keyword, country: args.country, select: reportSelect('keyword,volume,difficulty') })
           if (args.limit) params.set('limit', args.limit)
           result = await api('GET', `/keywords-explorer/matching-terms?${params}`)
           break
@@ -177,9 +189,9 @@ async function main() {
     case 'serp':
       switch (sub) {
         case 'get': {
-          const params = new URLSearchParams({ keyword: args.keyword })
-          if (args.country) params.set('country', args.country)
-          result = await api('GET', `/keywords-explorer/serp-overview?${params}`)
+          if (typeof args.keyword !== 'string' || typeof args.country !== 'string') { result = { error: '--keyword and --country required' }; break }
+          const params = new URLSearchParams({ keyword: args.keyword, country: args.country, select: reportSelect('position,url,title,type') })
+          result = await api('GET', `/serp-overview/serp-overview?${params}`)
           break
         }
         default:
@@ -192,18 +204,19 @@ async function main() {
         error: 'Unknown command',
         usage: {
           'domain-rating': 'domain-rating get --target <domain> [--date <YYYY-MM-DD>]',
-          'backlinks': 'backlinks list --target <domain> [--mode <mode>] [--limit <n>]',
-          'refdomains': 'refdomains list --target <domain> [--mode <mode>] [--limit <n>]',
+          'backlinks': 'backlinks list --target <domain> [--mode <mode>] [--select <columns>] [--limit <n>]',
+          'refdomains': 'refdomains list --target <domain> [--mode <mode>] [--select <columns>] [--limit <n>]',
           'keywords': 'keywords organic --target <domain> [--date <YYYY-MM-DD>] [--select <columns>] [--country <cc>] [--limit <n>]',
           'top-pages': 'top-pages list --target <domain> [--date <YYYY-MM-DD>] [--select <columns>] [--country <cc>] [--limit <n>]',
-          'keyword-overview': 'keyword-overview get --keywords <kw1,kw2> [--country <cc>]',
-          'keyword-suggestions': 'keyword-suggestions get --keyword <keyword> [--country <cc>] [--limit <n>]',
-          'serp': 'serp get --keyword <keyword> [--country <cc>]',
+          'keyword-overview': 'keyword-overview get --keywords <kw1,kw2> --country <cc> [--select <columns>]',
+          'keyword-suggestions': 'keyword-suggestions get --keyword <keyword> --country <cc> [--select <columns>] [--limit <n>]',
+          'serp': 'serp get --keyword <keyword> --country <cc> [--select <columns>]',
           'modes': 'domain (default), subdomains, prefix, exact',
         }
       }
   }
 
+  if (result?.error && rawArgs.length > 0) process.exitCode = 1
   console.log(JSON.stringify(result, null, 2))
 }
 

@@ -12,11 +12,22 @@ if ((!LOGIN || !PASSWORD) && rawArgs.length > 0) {
 
 const AUTH = 'Basic ' + Buffer.from(`${LOGIN}:${PASSWORD}`).toString('base64')
 
+
+function requestSignal() {
+  const raw = args['timeout-ms'] ?? '120000'
+  const ms = Number(raw)
+  if (typeof raw !== 'string' || !/^\d+$/.test(raw) || !Number.isSafeInteger(ms) || ms < 1 || ms > 600000) {
+    throw new Error('--timeout-ms must be an integer from 1 to 600000')
+  }
+  return AbortSignal.timeout(ms)
+}
+
+
 async function api(method, path, body) {
   if (args['dry-run']) {
     return { _dry_run: true, method, url: `${BASE_URL}${path}`, headers: { Authorization: '***', 'Content-Type': 'application/json' }, body: body || undefined }
   }
-  const res = await fetch(`${BASE_URL}${path}`, {
+  const res = await fetch(`${BASE_URL}${path}`, { signal: requestSignal(),
     method,
     headers: {
       'Authorization': AUTH,
@@ -24,9 +35,16 @@ async function api(method, path, body) {
     },
     body: body ? JSON.stringify(body) : undefined,
   })
+  if (!res.ok) process.exitCode = 1
   const text = await res.text()
   try {
-    return JSON.parse(text)
+    const payload = JSON.parse(text)
+    const codes = [payload?.status_code, ...(Array.isArray(payload?.tasks) ? payload.tasks.map(task => task?.status_code) : [])]
+    // 40601/40602 describe accepted tasks that have not finished, not failures.
+    if (codes.some(code => typeof code === 'number' && code >= 40000 && ![40601, 40602].includes(code))) {
+      process.exitCode = 1
+    }
+    return payload
   } catch {
     return { status: res.status, body: text }
   }
@@ -54,6 +72,14 @@ function parseArgs(args) {
 
 const args = parseArgs(rawArgs)
 const [cmd, sub, ...rest] = args._
+
+// Per-task keyword caps from the DataForSEO endpoint references
+function keywordList(max) {
+  const list = typeof args.keywords === 'string' ? args.keywords.split(',').map(k => k.trim()).filter(Boolean) : []
+  if (list.length === 0) return { error: '--keywords required (comma-separated)' }
+  if (list.length > max) return { error: `--keywords accepts at most ${max} keywords for this endpoint` }
+  return { list }
+}
 
 async function main() {
   let result
@@ -103,10 +129,10 @@ async function main() {
     case 'keywords':
       switch (sub) {
         case 'volume': {
-          const keywords = args.keywords?.split(',')
-          if (!keywords) { result = { error: '--keywords required (comma-separated)' }; break }
+          const keywords = keywordList(1000)
+          if (keywords.error) { result = keywords; break }
           result = await api('POST', '/keywords_data/google_ads/search_volume/live', [{
-            keywords,
+            keywords: keywords.list,
             location_code: locationCode,
             language_code: languageCode,
           }])
@@ -123,20 +149,20 @@ async function main() {
           break
         }
         case 'for-keywords': {
-          const keywords = args.keywords?.split(',')
-          if (!keywords) { result = { error: '--keywords required (comma-separated)' }; break }
+          const keywords = keywordList(20)
+          if (keywords.error) { result = keywords; break }
           result = await api('POST', '/keywords_data/google_ads/keywords_for_keywords/live', [{
-            keywords,
+            keywords: keywords.list,
             location_code: locationCode,
             language_code: languageCode,
           }])
           break
         }
         case 'trends': {
-          const keywords = args.keywords?.split(',')
-          if (!keywords) { result = { error: '--keywords required (comma-separated)' }; break }
+          const keywords = keywordList(5)
+          if (keywords.error) { result = keywords; break }
           result = await api('POST', '/keywords_data/google_trends/explore/live', [{
-            keywords,
+            keywords: keywords.list,
             location_code: locationCode,
             language_code: languageCode,
           }])
@@ -262,6 +288,7 @@ async function main() {
       }
   }
 
+  if (result?.error && rawArgs.length > 0) process.exitCode = 1
   console.log(JSON.stringify(result, null, 2))
 }
 

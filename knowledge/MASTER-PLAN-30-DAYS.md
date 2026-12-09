@@ -11,7 +11,7 @@
 **A SaaS lifecycle marketing service for bootstrapped SaaS and startup founders who already have paying customers.**
 
 - **The one-liner (bio/headline/everywhere):** "I help SaaS and startup founders turn signups into retained, paying users — through lifecycle marketing."
-- **Identity ruling (FINAL, never reopens):** publicly a **lifecycle marketer** — the searchable category with real budgets. "Revenue strategist" is dead. The 5 Leaks remains the private diagnostic engine (how you think, not what you're called). Free teardown CTA stays: "DM me your signup link."
+- **Identity ruling (revised Dec 8 2026 — supersedes the Sep 24 ruling):** publicly a **Product & Growth Strategist** — Ship & Sell is *"the business behind the product."* Lifecycle marketing, activation, and retention remain the **searchable specialty keywords** in every profile, bio, and post (they are the categories with real budgets). "Revenue strategist" is still dead. The 5 Leaks remains the private diagnostic engine (how you think, not what you're called). Free teardown CTA stays: "DM me your signup link."
 - **Internal shorthand:** "I find where the trial goes cold and fix the path from signup to payment."
 - The wording targets founders who already make money; you fix where *their users* stop progressing.
 
@@ -20,6 +20,8 @@
 **YES — all of these:** self-serve or freemium SaaS · existing paying customers (≈$5K–$50K MRR, flexible) · team ≤ 5 · founder still handles growth personally · no dedicated lifecycle marketer · visible signup/activation/churn/trial problem · founder active on X, LinkedIn, Product Hunt, or Indie Hackers.
 
 **NO — walk away from:** idea-stage · no users · no paying customers (that's a product problem, not yours) · no self-serve signup · big growth team · cannot afford or justify any correctly scoped paid offer on the current ladder (starting with the $500 Audit).
+
+**Geography ruling (Dec 8 2026):** any region or country. The only filters are ICP fit and ability to pay the §4 ladder — never location. "Your location is not your market."
 
 ## 3. The framework — 5 Leaks (public IP) and how AARRR maps to it
 
@@ -98,6 +100,8 @@ When an external AI teaches you AARRR vocabulary, translate it back through this
 
 **GATE 1 → The proof exists.** 3 free private teardowns delivered · request honest feedback and a testimonial only if earned · at least one founder shows genuine interest in what a paid fix would cost. Until this gate: no paid work, no newsletter, no products, no website — the teardowns ARE the portfolio. A testimonial or publication permission is never owed or required in exchange for free work.
 
+**Hiring-post lane — exempt from the Gate 1 quote rule (Akaka's ruling, Dec 8 2026).** The rule above governs cold outreach to founders on the §4 ladder. It does not govern the hiring-post lane. A company that has publicly posted a product marketing, lifecycle, or growth role has already named the need and the budget, so Akaka may quote a scoped monthly engagement in the first message. Lane rules: the role post is live and linked in the tracker row · one verifiable observation about their product opens the message · no invented results, clients, or benchmarks · Akaka sets and approves the price and scope per pitch (§4 prices do not apply) · the row is labelled as a service pitch in the job pipeline · one follow-up after 4–5 days, then `dead`. Offering one of the three free teardowns to a hiring company is still allowed and still counts toward Gate 1. A paid hiring-post engagement counts as first money for Gate 2 even though it is not priced on §4.
+
 **GATE 2 → First money is real.** The first paid engagement is delivered at the applicable price in §4: $500 Audit, $1,500 Fix, or (only when requested) $2,500 Implementation. Capture the client's baseline before work and schedule the 30-day check. There is no $300 founding offer; the listed prices apply from the first paid client.
 
 **GATE 3 → The evidence base is real.** 3 paid engagements have case files with baseline and 30-day measurements. Permission to publish is requested separately and is not required to count a case file. Keep the §4 prices; consider a change only under the evidence-based conversion rule in §4, not because a calendar date or gate changed.
@@ -122,7 +126,7 @@ Newsletter · Beehiiv · X Premium debates · algorithm research · Upwork (revi
 2. **Lab findings & data (~35%)** — signup studies ("I signed up for N, X sent nothing after day 2"), welcome-email autopsies, silence-is-data, dunning, the cancellation flow, public metric reactions.
 3. **Neglected truths (~20%)** — the leak isn't always copy; no way for users to tell you what's wrong; retention → valuation ("5 things to fix before you sell your SaaS").
 
-**Opinions = a flavor across all three, minimum one per week:** opinions about the craft, never about the journey. The builder's-diary / personal-struggle lane is PRIVATE (client zero) — learned and used, not posted.
+**Opinions = a flavor across all three, minimum one per week:** opinions about the craft, never about the journey. **Revised Dec 8 2026:** struggle-porn, follower-count vanity, and invented anecdotes stay PRIVATE — but documented building is now a permitted editorial lane: real work, real decisions, and real Ship & Sell progress may be narrated (the brand is *"the business behind the product"* — the business being built is evidence), under the four tests below and zero fabrication. Client-identifying detail stays private without permission.
 
 **Every post passes the four tests:** scroll (line 1 earns line 2) · only-me (one detail only Akaka could write) · mechanism (no naked claims) · out-loud (you'd say it to a founder across a table).
 
@@ -134,7 +138,7 @@ Full angle map, formats, cadence, and the 90-day engine live in `content-system.
 2. Only founders passing the §2 checklist.
 3. Teardown as a real user: landing-page promise before signup → log every email/in-app prompt 5–7 days → one primary leak + two supporting observations → 1-page private write-up (template in `delivery-templates.md`).
 4. Deliver privately: "Here's what I found. If you want the fixes written, that's the paid piece."
-5. After Gate 1, offer only the correctly scoped §4 price: $500 Audit, $1,500 Fix, or $2,500 Implementation when requested. No $300 founding price. For the Fix, use the payment terms in §4; do not promise results.
+5. After Gate 1, offer only the correctly scoped §4 price: $500 Audit, $1,500 Fix, or $2,500 Implementation when requested (founder ladder only; the hiring-post lane is scoped and priced separately under the §7 exemption). No $300 founding price. For the Fix, use the payment terms in §4; do not promise results.
 6. Ask for honest feedback or a testimonial if the work earned it, and request any anonymized-publication permission separately. Neither is a condition of service. Ask for introductions when appropriate.
 
 ## 11. The long ladder (the $10M+ path)

@@ -1,7 +1,7 @@
 # AGENTS.md — Ship & Sell Operating System
 
 > **FOR ANY AI AGENT READING THIS REPOSITORY:**  
-> This file is the **master entry point and operating system** for Akaka Favour's **Ship & Sell** business (a SaaS lifecycle marketing service).  
+> This file is the **master entry point and operating system** for Akaka Favour's **Ship & Sell** business (a product & growth strategy business for founders of digital products and software).  
 > **Always read this file first.** Follow the exact instructions and authority hierarchy defined below.
 
 ---
@@ -9,8 +9,8 @@
 ## 1. WHO AKAKA IS & WHAT WE DO
 
 - **Founder:** Akaka Favour — based in Port Harcourt, Nigeria (WAT timezone). Bootstrapped, working primarily via mobile/laptop.
-- **Service:** SaaS lifecycle marketing for bootstrapped/indie SaaS founders who already have paying customers ($5K–$50K MRR).
-- **Public Category:** **Lifecycle Marketer** (never "revenue strategist"). Shorthand: *"I help SaaS and startup founders turn signups into retained, paying users — through lifecycle marketing."*
+- **Service:** Product & growth strategy for bootstrapped/indie SaaS and digital-product founders who already have paying customers ($5K–$50K MRR) — positioning, activation, onboarding, retention. Lifecycle marketing is the flagship specialty.
+- **Public Category:** **Product & Growth Strategist** — *"the business behind the product"* (never "revenue strategist"). Lifecycle marketing, activation, and retention stay in every profile and bio as the **searchable specialty keywords** — they are the categories with real budgets. Shorthand: *"I help SaaS and startup founders turn signups into retained, paying users — through lifecycle marketing."*
 - **Private IP / Diagnostic Engine:** The **5 Leaks** (1 Acquisition → 2 Conversion → 3 Onboarding → 4 Retention → 5 Referral). Never publish pirate metrics (AARRR) or corrupted variants.
 - **Offer Ladder:** 3 free teardowns (proof & testimonials) → $500 Audit → $1,500 Fix (lifecycle copy written) → $2,500 Implementation → Retainer ($500–$1,500/mo).
 - **Current Sprint:** Milestone-driven First-Client Sprint (Milestones advance stages, never dates).
@@ -83,6 +83,8 @@ Skills live in `skills/` and provide procedural execution guides for subagents:
 - **`skills/virality-patterns/SKILL.md`**: Master repository of advanced content engineering patterns: Hook Stacking (4-layer), 1-3-1 Rhythm, 5-Element Micro-Story, N-4 Idea Filter, 11-Word Follow-Up Bridge, Asymmetric Pacing, and Common Enemy.
 - **`skills/carousel-writer/SKILL.md`**: Engineering specification for high-retention LinkedIn PDF carousels: 8-slide architecture, 1080×1350px (4:5) format, micro-copy constraints (<40 words/slide), swipe triggers, and visual direction.
 
+Both stay here as authored reference. The global working set (ZCode, session H18) uses proven equivalents instead: `viral-hooks`, `storytelling`, `anti-ai-writing`, `dumbify` (artemnovitckii/content-skills) and `hook-writer-sms`, `carousel-writer-sms`, `content-strategy-sms`, `platform-strategy-sms` (blacktwist/social-media-skills).
+
 ### Installed Skills
 - **`skills/humanizer/SKILL.md`**: Anti-AI writing filter. Strips robotic syntax, formulaic transitions, and generic cadence.
 - **`skills/linkedin-skills/SKILL.md`**: 12 modular skills for LinkedIn hook extraction, post writing, commenting, profile optimization, and engagement analytics.
@@ -99,6 +101,8 @@ These agent definitions are local to this workspace only:
 - **`@outreach` (`.opencode/agents/outreach.md`)**: Evidence-based DM coach. Critiques Akaka's first attempt and returns an unapproved, Humanizer-checked draft; never sends.
 - **`@product-marketing` (`.opencode/agents/product-marketing.md`)**: Positioning, messaging, and go-to-market architecture.
 
+The files above are the source. Global mirrors for ZCode were installed to `~/.zcode/agents/` on Dec 8 2026 (session H17), with the corrected identity and repo-relative knowledge paths. The same day, the working skills were installed globally to `~/.zcode/skills/`: carousel-writer, humanizer, virality-patterns, 11 linkedin modules, and 15 marketingskills modules. Edit here first, then re-copy to the mirrors.
+
 ---
 
 ## 7. NON-NEGOTIABLE OPERATING RULES
@@ -112,6 +116,6 @@ These agent definitions are local to this workspace only:
 7. **Client Privacy:** Never publicly expose an identifiable SaaS teardown without explicit founder permission. Public content uses anonymized patterns only.
 8. **End-of-Session Scoreboard:** A session only counts as successful if it produced real action: a post published, a founder logged, a DM sent, or an audit advanced.
 9. **One Session at a Time:** Do not run concurrent sessions that update trackers or memory. Append to `memory.md`; never overwrite history.
-10. **Identity Lock — Never Corrupt:** Publicly, Akaka is a **lifecycle marketer**. Never publish "revenue system," "revenue strategist," or "building in public" in any file, post, DM, or profile. The 5 Leaks are always Acquisition → **Conversion** → Onboarding → Retention → Referral, in that order — Conversion is never dropped and no leak is ever invented. AARRR is internal study material only, never the public framework.
-11. **Private Lane — Never Posted:** Per `MASTER-PLAN §9`, the builder's-diary / personal-struggle lane is private. Never write content about Akaka's launch, follower count, struggle, or Ship & Sell's progress. Story posts must be about a real *observation*.
+10. **Identity Lock — Never Corrupt (revised Dec 8 2026):** Publicly, Akaka is a **Product & Growth Strategist** — Ship & Sell is *"the business behind the product."* Lifecycle marketing, activation, and retention remain the searchable specialty keywords in every profile, post, and bio. Never publish "revenue system" or "revenue strategist" in any file, post, DM, or profile. The 5 Leaks are always Acquisition → **Conversion** → Onboarding → Retention → Referral, in that order — Conversion is never dropped and no leak is ever invented. AARRR is internal study material only, never the public framework.
+11. **Private Lane — Revised Dec 8 2026:** Struggle-porn, follower-count vanity, and invented anecdotes stay private — never posted. **Documented building is now a permitted editorial lane:** real work, real decisions, and real Ship & Sell progress may be narrated (the brand is literally *"the business behind the product"*), under the same four content tests and Rule 3 (Zero Fabrication). Client-identifying detail stays private without client permission. The phrase "building in public" remains banned as a cliché (voice §2) — show the work without the label.
 12. **No Signal, No Post:** Every post must trace to a real observation in `raw-notes.md`, `product-lab.md`, or `insight-bank.md`. The observation picks the format (`content-system.md` §4A). Never generate a post from a topic with no evidence behind it.
