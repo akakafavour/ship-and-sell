@@ -5,7 +5,9 @@
 ## Identity
 
 - **Founder:** Akaka Favour, Port Harcourt, Nigeria.
-- **Business:** Ship & Sell — *"the business behind the product."*
+- **Business:** Ship & Sell — a publication and service business about *"the business behind the product."*
+- **Publication (ruling, Dec 13 2026):** **Ship & Sell is a product, technology and business-building publication.** It investigates how software businesses are conceived, built, positioned, priced, distributed and kept alive, across ten editorial territories. **Lifecycle marketing is one of the ten, not the lens for the other nine.** Full architecture in `content-system.md` §1 to §3.
+- **Service:** The paid offer stays lifecycle-led (audits, activation, onboarding, retention) until a broader offer is proven. The publication may cover product, pricing, positioning and distribution without selling those services yet.
 - **Public category (revised Dec 8 2026):** **Product & Growth Strategist.**
 - **Searchable specialty keywords:** lifecycle marketing, activation, retention — keep them in the headline and About; they are the categories with real budgets.
 - **Headline (LinkedIn, confirmed Dec 8 2026):** `Product & Growth Strategist | Building Digital Products, Product Research, Positioning & Growth Systems | Ship & Sell`
@@ -66,3 +68,5 @@ LinkedIn's Featured section can showcase work samples, posts, documents, and lin
 ## The message behind the offer
 
 Ship & Sell studies where a self-serve customer's momentum breaks: before signup, before first value, before payment, after payment, or before advocacy. The deliverable is never floating copy; it specifies where the message lives and what user state triggers it.
+
+**Editorial message (Dec 13 2026):** the publication shows the work of building a software business, one decision at a time. It investigates product, business model, positioning, distribution, pricing, technology and customers. The 5-Leak diagnostic is one tool inside territory ten, not the conclusion every piece must reach.

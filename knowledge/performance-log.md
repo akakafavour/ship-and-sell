@@ -8,12 +8,14 @@
 
 Log every published post to evaluate which formats and virality patterns produce actual pipeline results.
 
-| # | Date | Platform | Format (content-system §4A: Micro-copy / Dashboard / Calculation / Framework / Contrarian / Observation / Carousel / Data / Story) | Virality Pattern Used | Post Gist / Angle | Impressions | Saves / Bookmarks | Comments | DMs Driven | Verdict (Double / Kill) |
+| # | Date | Platform | Format (content-system §5A: Micro-copy / Dashboard / Calculation / Framework / Contrarian / Observation / Carousel / Data / Story / **Practical Investigation**) | Virality Pattern Used | Post Gist / Angle (name the territory 01–10) | Impressions | Saves / Bookmarks | Comments | DMs Driven | Verdict (Double / Kill) |
 |---|------|----------|-------------------------------------------------------------|-----------------------|-------------------|-------------|-------------------|----------|------------|-------------------------|
 | 1 |      |          |                                                             |                       |                   |             |                   |          |            |                         |
 | 2 |      |          |                                                             |                       |                   |             |                   |          |            |                         |
 
 *Rule:* Evaluate every 5 posts. Double down on patterns generating saves/bookmarks and DMs; discontinue patterns generating empty impressions without engagement.
+
+*Small-sample rule:* While post counts are low, report the sample size beside every read, note outliers, and take directional lessons only. Do not claim causes or conversions that are unmeasured. Rank by median saves (section 4), never by a single post.
 
 ---
 

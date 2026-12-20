@@ -1,6 +1,6 @@
 # Ship & Sell — Operating System
 
-> This repository is Akaka Favour's working system for **Ship & Sell** — a product & growth strategy business for self-serve SaaS founders (*"the business behind the product"*).
+> This repository is Akaka Favour's working system for **Ship & Sell** — a **product, technology and business-building publication** and a lifecycle-led service for self-serve SaaS founders (*"the business behind the product"*). Lifecycle marketing is one of the publication's ten territories, not the lens for all of them.
 
 ## Start here
 
@@ -12,7 +12,7 @@ Every session follows `AGENTS.md` §2. In brief: read `knowledge/memory.md`, rea
 - `knowledge/MASTER-PLAN-30-DAYS.md` — strategy, offer ladder, gates, and ICP.
 - `knowledge/SOP.md` — qualification, outreach, and delivery procedures.
 - `knowledge/OPERATING-LOOP.md` — session router and due-today sweep.
-- `knowledge/content-system.md` — sole active content workflow.
+- `knowledge/content-system.md` — publication identity, the ten territories, editorial mix, four series, and the practical investigation format.
 
 The two superseded legacy content guides were removed from the repo on Oct 30 2026; `knowledge/content-system.md` is the sole active content workflow. The draft bank and voice story prompts are not proof or permission to publish.
 

@@ -8,7 +8,7 @@ description: "Core business context for Akaka Favour. Loaded automatically by ma
 ## The Business & Identity
 - **Name:** Akaka Favour
 - **Location:** Port Harcourt, Nigeria (WAT timezone)
-- **Public Title:** Product & Growth Strategist. Ship & Sell is "the business behind the product." Lifecycle marketing is the specialty.
+- **Public Title:** Product & Growth Strategist. Ship & Sell is "the business behind the product." **Ship & Sell is a product, technology and business-building publication** across ten territories (`content-system.md` §2); lifecycle marketing is territory ten and the current paid specialty.
 - **One-Liner:** "I help SaaS and startup founders turn signups into retained, paying users — through lifecycle marketing."
 - **Internal Shorthand:** "I find where the trial goes cold and fix the path from signup to payment."
 - **Current Stage:** Solo operator building "Ship & Sell", transitioning to first paying clients.
@@ -52,7 +52,7 @@ This is the private diagnostic engine and public IP.
 - **Angle:** Teaching-driven, answering what founders face and are confused about.
 
 ## Pipeline & Workflows
-- **Content:** 3–4 posts/week from real evidence; the evidence picks the format (`content-system.md` §4A). No daily quota.
+- **Content:** 3–4 posts/week from real material; the material picks the format (`content-system.md` §5A). The publication spans ten territories; lifecycle is one, not the frame for the other nine. No daily quota.
 - **SaaS Audits:** Systematic teardowns using the 5 Leaks framework.
 
 *Note for Skills: Use this context to answer prompts. Do not ask for ICP, Voice, or Offer details if they are answered here.*

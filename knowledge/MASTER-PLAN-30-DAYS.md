@@ -120,17 +120,19 @@ Default weekly rhythm until Gate 2 (the engine, not a schedule): research 10–1
 
 Newsletter · Beehiiv · X Premium debates · algorithm research · Upwork (revisit month 2 if pipeline is thin) · $10M/agency planning · new knowledge-base files · new AI consultations. Cohort/course/coaching: not until you have 5–10 real client outcomes — selling "become like me" before you've proven it is the one move that can damage you.
 
-## 9. Content pillars (three — the diary stays private)
+## 9. The publication — ten territories (revised Dec 13 2026)
 
-1. **Teaching the connected journey (~45%)** — 5 Leaks mechanics, TTV (per SaaS type), the type system, the email taxonomy, behavioral-beats-calendar, placement-mapped copy, objection handling. Rule: **claim → mechanism, every time.**
-2. **Lab findings & data (~35%)** — signup studies ("I signed up for N, X sent nothing after day 2"), welcome-email autopsies, silence-is-data, dunning, the cancellation flow, public metric reactions.
-3. **Neglected truths (~20%)** — the leak isn't always copy; no way for users to tell you what's wrong; retention → valuation ("5 things to fix before you sell your SaaS").
+**Ship & Sell is a product, technology and business-building publication.** It covers how software businesses are conceived, built, positioned, priced, distributed and kept alive. **Lifecycle marketing is one of ten territories, not the lens through which every subject is explained.** A pricing piece does not have to become a retention lesson, and an AI piece does not have to become an email lesson.
 
-**Opinions = a flavor across all three, minimum one per week:** opinions about the craft, never about the journey. **Revised Dec 8 2026:** struggle-porn, follower-count vanity, and invented anecdotes stay PRIVATE — but documented building is now a permitted editorial lane: real work, real decisions, and real Ship & Sell progress may be narrated (the brand is *"the business behind the product"* — the business being built is evidence), under the four tests below and zero fabrication. Client-identifying detail stays private without permission.
+The ten territories, the editorial mix, the four recurring series, and the signature **practical investigation** format live in `content-system.md` §1 to §3. The publication's job is to show the work, not to publish generic commentary.
+
+**Private lane (unchanged from Dec 8 2026):** struggle-porn, follower-count vanity, and invented anecdotes stay private. Documented building remains a permitted editorial lane: real work, real decisions, and real Ship & Sell progress may be narrated (the brand is *"the business behind the product"* — the business being built is evidence), under the four tests below and zero fabrication. Client-identifying detail stays private without permission.
+
+**Opinions = a flavor, minimum one per week:** opinions about the craft, never about the journey.
 
 **Every post passes the four tests:** scroll (line 1 earns line 2) · only-me (one detail only Akaka could write) · mechanism (no naked claims) · out-loud (you'd say it to a founder across a table).
 
-Full angle map, formats, cadence, and the 90-day engine live in `content-system.md`.
+**The business bridge:** the paid offer remains the lifecycle ladder in §4 until a broader offer is proven. The publication may cover positioning, product strategy, pricing and distribution without selling those services yet, and without forcing every post back to lifecycle.
 
 ## 10. First 3 proof clients — mechanics
 
